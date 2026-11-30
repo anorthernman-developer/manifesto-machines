@@ -31,6 +31,7 @@ footer{text-align:center;color:#888;font-size:13px;padding:0 0 40px}mark{backgro
 <input id="q" type="search" placeholder="Search titles, sources, artists, designers, ideas…" aria-label="Search">
 <select id="src" aria-label="Source"><option value="">All sources</option></select>
 <select id="des" aria-label="Design style"><option value="">All design styles</option></select>
+<select id="int" aria-label="Way to play"><option value="">All ways to play</option></select>
 <select id="sort" aria-label="Sort"><option value="num">Oldest first</option><option value="new">Newest first</option><option value="az">A to Z</option></select>
 <label class="tg"><input id="deep" type="checkbox"> deep instruments only</label><label class="tg"><input id="ai" type="checkbox"> uses Gemini</label>
 <span id="count"></span>
@@ -44,21 +45,21 @@ const LAB = { 'found-sound production': 'Found-sound production', 'generative sy
 const $ = (s) => document.querySelector(s), esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
 const st = new URLSearchParams(location.hash.slice(1)); let cats = new Set((st.get('cat') || '').split(',').filter(Boolean));
 const uniq = (k) => [...new Set(CAT.map((c) => c[k]))].sort((a, b) => a.localeCompare(b));
-uniq('source_short').forEach((v) => $('#src').append(new Option(v, v))); uniq('design_short').forEach((v) => $('#des').append(new Option(v, v)));
-$('#q').value = st.get('q') || ''; $('#src').value = st.get('src') || ''; $('#des').value = st.get('des') || ''; $('#sort').value = st.get('sort') || 'num'; $('#deep').checked = st.get('deep') === '1'; $('#ai').checked = st.get('ai') === '1';
+uniq('source_short').forEach((v) => $('#src').append(new Option(v, v))); uniq('design_short').forEach((v) => $('#des').append(new Option(v, v))); uniq('interaction_family').forEach((v) => $('#int').append(new Option(v, v)));
+$('#q').value = st.get('q') || ''; $('#src').value = st.get('src') || ''; $('#des').value = st.get('des') || ''; $('#int').value = st.get('int') || ''; $('#sort').value = st.get('sort') || 'num'; $('#deep').checked = st.get('deep') === '1'; $('#ai').checked = st.get('ai') === '1';
 function chips() { $('#chips').innerHTML = CATS.map((c) => `<button class="chip${cats.has(c) ? ' on' : ''}" data-c="${c}">${LAB[c]}<i>${CAT.filter((x) => x.category === c).length}</i></button>`).join('') + `<button class="chip${cats.size ? '' : ' on'}" data-all>All<i>${CAT.length}</i></button>`; }
 function hl(s, q) { s = esc(s); if (!q) return s; return s.replace(new RegExp('(' + q.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')', 'ig'), '<mark>$1</mark>'); }
 function render() {
-  const q = $('#q').value.trim(), ql = q.toLowerCase(), src = $('#src').value, des = $('#des').value, srt = $('#sort').value, deep = $('#deep').checked, ai = $('#ai').checked;
-  let L = CAT.filter((c) => (!cats.size || cats.has(c.category)) && (!src || c.source_short === src) && (!des || c.design_short === des) && (!deep || c.deep) && (!ai || c.gemini) && (!ql || [c.number, c.title, c.category, c.source, c.author, c.year, c.design_homage, c.idea, c.controls].join(' ').toLowerCase().includes(ql)));
+  const q = $('#q').value.trim(), ql = q.toLowerCase(), src = $('#src').value, des = $('#des').value, itx = $('#int').value, srt = $('#sort').value, deep = $('#deep').checked, ai = $('#ai').checked;
+  let L = CAT.filter((c) => (!cats.size || cats.has(c.category)) && (!src || c.source_short === src) && (!des || c.design_short === des) && (!itx || c.interaction_family === itx) && (!deep || c.deep) && (!ai || c.gemini) && (!ql || [c.number, c.title, c.category, c.source, c.author, c.year, c.design_homage, c.idea, c.controls, c.interaction].join(' ').toLowerCase().includes(ql)));
   if (srt === 'new') L = L.slice().reverse(); else if (srt === 'az') L = L.slice().sort((a, b) => a.title.localeCompare(b.title));
   $('#count').textContent = `${L.length} of ${CAT.length}`;
   $('#grid').innerHTML = L.length ? L.map((c) => `${c.live ? '<div class="cw">' : ''}<a class="card" href="${c.file}" style="--c:${COL[c.category] || '#555'}"><img loading="lazy" src="${c.thumb}" alt=""><div class="n">${c.number}</div><div class="tag">${esc(LAB[c.category] || c.category)}</div>${c.deep || c.gemini ? `<div class="badges">${c.deep ? '<span>DECK</span>' : ''}${c.gemini ? '<span>GEMINI</span>' : ''}${c.live ? '<span class="lv">LIVE APP</span>' : ''}</div>` : ''}
-<h2>${hl(c.title, q)}</h2><div class="row"><b>Source</b> ${hl(c.source, q)} <i>(${hl(c.author, q)}, ${esc(c.year)})</i></div><div class="row"><b>Design style</b> ${hl(c.design_homage, q)}</div><p>${hl(c.idea, q)}</p><div class="ctl">${hl(c.controls, q)}</div></a>${c.live ? `<a class="live" href="${esc(c.live)}" target="_blank" rel="noopener">${esc(c.live_label || '▶ Play the stand-alone live version, with VJ visuals for the big screen ↗')}</a></div>` : ''}`).join('') : '<div class="empty">Nothing matches. Clear a filter.</div>';
-  const h = new URLSearchParams(); if (q) h.set('q', q); if (cats.size) h.set('cat', [...cats].join(',')); if (src) h.set('src', src); if (des) h.set('des', des); if (srt !== 'num') h.set('sort', srt); if (deep) h.set('deep', '1'); if (ai) h.set('ai', '1'); history.replaceState(null, '', h.toString() ? '#' + h : location.pathname);
+<h2>${hl(c.title, q)}</h2><div class="row"><b>Source</b> ${hl(c.source, q)} <i>(${hl(c.author, q)}, ${esc(c.year)})</i></div><div class="row"><b>Design style</b> ${hl(c.design_homage, q)}</div><div class="row"><b>Way to play</b> ${hl(c.interaction, q)}</div><p>${hl(c.idea, q)}</p><div class="ctl">${hl(c.controls, q)}</div></a>${c.live ? `<a class="live" href="${esc(c.live)}" target="_blank" rel="noopener">${esc(c.live_label || '▶ Play the stand-alone live version, with VJ visuals for the big screen ↗')}</a></div>` : ''}`).join('') : '<div class="empty">Nothing matches. Clear a filter.</div>';
+  const h = new URLSearchParams(); if (q) h.set('q', q); if (cats.size) h.set('cat', [...cats].join(',')); if (src) h.set('src', src); if (des) h.set('des', des); if (itx) h.set('int', itx); if (srt !== 'num') h.set('sort', srt); if (deep) h.set('deep', '1'); if (ai) h.set('ai', '1'); history.replaceState(null, '', h.toString() ? '#' + h : location.pathname);
 }
 $('#chips').onclick = (e) => { const b = e.target.closest('.chip'); if (!b) return; if (b.hasAttribute('data-all')) cats.clear(); else { const c = b.dataset.c; cats.has(c) ? cats.delete(c) : cats.add(c); } chips(); render(); };
-['#q', '#src', '#des', '#sort', '#deep', '#ai'].forEach((s) => $(s).addEventListener('input', render));
+['#q', '#src', '#des', '#int', '#sort', '#deep', '#ai'].forEach((s) => $(s).addEventListener('input', render));
 addEventListener('keydown', (e) => { if (e.key === '/' && document.activeElement !== $('#q')) { e.preventDefault(); $('#q').focus(); } });
 chips(); render();
 </script></body></html>

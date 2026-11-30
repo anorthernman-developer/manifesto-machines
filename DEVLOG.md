@@ -1,5 +1,46 @@
 # Devlog
 
+## 30 November 2026 · 122 to 126, five instruments that each invent a new way to play: slingshot chops, pendulum garden, hocket hands, critical slope, air loops
+
+**Feedback:** no comments on any GitHub feedback issue (#1 to #16) and no new notes in chat since the 13 November batch, so no feedback was received and no issue replies were needed. Direction still comes from the 27 October notes (joy, five a day, deeper, your own sounds) and the 1 November note on 77 (keep the START and END trim handles).
+
+**New rule from today: every tool invents its own way to play.** The main surface of each of these five is not knobs, sliders, switches or a step grid. Tempo, key, levels and the rest live in a SETTINGS drawer (G) and the sample deck (D), so the playing surface is the hero. Each has a one-line hint so a first-timer makes sound within ten seconds, and the LEARN panel has a new "How you play it" section.
+
+| # | Tool | Category | Source idea | Design homage | New way to play |
+|---|---|---|---|---|---|
+| 122 | Slingshot Chops | found-sound production | Phone audio and field recordings flung into a house or garage groove: placement as arrangement, the build and drop played by hand | Fairground lettering | Elastic slingshot: pull back (the build, a riser climbs and the drums filter away), let go (the drop); the lane a chop lands in is its step, the arc's height its pitch |
+| 123 | Pendulum Garden | generative systems | Set a system going, let it run down and tend it (gardening, not architecting), with unequal periods and prompt cards | Blackboard chalk lecture | Pendulums: grab a bob and let go, brush through the strings, or blow (optional microphone; hold B or the BREEZE button otherwise) |
+| 124 | Hocket Hands | music theory | Hocket: one melody shared between voices, each singing where the other rests | Telegram form | Typing rhythm: left hand and right hand are two voices sharing one line, space is the hiccup, the timing of your typing becomes the loop |
+| 125 | Critical Slope | nature/philosophy | Self-organised criticality (the sandpile model, 1987) and singing dunes | Geological survey section | Pouring sand: hold to pour; the pile reaches its critical slope and avalanches of every size play themselves; tilt by dragging a spirit level (or device tilt, optional) |
+| 126 | Air Loops | art manifesto | Manifesto of Aeropainting (1929) | Air-show programme | Flying: steer a stunt plane with the pointer, hold for smoke that sings your altitude, and close a full loop in the sky to keep it as a musical loop |
+
+**Engine and catalogue changes**
+
+- `catalogue.json` has two new fields for every tool: `interaction` (a sentence) and `interaction_family`. For 122 on they come from each tool's META. For 01 to 121 the family is a coarse backfill from the how-to text (drawing, dragging, clicking, typing words, or panel controls), so it is a guide, not a careful classification.
+- `index.html` has a new "All ways to play" filter, cards show "Way to play", and search covers the interaction text. `LEDGER.md` has an Interaction column.
+- `src/deck.js`: the LEARN panel shows "How you play it" when a tool's META has a `play` note (older tools are unchanged).
+- New tests: `test/surface.js` with `test/gestures.js` simulate each tool's own gesture with the transport stopped and check that sound comes out, then record a WAV.
+
+**Sensors (optional, local only, never recorded)**
+
+- 123 can listen to the microphone for breath. Only its loudness is measured, through an analyser that is not connected to the speakers or the recorder; it starts only when you press LISTEN FOR BREATH and the tracks are stopped when you press it again.
+- 125 can read device tilt (asking permission where the browser requires it). Nothing is sent anywhere.
+- Headless Chrome cannot grant either, so the tests cover the fallbacks: holding B in 123 and dragging the spirit-level bubble in 125.
+
+**Tests (headless Chrome 1280x760, results in `test/results-122_123_124_125_126.txt`)**
+
+- `surface.js`: all five PASS. With the transport stopped: 122 pull and release (a chop lands and plays) and a full pull arms the drop (the groove starts and the drop lands on the next downbeat); 123 pull a bob, brush the strings, hold B; 124 type "their height" (the voices alternate 0,1,0,1,0, rest, 1,0,1,0,1,0), Enter keeps a loop, click the drawn keys; 125 hold to pour (avalanches logged), drag the spirit level; 126 hover to steer, hold for smoke until a full loop is kept as a figure. Each gesture produced sound; REC saved a WAV; no console errors.
+- `deep.js`: all five PASS (WAV and AIFF into slots, reverse, presets save, load, export and import, key sheet, MIDI enable, 10 s soak with no clipping). `handles.js`: all five PASS (S and E dragged to 0.25 and 0.70, VJ toggles). Folder loading into slots and the LEARN "How you play it" section checked separately. Regression: `deep.js` on 52, 100 and 121 still PASS after the deck change.
+
+**Fixes found in testing**
+
+- 122: the built-in voice memo had two NaN samples (a fractional power of a tiny negative sine), which silenced the whole output after the first chop. Fixed, and every tool's buffer maker now replaces non-finite samples with zero.
+- 122: shots flew off the right of the screen. The launch speed is now scaled so a full pull reaches the far end of the alley, and pebbles bounce off the right wall.
+- 123: brushing only moved bobs at the pointer's height. Brushing across a string now pushes it too.
+- 124: loop labels overlapped the letters and the date stamp covered the header; the layout was moved.
+
+**Compliance:** no named person in titles, branding, visuals or prompts; influences appear only as short "inspired by" lines. All key ideas are in our own words; no quotes. Fonts are Google Fonts with open licences (Rye, Alegreya Sans, Cabin Sketch, Architects Daughter, Special Elite, Oswald, Libre Caslon Text, Archivo Narrow, Big Shoulders Display, Libre Franklin). No third-party images or audio, and no trackers. No Gemini in these five. Secret scan and em dash check run before the commit.
+
 ## 13 November 2026 · 117 to 121, five deep instruments: room print, transition table, tonnetz walk, predator and prey, n plus one
 
 **Feedback:** no new comments on the GitHub feedback issues (#1 to #15) and no new notes in chat since the last batch, so no feedback was received this cycle and no replies were needed. Direction still comes from the 27 October notes (joy, five a day, deeper, your own sounds) and the 1 November note on 77: keep the START/END trim controls and add VJ / big-screen modes. Both are in all five (draggable S and E handles on every slot waveform; press F for VJ).
@@ -72,7 +113,7 @@
 | # | Tool | Category | Source idea | Design homage |
 |---|---|---|---|---|
 | 107 | Pocket Stack | found-sound production | Found-sound production: stacking a pocketful of short phone clips as interlocking ostinatos over house and garage drums | Player piano roll |
-| 108 | Slow Drift | generative systems | Generative systems: slow bias and drift — gardening by letting parameters wander until you pin them | Cyanotype blueprint |
+| 108 | Slow Drift | generative systems | Generative systems: slow bias and drift: gardening by letting parameters wander until you pin them | Cyanotype blueprint |
 | 109 | Open Form | music theory | Open-form pattern pieces: numbered modules cued in any order during performance | Crossword grid |
 | 110 | Hexagram Cast | nature/philosophy | The I Ching (Book of Changes): six lines cast become a hexagram that reshapes the piece | Weather-map isobars |
 | 111 | Spatial Cut | art manifesto | Technical Manifesto of Spatialism: pierce and open space so sound occupies the cut (paraphrased, nothing quoted) | Letraset dry-transfer |

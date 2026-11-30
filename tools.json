@@ -4999,7 +4999,7 @@
   "date": "2026-11-06",
   "kicker": "MUSIC THEORY · SELF-CONTAINED MUSICAL MOMENTS IN A MOBILE ORDER",
   "bpm": 88,
-  "idea": "Moment form is a way of building a piece from self-contained \"moments\" that do not need to develop toward a goal. Each moment has its own character; the order can be fixed, shuffled or chosen freely. Here you keep a desk of index cards — drone, pulse, scatter, call, hush, cascade, cluster, hang — drag to reorder them, and play advances through the current order for N bars each.",
+  "idea": "Moment form is a way of building a piece from self-contained \"moments\" that do not need to develop toward a goal. Each moment has its own character; the order can be fixed, shuffled or chosen freely. Here you keep a desk of index cards: drone, pulse, scatter, call, hush, cascade, cluster, hang; drag to reorder them, and play advances through the current order for N bars each.",
   "controls": "8 slots (drone, pulse, scatter grains, call phrase, hush pad, cascade pluck, click, found texture); 6 to 8 moment cards you reorder by drag; each moment lasts N bars (editable); play modes ORDER / RANDOM / SHUFFLE; shared key and scale; density, reverb and levels; an index-card catalogue VJ view.",
   "how": "Press PLAY: moments advance in the current card order. Drag a card left or right to reorder. Press S to shuffle, R for random next, O to restore written order. Click a card to jump to that moment. Open the deck (D) to load your own sounds and trim each with S and E. Press F for the full-screen desk view.",
   "fonts": "family=Special+Elite&family=Source+Serif+4:wght@400;600;700",
@@ -5209,7 +5209,7 @@
   "deep": true,
   "category": "generative systems",
   "date": "2026-11-07",
-  "kicker": "GENERATIVE SYSTEMS · SLOW BIAS AND DRIFT — GARDENING BY LETTING PARAMETERS WANDER",
+  "kicker": "GENERATIVE SYSTEMS · SLOW BIAS AND DRIFT: GARDENING BY LETTING PARAMETERS WANDER",
   "bpm": 68,
   "idea": "Generative and ambient studio practice often gardens rather than architects: several loops of unequal length run while filter, gain, pitch and density slowly drift. You pin any dial to freeze it. An attend dial moves between furniture music and close listening. The piece rewards both listening and ignoring.",
   "controls": "7 loop slots with independent lengths (primes and unequals); global drift rate; pin toggles per parameter (filter, gain, pitch, density); attend dial (furniture to listen); reverb; optional key/scale soft snap; a cyanotype-blueprint VJ view of drifting values.",
@@ -5221,7 +5221,7 @@
    "Press REC for four minutes. Unpin everything mid-take and let the garden rewrite itself."
   ],
   "manifesto": {
-   "name": "Generative systems: slow bias and drift — gardening by letting parameters wander until you pin them",
+   "name": "Generative systems: slow bias and drift: gardening by letting parameters wander until you pin them",
    "short": "Slow Drift",
    "author": "Inspired by generative and ambient studio practice since the 1970s (gardening rather than architecting)",
    "year": "1970s to now",
@@ -5317,7 +5317,7 @@
   "date": "2026-11-07",
   "kicker": "NATURE / PHILOSOPHY · SIX LINES CAST BECOME A HEXAGRAM THAT RESHAPES THE PIECE",
   "bpm": 88,
-  "idea": "The I Ching (Book of Changes) casts six lines — solid or broken, some changing — to form a hexagram. Here those lines rewrite density, scale degree, loop length and mute pattern. Changing lines flip parameters over time. An oracle that composes with you: cast, listen, cast again.",
+  "idea": "The I Ching (Book of Changes) casts six lines (solid or broken, some changing) to form a hexagram. Here those lines rewrite density, scale degree, loop length and mute pattern. Changing lines flip parameters over time. An oracle that composes with you: cast, listen, cast again.",
   "controls": "7 slots (voices 1 to 6, ground bed); CAST button (and key C); hexagram display with changing lines; cast chaos vs stickiness; tempo, reverb, levels; mapping documented in LEARN; a weather-map isobar VJ view that morphs with the cast.",
   "how": "Press PLAY then C (or CAST) to throw six coins. Read the hexagram number and changing lines; dens, degree, lengths and mutes update. Raise CHAOS for wilder remaps, STICKINESS to hold longer between casts. Open the deck (D) to load your own sounds and trim each with S and E. Press F for the full-screen isobar chart.",
   "fonts": "family=Cormorant+Garamond:wght@500;600;700&family=Source+Sans+3:wght@400;600",
@@ -5370,7 +5370,7 @@
   "date": "2026-11-07",
   "kicker": "ART MANIFESTO · PIERCE AND OPEN SPACE SO SOUND OCCUPIES THE CUT",
   "bpm": 100,
-  "idea": "The Technical Manifesto of Spatialism argued for piercing and opening the picture plane so art occupies the cut. Here you slash spectral and textural cuts through a sounding field: each gesture opens a notch (bandpass, gate or slice) on layered slots. Sound leaks through the holes; the gesture of the cut is the composition. Paraphrased only — nothing quoted.",
+  "idea": "The Technical Manifesto of Spatialism argued for piercing and opening the picture plane so art occupies the cut. Here you slash spectral and textural cuts through a sounding field: each gesture opens a notch (bandpass, gate or slice) on layered slots. Sound leaks through the holes; the gesture of the cut is the composition. Paraphrased only; nothing quoted.",
   "controls": "7 slots (field layers 1 to 4, pitched layer, grain, scrape); canvas you slash with pointer drag; cut depth, heal rate, number of cuts, density of leak; key and scale for pitched layers; a Letraset dry-transfer VJ view with letters and slash marks.",
   "how": "Press PLAY: a sounding field hums. Drag across the canvas to slash a cut; sound leaks through. Press X to clear cuts, H to heal faster for a moment, N for a new letter sheet. Open the deck (D) to load your own sounds and trim each with S and E. Press F for the full-screen Letraset view.",
   "fonts": "family=Oswald:wght@500;600;700&family=Roboto+Mono:wght@400;500",
@@ -5946,5 +5946,285 @@
   "no": "121",
   "slug": "n-plus-one",
   "file": "tools/121-n-plus-one.html"
+ },
+ {
+  "title": "Slingshot Chops",
+  "deep": true,
+  "category": "found-sound production",
+  "date": "2026-11-30",
+  "interaction": "Elastic slingshot: pull a chop back against the rubber (the stretch is the build), let go (the release is the drop) and where it lands on the alley is when it plays in the bar",
+  "interaction_family": "Physics: slingshot (pull and release)",
+  "kicker": "FOUND SOUND · FLING YOUR PHONE AUDIO INTO THE GROOVE: WHERE A CHOP LANDS IS WHEN IT PLAYS",
+  "bpm": 126,
+  "idea": "A voice memo and a phone field recording are cut into chops and loaded, one at a time, into a fairground slingshot. Pull back and the drums thin out while a riser climbs with the stretch of the rubber; let go and the chop flies. Where it lands on the sixteen-lane alley is the step of the bar it will play on, how high it flew is its pitch, and a full-power shot sets off the drop. Placement becomes arrangement, and the build-up is in your arm.",
+  "controls": "8 slots (voice memo, field recording, kick, clap, hat, bass, pad, riser); groove (house or two-step garage), swing, tempo; chops per sample, chop length, pitch range; gravity; lanes (16 or 32 steps); drop length in bars; hat density; levels for chops, field bed, drums, bass, pad, riser; reverb and delay sends; ammo swap (M), next chop (N), clear (C), drop now (X); fairground VJ view.",
+  "how": "Drag the pebble in the slingshot back and let go. It lands on a lane and plays on that step of the bar from then on (press PLAY or Space for the groove). Pull all the way back (the rubber turns red) for the drop. Click a landed chop to knock it off; click empty alley to hear the next chop. M swaps the ammo between voice memo and field recording, N picks the next chop, C clears the alley, X drops now. Settings (G) hold tempo, groove, key and levels; the deck (D) holds your sounds with the S and E trim handles; F is full screen.",
+  "play": "You play it with your arm, not a grid. The stretch of the rubber is the build: the further you pull, the higher the riser climbs and the more the drums are filtered away. The release is the drop. The flight is the arrangement: the lane a chop lands in is its place in the bar, the height of its arc is its pitch, and a weak lob lands early in the bar while a hard shot lands late. To make a pattern, aim. To make a surprise, let go before you have aimed.",
+  "fonts": "family=Rye&family=Alegreya+Sans:wght@400;700;900",
+  "try": [
+   "Record a voice memo on your phone (a sentence you like, a laugh, a hum), load it into slot 1 and trim it to the best two seconds with the S and E handles. Set CHOPS to 6 and fire them into lanes 1, 4, 7 and 11 for an off-kilter hook.",
+   "Load a street or park recording into slot 2, press M to load field chops, and lob them gently so they land early in the bar. Raise FIELD BED so the whole recording breathes under the groove in the breakdown.",
+   "Switch GROOVE to two-step garage, set DROP LENGTH to 16 and practise the full pull: hold the rubber at the red line for a whole bar while the riser climbs, then let go on the downbeat."
+  ],
+  "manifesto": {
+   "name": "Found-sound production: phone audio and field recordings flung into a house or garage groove, with placement as arrangement and the build and drop played by hand",
+   "short": "Flung chops",
+   "author": "Inspired by contemporary dance producers who build tracks from voice memos, phone videos and field recordings over house and garage drums (no names, quotes, patterns or audio are used)",
+   "year": "2010s to 2020s, from older sampling and club traditions",
+   "where": "Bedroom studios, phones and club culture",
+   "ideas": [
+    "In our words: the phone is a notebook. Snatches of speech, singing, rooms and streets recorded for no reason become the most personal sounds in a track.",
+    "In our words: a chop is a short slice of a recording, chosen for its feeling rather than its words. Repeated on a strong step of the bar, a fragment of a sentence becomes a hook.",
+    "In our words: field recordings under a four-to-the-floor or two-step beat make a dance track feel like a place and a moment, not just a loop.",
+    "In our words: the build stores tension (drums thin out, filters rise, a riser climbs) and the drop releases it all at once. The euphoria is in the contrast.",
+    "In our words: arrangement can be a physical act. Where a sound sits in the bar changes what it means, so trying many placements quickly is a way of composing."
+   ],
+   "quotes": [],
+   "system": "Slot 1 (voice memo) and slot 2 (field recording) are each cut into CHOPS equal slices inside their START and END trim. The pebble in the pouch is the next slice. While you pull, a looped riser (slot 8) rises in level and speed with the stretch, and a high-pass filter on the drums, bass and pad climbs from 20 Hz towards 1.2 kHz. On release the pebble flies under GRAVITY; when it lands, its lane (16 or 32 across the alley) becomes its step in the loop and the highest point of its arc picks a scale degree within PITCH RANGE. It plays on landing and then on that step every bar while PLAY is on. A pull past 92 per cent arms the drop, which starts on the next downbeat and lasts DROP LENGTH bars: full house or garage drums, bass on the chord roots and pad stabs over a i, VI, III, VII progression. Between drops the groove is a breakdown of pad, sparse hats and the field-recording bed.",
+   "dubious": "The tool does not copy any producer's patterns or sounds. 'House' and 'garage' here are simplified drum patterns written for the tool."
+  },
+  "design": {
+   "name": "Hand-painted fairground lettering: shaded and outlined display letters, scrolls and stripes in red, cream and gold, with rows of light bulbs (British travelling fairs, late 19th century to now)",
+   "short": "Fairground lettering",
+   "who": "Fairground sign painters and ride decorators, mostly anonymous trade artists",
+   "era": "Late 19th century to now",
+   "hallmarks": [
+    "Fat display letters with a drop shade and a gold outline, often on a curve; here the title and the section banner.",
+    "Red and cream stripes, scalloped awnings and gold scrollwork framing everything; here the awning at the top and the striped alley.",
+    "Rows of light bulbs that chase and flash; here they pulse with the sound, and fill the screen in the VJ view."
+   ],
+   "works": [
+    "Look up British fairground art and sign-writing collections (for example national fairground archives and museums)",
+    "Search for hand-painted gallopers (carousel) panels and rounding boards",
+    "Look up coconut shy and hoopla stall signs from travelling fairs"
+   ]
+  },
+  "no": "122",
+  "slug": "slingshot-chops",
+  "file": "tools/122-slingshot-chops.html"
+ },
+ {
+  "title": "Pendulum Garden",
+  "deep": true,
+  "category": "generative systems",
+  "date": "2026-11-30",
+  "interaction": "Pendulums: grab a bob, pull it aside and let go, or brush through the strings (or blow into the microphone, optional) and let the swings of unequal length run down on their own",
+  "interaction_family": "Physics: pendulums and swings",
+  "kicker": "GENERATIVE SYSTEMS · SET IT SWINGING, LET IT RUN DOWN, TEND IT LIKE A GARDEN",
+  "bpm": 72,
+  "idea": "A row of pendulums hangs from a bar, each a little shorter than the last, so each swings at its own speed. Every time a bob passes the bottom it plays its note; at the top of each swing it reads its own stretch of tape. You set them going, they drift in and out of phase, line up again and slowly run down, and a card with a gentle suggestion is dealt each time they line up. The music is grown rather than composed: you tend it, you do not build it.",
+  "controls": "8 slots (glass, felt piano, tape A, tape B, low string, breath, drone bed, card chime); number of pendulums, cycle length (how long until they all line up again), swings per cycle, run-down half-life, wind, tape level, spread, key, scale, tempo for the drone bed and the unequal tape loops; auto cards; optional microphone breath with sensitivity; levels and reverb; chalkboard VJ view.",
+  "how": "Grab any bob (the chalk circles), pull it sideways and let go. Drag across empty board to brush through the strings like wind chimes. Press the number keys 1 to 9 to lift a pendulum, B (hold) or the BREEZE button for a gust, S to still them all, N to deal a card. PLAY (Space) adds a drone bed and two tape loops of unequal length underneath. Settings (G) hold the cycle, run-down, wind, key and the optional microphone; the deck (D) holds your sounds with the S and E trim handles; F is full screen.",
+  "play": "You play it the way you would tend a garden: start something, step back, and come back to nudge it. A wide pull makes a loud, slow-dying voice; a small push makes a whisper. Brushing through several bobs sets a cluster going that spreads out into a ripple of different speeds and, after one cycle, gathers back into a chord. Blowing into the microphone (only if you switch it on) or holding B is a breeze across the whole row. The less you do, the more you hear the system.",
+  "fonts": "family=Cabin+Sketch:wght@400;700&family=Architects+Daughter",
+  "try": [
+   "Load a single struck glass, cup or bowl into slot 1 and trim to the cleanest strike with S and E. Set PENDULUMS to 12 and brush through all of them once: you hear one sound spread into a slow, tuned ripple and come back together.",
+   "Put two long recordings into the tape slots (3 and 4), such as rain on a window and a radio between stations. Raise TAPE and lower WIND so each pendulum reads its own stretch of tape at the top of every swing.",
+   "Turn on the microphone in Settings and breathe slowly across it for a minute while PLAY runs the drone bed. Turn AUTO CARDS on and leave the room: when you come back, the garden will have changed itself."
+  ],
+  "manifesto": {
+   "name": "Generative ambient practice: set a system going, let it run down, and tend it with gentle nudges rather than composing every note",
+   "short": "Set going and tended",
+   "author": "Inspired by generative and ambient studio practice from the 1970s onwards (systems of unequal loops, prompt cards and the studio as an instrument) and by the pendulum-wave demonstration used in physics teaching",
+   "year": "1970s to now (the music); 17th century onwards (the pendulum)",
+   "where": "Studios, installations and physics classrooms",
+   "ideas": [
+    "In our words: instead of writing every note, you can design a small system with simple rules and listen to what it does. The composer becomes more of a gardener than an architect.",
+    "In our words: parts that repeat at different lengths drift in and out of step, so a handful of loops can make music that does not repeat for a very long time.",
+    "In our words: some ambient music is meant to work both ways: it should reward close listening, and it should also sit quietly in a room and be ignored.",
+    "In our words: a deck of short written prompts can unstick a session by asking you to do something sideways, such as removing a part or doing nothing.",
+    "In our words: a pendulum's period depends on its length, not on how far you swing it. Hang pendulums whose lengths are chosen so each makes one more swing per cycle than its neighbour, and they fall out of step into waves and snakes and then line up again."
+   ],
+   "quotes": [],
+   "system": "Pendulum k makes (SWINGS + k) swings in each CYCLE, so its period is CYCLE / (SWINGS + k); its drawn length follows the real rule that length grows with the square of the period. The motion is integrated each frame with real pendulum physics, damped so that each swing loses half its size in HALF-LIFE seconds. Each time a bob passes the bottom it fires its slot (pendulums take turns between glass, felt piano and low string), at a scale degree that rises from the longest to the shortest pendulum by SPREAD steps, louder for wider swings. At each turning point it plays a short stretch of tape A or B, starting at a place on the tape that belongs to that pendulum. WIND adds small random pushes. When most of the pendulums swing in step again, a card is dealt; with AUTO CARDS on, its suggestion is carried out (remove one, bring one back, lift the quietest, still all but one, move up a fifth, or simply leave it alone). PLAY adds a drone bed every 16 beats and two tape loops that repeat every 23 and 37 beats, so they rarely meet.",
+   "dubious": "The cards are written for this tool in our own words and are not taken from any published deck. Real pendulums are not perfectly in tune with each other; the small errors are part of the sound here, because the physics is not simplified to perfect sine waves."
+  },
+  "design": {
+   "name": "Blackboard chalk lecture diagrams: hand-lettered chalk headings, ruled tables, formulas and diagrams on green slate, with coloured chalk and half-erased marks (classrooms and lecture theatres, 19th century to now)",
+   "short": "Blackboard chalk lecture",
+   "who": "Teachers and lecturers, anonymous",
+   "era": "19th century to now",
+   "hallmarks": [
+    "Hand-lettered chalk on a dark green board, slightly rough and uneven, with a ruled-off heading; here the title and the formula for a pendulum's period.",
+    "Diagrams built from straight chalk lines with labels and a small table of results; here each pendulum's period and swings per cycle are chalked up as you play.",
+    "Coloured chalk (yellow, pink) for emphasis, and the ghosts of earlier work half rubbed out; here the arcs of each swing and the smudges left behind."
+   ],
+   "works": [
+    "Look up photographs of mathematicians' and physicists' blackboards preserved after lectures",
+    "Search for 19th-century classroom chalkboard drawing manuals and blackboard art",
+    "Look up pendulum-wave demonstrations in physics teaching collections"
+   ]
+  },
+  "no": "123",
+  "slug": "pendulum-garden",
+  "file": "tools/123-pendulum-garden.html"
+ },
+ {
+  "title": "Hocket Hands",
+  "deep": true,
+  "category": "music theory",
+  "date": "2026-11-30",
+  "interaction": "Typing rhythm: type anything on the computer keyboard; your left hand and right hand become two hocketing voices sharing one melody, the space bar is the hiccup, and the rhythm of your typing becomes the loop",
+  "interaction_family": "Typing rhythm",
+  "kicker": "MUSIC THEORY · HOCKET: ONE MELODY SHARED BETWEEN VOICES, EACH SINGING WHERE THE OTHER RESTS",
+  "bpm": 96,
+  "idea": "Hocket is the old technique of sharing one melody between two or more voices, so that each sings only some of the notes and rests while the other sings. Touch typing already works like this: the left hand and the right hand take turns. Hocket Hands makes the computer keyboard into a hocket. Every key you press sings the next note of one shared line; keys under the left hand sing in one voice and keys under the right hand in the other; the space bar is a hiccup, a rest. The rhythm of what you type, quantised as much as you like, becomes a loop, and up to four typed loops interlock.",
+  "controls": "7 slots (voice A, voice B, voice C, pulse, drone, hiccup, key click); split (two hands, or three keyboard rows for three voices); melody (one shared line, or each letter its own note); line length and a NEW LINE button; key, scale, voice B octave; tempo; quantise; loop length (auto, 1, 2 or 4 bars); phrase gap; levels for each voice, pulse, drone, hiccup, key clicks; reverb and delay; telegram-form VJ view.",
+  "how": "Click the telegram form and type anything with both hands. Each key sings the next note of the line; left-hand keys sing voice A, right-hand keys voice B, and space is a rest. Press Enter (or pause) and what you typed becomes a loop that plays with the pulse; Backspace removes the last loop. Esc leaves typing so the usual shortcuts work (Space play, R record, D deck, F full screen, G settings); click the form to type again. No keyboard? Click the keys drawn on the form.",
+  "play": "You play it by typing, so the instrument is a sentence. Words that alternate hands (such as 'their', 'height', 'turkey') hocket quickly between the voices; words typed by one hand (such as 'were', 'only', 'pump') give one voice a solo run while the other rests. The speed and hesitations of your typing are the rhythm, and QUANTISE decides how much of your own timing survives. Type a phrase, press Enter, type a second phrase that answers it, and the loops interlock into a hocket you could not have planned.",
+  "fonts": "family=Special+Elite&family=Oswald:wght@400;600;700",
+  "try": [
+   "Record yourself singing one long held note on a vowel, load it into slot 1 and trim to the steadiest part with S and E. Load a different voice or a whistle into slot 2. Type 'their height' a few times and press Enter: your two voices now share one melody.",
+   "Switch SPLIT to three rows and load three short percussive sounds (a knock, a click, a tap) into slots 1 to 3. Type lines from a book with QUANTISE at 1 for a tight interlocking pattern, then at 0.3 so your own typing feel comes through.",
+   "Set MELODY to letters, so every letter keeps its own note. Type the same word in four loops at different speeds (press Enter after each) and listen to the word fold over itself."
+  ],
+  "manifesto": {
+   "name": "Hocket: one melodic line shared between two or more voices, each sounding only some notes and resting while the others sound",
+   "short": "Hocket",
+   "author": "Inspired by the hocket of medieval European polyphony (13th and 14th centuries) and by the interlocking parts found in many traditions, such as paired panpipes in the Andes, horn and pipe ensembles in Central and Southern Africa, and interlocking figuration in Balinese gamelan",
+   "year": "13th to 14th centuries (the European name); much older and worldwide (the practice)",
+   "where": "Cathedral polyphony and ensemble traditions worldwide",
+   "ideas": [
+    "In our words: in a hocket a single tune is split between performers note by note, so no one plays the whole line but together they make it.",
+    "In our words: the name is usually linked to the word for a hiccup, because each voice keeps stopping short, and the gaps are as important as the notes.",
+    "In our words: medieval writers described it as a way of cutting the melody; composers of motets used it for brilliant, breathless passages, and church authorities sometimes complained it was too showy.",
+    "In our words: in many ensemble traditions, players with one or two notes each lock their parts together so the melody and rhythm only exist when everyone plays.",
+    "In our words: interlocking parts reward listening for the whole rather than for one player, and the rhythm of who plays next becomes a second layer of music."
+   ],
+   "quotes": [],
+   "system": "The shared line is a melody of LINE LENGTH notes in the chosen key and scale (press NEW LINE for another). Each key you press sings the next note of the line. With SPLIT on two hands, keys normally struck by the left hand in touch typing (Q W E R T, A S D F G, Z X C V B and the digits 1 to 5) sing in voice A (slot 1) and the rest in voice B (slot 2, VOICE B OCTAVE higher or lower if you like); with SPLIT on rows, the top, home and bottom rows sing voices A, B and C. The space bar plays a soft hiccup (slot 6) and skips a note, so the line moves on in silence. With MELODY on letters, each letter has its own scale degree instead. The time of every key press is noted. After PHRASE GAP seconds of silence, or when you press Enter, the phrase is quantised towards the nearest sixteenth note by QUANTISE (0 keeps your timing, 1 snaps it) and becomes a loop of AUTO length or a fixed number of bars, played against a pulse and a drone when PLAY is on. Up to four loops play at once.",
+   "dubious": "The split of keys between hands follows standard touch-typing practice on a UK QWERTY keyboard; on other layouts the keys still work but the hands may differ. The examples of interlocking traditions are given in general terms only."
+  },
+  "design": {
+   "name": "Telegram form: printed telegraph forms with ruled boxes and office stamps, onto which strips of printed ticker tape are pasted in capital letters, with STOP between sentences (telegraph offices, late 19th to mid 20th century)",
+   "short": "Telegram form",
+   "who": "Post and telegraph offices, anonymous printers and clerks",
+   "era": "Late 19th to mid 20th century",
+   "hallmarks": [
+    "A printed form with a bold heading, small-capital field labels and ruled boxes for counts, times and offices; here the shared melody is printed in the word-count boxes.",
+    "Strips of paper tape pasted on the form, each carrying the message in typewriter capitals; here each typed phrase becomes a strip, with each letter placed at the moment you typed it.",
+    "STOP between sentences, a date stamp and a red rule; here STOP closes each loop and a stamp shows its length."
+   ],
+   "works": [
+    "Look up early 20th-century telegram forms in postal museum collections",
+    "Search for telegraph ticker tape and stock ticker machines",
+    "Look up typewriter type specimens and telegraph code books"
+   ]
+  },
+  "no": "124",
+  "slug": "hocket-hands",
+  "file": "tools/124-hocket-hands.html"
+ },
+ {
+  "title": "Critical Slope",
+  "deep": true,
+  "category": "nature/philosophy",
+  "date": "2026-11-30",
+  "interaction": "Pouring sand: hold the pointer down to pour a stream of grains; the pile steepens to its critical slope and avalanches of every size play themselves (tilt the table with a spirit level you drag, or with the device's tilt sensor, optional)",
+  "interaction_family": "Pouring and piling",
+  "kicker": "NATURE · SELF-ORGANISED CRITICALITY: POUR SAND ONE GRAIN AT A TIME AND THE AVALANCHES COME IN EVERY SIZE",
+  "bpm": 90,
+  "idea": "Pour sand onto a table one grain at a time and the pile grows steeper until it reaches a critical slope. From then on, each new grain may do nothing, nudge a few neighbours, or set off an avalanche down the whole face, and small slides are common while huge ones are rare. Critical Slope makes that pile an instrument: the grains tick as they settle, slides hiss, big avalanches boom like a singing dune, grains falling off the edge of the table click, and each new layer of sand is a new colour, so the pile becomes a geological section of everything you poured.",
+  "controls": "7 slots (grain tick, slide hiss, dune boom, edge fall, ground pulse, drone, strata bell); critical slope, pour rate, pour spread, grain size (columns), tilt, auto pour and its rate, boom threshold, grains per bed, pitch range, key, scale, tempo; optional device tilt; levels and reverb; a geological-section VJ view with a log of avalanche sizes.",
+  "how": "Hold the mouse (or a finger) down over the table to pour sand; move while pouring to build ridges. When the slope is steep enough, every grain can start an avalanche, and you hear it. Drag the bubble in the spirit level under the table to tilt it (or switch on device tilt in Settings). Press A for auto pour, E to clear the table, [ and ] to tilt. PLAY (Space) adds a ground pulse that quickens as the pile nears the critical state, and a drone that follows the height of the pile. Settings (G) hold the slope, pour, key and the optional tilt sensor; the deck (D) holds your sounds with the S and E trim handles; F is full screen.",
+  "play": "You play it by pouring, which means you control the cause but not the effect. Pour slowly in one place and you hear tension build, then release in slides of every size. Pour along a line and the whole face can go at once. Tilt the table and the sand runs downhill in long hissing slides. The art is in the waiting: the pile decides when the big one comes, and the log on the right shows that the sizes follow a pattern of many small and few large.",
+  "fonts": "family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Archivo+Narrow:wght@400;600;700",
+  "try": [
+   "Record yourself pouring rice or sugar into a bowl, load it into slot 2 (slide hiss) and trim to the steadiest stretch with S and E. Load one grain of the same recording, trimmed very short, into slot 1. Now the pile sounds like your own kitchen.",
+   "Load a long low hum (a fridge, a boat engine, a cello string) into slot 3 and lower BOOM THRESHOLD: every medium avalanche now makes the pile sing like a dune.",
+   "Turn on AUTO POUR, set a slow rate and press PLAY, then leave it for ten minutes. Come back and read the layers: each colour is a stretch of time, and the slips in the beds show where the big avalanches went."
+  ],
+  "manifesto": {
+   "name": "Self-organised criticality: a slowly driven system, such as a sandpile, organises itself to a critical state where disturbances of all sizes occur, many small and few large",
+   "short": "Self-organised criticality",
+   "author": "Inspired by the sandpile model of self-organised criticality published by three physicists in 1987, and by the singing (booming) dunes described by travellers and studied by physicists",
+   "year": "1987 (the sandpile model); singing dunes described for centuries",
+   "where": "Statistical physics, geology and desert acoustics",
+   "ideas": [
+    "In our words: add grains to a pile one by one and it steepens until it reaches a critical slope. Nobody tunes it there; the pile finds that slope by itself.",
+    "In our words: at the critical slope, one grain can do nothing or start a slide of any size. Small slides are very common and large ones are rare, in a regular pattern called a power law.",
+    "In our words: the same pattern has been claimed for earthquakes, forest fires, solar flares and even traffic jams, though how far the idea really explains them is still argued over.",
+    "In our words: some desert dunes boom or sing with a low hum when their sand avalanches down the slip face, a sound that can last for minutes and carry for kilometres.",
+    "In our words: sand laid down over time builds beds, and a section through them is a record of when and how it arrived. A cliff is a history you can read."
+   ],
+   "quotes": [],
+   "system": "The table is divided into GRAIN SIZE columns. While you hold the pointer down, sand is added near the pointer at POUR RATE, scattered by SPREAD. Every frame the pile is relaxed: wherever the step between two neighbouring columns is greater than CRITICAL SLOPE (made easier downhill and harder uphill by TILT), a grain slides to the lower side, and a grain at either end of the table falls off if the step to the floor is too great. Each slide plays a grain tick (slot 1) at a scale degree set by its column, up to four per frame; a running avalanche adds slide hiss (slot 2); when an avalanche ends, its size is logged, and if it moved more than BOOM THRESHOLD grains the dune boom (slot 3) sounds, longer and louder for bigger slides. Grains falling off the edges click (slot 4). Every GRAINS PER BED grains poured, a new bed (colour) begins and the strata bell rings (slot 7). With PLAY on, the ground pulse plays on the beat, adding off-beats and then sixteenths as the average slope approaches the critical slope, and a drone every two bars follows the mean height of the pile.",
+   "dubious": "This pile is a simplified model in one dimension (a section through a pile), not a simulation of real sand grains. Real sandpiles do not always show clean power laws, and the singing of dunes depends on dry, well-sorted grains and is still being studied."
+  },
+  "design": {
+   "name": "Geological survey section: coloured cross-sections of rock beds with a legend of coloured boxes, a title block, scale bar and fine engraved lettering (national geological surveys, 19th and 20th centuries)",
+   "short": "Geological survey section",
+   "who": "Geological survey draughtsmen, engravers and colourists, mostly anonymous",
+   "era": "19th and 20th centuries",
+   "hallmarks": [
+    "Beds of rock shown as bands of flat colour in a cross-section, stacked in the order they were laid down; here every bed of sand you pour gets its own colour.",
+    "A legend of small coloured boxes with italic names and a title block with sheet number and scale; here the legend lists your beds and the title block names the sheet.",
+    "Fine hatching for bedrock, a horizontal scale bar and compass-point labels at each end of the section."
+   ],
+   "works": [
+    "Look up 19th-century geological survey maps and sections in national survey archives",
+    "Search for hand-coloured geological cross-sections of coastlines and cliffs",
+    "Look up the first national geological maps of the early 19th century"
+   ]
+  },
+  "no": "125",
+  "slug": "critical-slope",
+  "file": "tools/125-critical-slope.html"
+ },
+ {
+  "title": "Air Loops",
+  "deep": true,
+  "category": "art manifesto",
+  "date": "2026-11-30",
+  "interaction": "Flying: steer a stunt plane with the pointer over a landscape seen from the air; hold the button for a smoke trail that plays the melody of your altitude, and close a loop in the sky to keep that figure as a musical loop",
+  "interaction_family": "Flying and steering",
+  "kicker": "ART MANIFESTO · AEROPAINTING (1929): THE EARTH SEEN FROM A MOVING PLANE, REMADE BY LOOPS AND DIVES",
+  "bpm": 112,
+  "idea": "In 1929 a group of Italian painters published a manifesto for painting the world as seen from an aeroplane: no fixed viewpoint, a landscape that turns and tilts beneath you, and forms made by speed, loops and dives. Air Loops puts you in the cockpit. You steer a small stunt plane over fields, a river, hills and a town; your altitude is the pitch of a smoke-trail melody, the ground beneath you chooses the chords, and every time you fly a full loop the figure you drew in the sky becomes a musical loop that keeps playing.",
+  "controls": "8 slots (lead, engine, kick, hat, pad, river wash, town clicks, loop bell); tempo, key, scale, pitch range, note rate (how often the smoke sings), speed and turn rate, loop length rounding, number of kept figures, terrain seed; levels for lead, figures, engine, drums, pad, river, town, bell; reverb and delay; air-show programme VJ view.",
+  "how": "Move the pointer over the landscape and the plane turns towards it. Hold the mouse button down for smoke: the plane sings a note every few steps, higher the higher it flies on the screen. Keep holding and fly a full circle (or just hold the pointer still and the plane will circle it): when the loop closes, its notes are kept as a figure that repeats. The ground under the plane picks the chord (fields, river, hills, town). S toggles smoke from the keyboard, Backspace drops the newest figure, C clears them, T draws a new landscape. Settings (G) hold tempo, key, speed and levels; the deck (D) holds your sounds with the S and E trim handles; F is full screen.",
+  "play": "You play it by flying, so a melody is a manoeuvre. A climb is a rising line, a dive a falling one, a tight turn a quick figure, a wide sweep a slow one. Because the loop is kept only when you have turned a full circle, the shapes you make in the sky decide the lengths of your loops, and several loops of different sizes overlap into phrases that drift against each other. Where you fly matters too: circle over the river and the harmony darkens; cross the town and it brightens.",
+  "fonts": "family=Big+Shoulders+Display:wght@600;800;900&family=Libre+Franklin:ital,wght@0,400;0,600;1,400",
+  "try": [
+   "Record yourself singing 'ahh' on one steady note, load it into slot 1 and trim to the cleanest part with S and E. Now each loop you fly is sung in your own voice.",
+   "Load a recording of a real engine, a fan or a hair dryer into slot 2 (engine) and trim a steady section: its pitch follows your dives and climbs.",
+   "Fly three loops of different sizes (one tight, one medium, one wide) and set LOOP ROUNDING to 1 beat, so their lengths do not match: the three figures drift in and out of step like formation flyers."
+  ],
+  "manifesto": {
+   "name": "Manifesto of Aeropainting (Manifesto dell'aeropittura): painting the shifting perspectives of flight, the earth seen from a moving plane",
+   "short": "Aeropainting",
+   "author": "Inspired by the Manifesto of Aeropainting, published in Italy in 1929 and signed by a group of Futurist painters and writers",
+   "year": "1929",
+   "where": "Italy (later Futurism)",
+   "ideas": [
+    "In our words: the view from an aeroplane changes everything about how a landscape looks, because the viewer is moving fast and the viewpoint keeps turning, so painting should no longer use one fixed point of view.",
+    "In our words: from the air, fields, rivers and towns become shapes and colours in a turning pattern, and a loop or a dive remakes that pattern in seconds.",
+    "In our words: speed, height and manoeuvre are themselves materials for art, not just subjects to depict.",
+    "In our words: the movement wanted a new art for a new machine age, celebrating flight and the modern world.",
+    "In our words: aeropainting became a major strand of Futurism in the 1930s; the movement's close ties to the Fascist regime of the time are part of its history and should be remembered alongside its art."
+   ],
+   "quotes": [],
+   "system": "The plane always flies forward at SPEED and turns towards the pointer at up to TURN RATE (with no pointer it circles on autopilot). While smoke is on (button held, or S), every NOTE RATE steps the lead voice (slot 1) sings a scale degree set by the plane's height on the screen across PITCH RANGE, panned by its position, and the note is remembered. The plane's heading is tracked; when it has turned a full circle since smoke began or since the last figure, the notes from that circle become a figure whose length is the number of steps it took, rounded to LOOP ROUNDING, and the figure repeats until you remove it (up to KEPT FIGURES at once, each an octave or so apart). Every bar the ground under the plane chooses the chord: fields give the tonic, the river the relative minor, the town the subdominant and the hills the dominant, played on the pad (slot 5) with kick and hats. Over the river a wash (slot 6) plays; over the town, clicks (slot 7). The engine (slot 2) loops underneath, faster in dives and slower in climbs.",
+   "dubious": "The manifesto is paraphrased, not quoted. The mapping of terrain to chords and of height to pitch is this tool's own invention."
+  },
+  "design": {
+   "name": "Air-show programme: two-colour printed programmes for flying displays and air pageants, with huge condensed headlines, roundels, speed lines and a numbered programme of events (1920s and 1930s)",
+   "short": "Air-show programme",
+   "who": "Commercial printers and poster artists, mostly anonymous",
+   "era": "1920s and 1930s",
+   "hallmarks": [
+    "Huge condensed capitals set on a slant with speed lines, printed in two colours (here red and navy) on cream; here the masthead and the plane's roundel.",
+    "A numbered programme of events with times; here every figure you fly is added to the programme with its length and the ground it was flown over.",
+    "Halftone dots and flat colour areas for skies and landscapes; here the landscape seen from above, printed in flat patches."
+   ],
+   "works": [
+    "Look up air pageant and flying display programmes from the 1920s and 1930s in aviation museum collections",
+    "Search for interwar aviation posters and timetables of early airlines",
+    "Look up Futurist aeropainting (aeropittura) works in museum collections"
+   ]
+  },
+  "no": "126",
+  "slug": "air-loops",
+  "file": "tools/126-air-loops.html"
  }
 ]

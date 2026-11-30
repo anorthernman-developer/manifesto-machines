@@ -45,23 +45,32 @@ def first_sentences(s, n=2):
     parts = re.split(r'(?<=[.!?])\s+', s.strip()); out = ' '.join(parts[:n]); return out
 def date_for(no):
     n = int(no); return '2026-10-26' if n <= 35 else '2026-10-27'
+def family(m):
+    # interaction family: explicit in META from 122 on; for older tools a coarse backfill from the how-to text
+    if m.get('interaction_family'): return m['interaction_family']
+    h = (m.get('how', '') + ' ' + (m.get('controls') or '')).lower()
+    if re.search(r'\b(draw|paint|scribble|sketch)', h): return 'Drawing and painting on a canvas'
+    if re.search(r'\btyp(e|ing)\b', h): return 'Typing words (text box)'
+    if 'drag' in h: return 'Dragging things on a canvas'
+    if 'click' in h: return 'Clicking or placing on a canvas'
+    return 'Panel controls (sliders, buttons, grids)'
 cat = []
 for m in metas:
     M, D = m['manifesto'], m['design']
     cat.append({'number': m['no'], 'title': m['title'], 'category': m.get('category') or BACKFILL_CAT.get(m['no'], 'art manifesto'),
                 'source': M['name'], 'source_short': M['short'], 'author': M['author'], 'year': M['year'], 'design_homage': D['short'], 'design_short': D['short'], 'design_credit': D['name'],
-                'idea': m['idea'], 'controls': m.get('controls') or first_sentences(m['how'].replace('Press PLAY. ', ''), 2),
+                'idea': m['idea'], 'interaction_family': family(m), 'interaction': m.get('interaction') or family(m), 'controls': m.get('controls') or first_sentences(m['how'].replace('Press PLAY. ', ''), 2),
                 'deep': bool(m.get('deep')), 'gemini': bool(m.get('gemini')), 'date': m.get('date') or date_for(m['no']), 'file': m['file'], 'thumb': f"screenshots/thumbs/{m['no']}-{m['slug']}.png", **({'live': m['live'], 'live_repo': m.get('live_repo', ''), **({'live_label': m['live_label']} if m.get('live_label') else {})} if m.get('live') else {})})
 json.dump(cat, open('catalogue.json', 'w'), indent=1, ensure_ascii=False)
 # ---------- index.html: searchable, filterable catalogue built from catalogue.json (data inlined so it also works from disk) ----------
 open('index.html', 'w').write(open('src/index.template.html').read().replace('/*CATALOGUE*/[]', json.dumps(cat, ensure_ascii=False)).replace('{{N}}', str(len(cat))))
-rows = '\n'.join(f"| {c['number']} | {c['category']} | {c['source']} | {c['year']} | {c['author']} | {c['design_homage']} (inspired by {c['design_credit']}) | {c['date']} | [{c['file']}]({c['file']}) |" for c in cat)
+rows = '\n'.join(f"| {c['number']} | {c['category']} | {c['source']} | {c['year']} | {c['author']} | {c['design_homage']} (inspired by {c['design_credit']}) | {c['interaction_family']} | {c['date']} | [{c['file']}]({c['file']}) |" for c in cat)
 open('LEDGER.md', 'w').write(f"""# Ledger
 
-Every source idea and design style used so far. Since 27 Oct 2026 the daily routine adds five tools a day (one each: found-sound production, generative systems, music theory, nature/philosophy, art manifesto) and must not reuse a source idea or a design style/designer already in this table. The same data, with one-line ideas and control summaries, is in [catalogue.json](catalogue.json).
+Every source idea and design style used so far. Since 27 Oct 2026 the daily routine adds five tools a day (one each: found-sound production, generative systems, music theory, nature/philosophy, art manifesto) and must not reuse a source idea or a design style/designer already in this table. From 30 Nov 2026 each new tool also invents its own way to play, and its interaction family must not repeat one used before (families for tools 01 to 121 are a coarse backfill from their how-to text; catalogue.json has the full interaction for 122 on). The same data, with one-line ideas and control summaries, is in [catalogue.json](catalogue.json).
 
-| # | Category | Source idea | Year | Author(s) | Design style (inspired by) | Date | File |
-|---|---|---|---|---|---|---|---|
+| # | Category | Source idea | Year | Author(s) | Design style (inspired by) | Interaction (way to play) | Date | File |
+|---|---|---|---|---|---|---|---|---|
 {rows}
 """)
 lst = '\n'.join(f"| {c['number']} | [{c['title']}]({c['file']}) | {c['category']} | {c['source']} ({c['author']}, {c['year']}) | {c['design_homage']} (inspired by {c['design_credit']}) | {c['idea']} |" for c in cat)
