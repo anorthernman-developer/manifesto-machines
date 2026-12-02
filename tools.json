@@ -6226,5 +6226,286 @@
   "no": "126",
   "slug": "air-loops",
   "file": "tools/126-air-loops.html"
+ },
+ {
+  "title": "Loop Digging",
+  "deep": true,
+  "category": "found-sound production",
+  "date": "2026-12-02",
+  "interaction": "Metal detecting: sweep a detector coil over a beach made of your long recording; it beeps faster and higher over good loop points and lets you hear the sand under the coil; hold the mouse still to dig, and the loop you dig up joins the groove",
+  "interaction_family": "Metal detecting (sweep and dig)",
+  "kicker": "FOUND-SOUND PRODUCTION · DIGGING: HUNTING A LONG RECORDING FOR THE FEW SECONDS THAT LOOP",
+  "bpm": 122,
+  "idea": "Producers who sample spend most of their time digging: listening through long records, phone recordings and field tapes for the two seconds that loop perfectly. Loop Digging turns that hunt into beachcombing. Your recording becomes a beach, the detector reads every spot for how well a loop starting there would repeat, and when it sings you dig. Each find drops into a house or garage groove at the right length for the tempo; four finds and the filter opens, the riser climbs and the drop lands.",
+  "controls": "8 slots (the beach recording, kick, clap, hat, bass, pad, riser, detector voice); loop length in bars, dig time, snap search width, finds needed for the drop, drop length, groove (house or garage), swing, tempo, key and scale, chop density in the drop; detector, preview and find levels; drums, bass, pad, riser and reverb levels; a vaporwave VJ view.",
+  "how": "Move the mouse over the beach (the striped strip of sand drawn from your recording). The detector beeps faster and higher over good loop points and you hear the sound under the coil. Hold the mouse still to dig: the best loop within reach is snapped to a hit and starts looping in the groove. Dig four and the drop comes. Click a find in the tray to mute it, B buries every find, X drops now, 1 to 4 mute finds. PLAY (Space) runs the groove on its own. Settings (G) hold loop length, groove and key; the deck (D) holds your sounds with the S and E trim handles (trimming slot 1 chooses which part of your recording is the beach); F is full screen.",
+  "play": "You play it like a beachcomber with a metal detector. Sweep slowly and listen: the beeps tell you where a loop would repeat cleanly, and the sound under the coil tells you what it is. When you hear something you like, stop and hold to dig. The digging is the arranging: each find is a layer, the order you dig them is the order they arrive, and the fourth find opens the filter for the drop. Bury them all and start a new stretch of beach.",
+  "fonts": "family=VT323&family=Montserrat:wght@400;700;900",
+  "try": [
+   "Load a long phone recording from a party, a market or a car journey into slot 1 and trim it with S and E to the most promising minute. Sweep the whole beach slowly and dig only where the detector races.",
+   "Set LOOP LENGTH to half a bar and dig four tiny loops from one spoken voice memo: they stack into a stuttering vocal hook over the garage groove.",
+   "Load an old record you own, set the tempo to its speed (count it with the clap) and dig a one-bar break, then a two-bar chord loop from somewhere else on the same record."
+  ],
+  "manifesto": {
+   "name": "Digging: hunting through long recordings for the few seconds that loop, the everyday craft of sampling-based house, garage and hip-hop producers",
+   "short": "Digging for loops",
+   "author": "Inspired by the crate-digging practice of sampling producers since the 1980s, who search records, tapes and phone recordings for usable loops",
+   "year": "1980s to now",
+   "where": "Sampling culture, from record shops to phone voice memos",
+   "ideas": [
+    "In our words: most of sampling is listening. A long recording is searched, often for hours, for the short stretch that can repeat without sounding like a repeat.",
+    "In our words: a good loop usually starts on a hit, lasts a whole number of beats at the tempo you want, and ends sounding like its own beginning, so the join cannot be heard.",
+    "In our words: what you dig up and in what order is already the arrangement. A track can be built simply by adding finds one at a time and then opening the filter for the drop.",
+    "In our words: the source matters less than the ear. A car journey, a busker or a kitchen can hold a better loop than a famous record, and it is your own.",
+    "In our words: sample only what you have the right to use; your own recordings are always safe to dig."
+   ],
+   "quotes": [],
+   "system": "Slot 1 (trimmed with S and E) is laid out as the beach. Its loudness is measured a hundred times a second. For every spot, the detector scores how good a loop of LOOP LENGTH bars (at the tempo) starting there would be: half the score is how alike that stretch is to the stretch after it, a third is how strongly a hit starts there, and the rest is how smoothly the end meets the start. If the beach is shorter than two loops, the loop length is halved until it fits. The beep rate and pitch follow the score under the coil, and a short grain of the recording plays as you move. Holding still for DIG TIME digs: the best-scoring spot within SNAP WIDTH is chosen, and that loop is played on every loop boundary of the groove at exactly its length. The drums run through a low-pass filter that opens as finds are added; when FINDS FOR THE DROP is reached, a two-bar riser runs and then the drop: filter open, full drums, bass and pad stabs, and the first find chopped into eighths at CHOP DENSITY, for DROP LENGTH bars.",
+   "dubious": "The loop score is a rough guide based on loudness alone, not pitch or harmony, so it finds rhythmic loops better than smooth ones; trust your ears over the beeps."
+  },
+  "design": {
+   "name": "Vaporwave: an internet art and music aesthetic of the early 2010s, with pastel pink and cyan gradients, sunsets over perspective grids, old operating-system windows and wide-spaced lettering",
+   "short": "Vaporwave",
+   "who": "Anonymous online musicians and designers of the early 2010s",
+   "era": "early 2010s",
+   "hallmarks": [
+    "Pastel gradients of pink, violet and cyan, with a striped setting sun over a glowing perspective grid; here the sun sits behind the beach and pulses with the groove.",
+    "Old desktop windows with bevelled grey frames and blue title bars, used as decoration; here each find is a little window in the tray, named like an old file.",
+    "Wide-spaced full-width lettering and slowed-down nostalgia; here the title is spaced out across the sky and the beach is made from your own past recordings."
+   ],
+   "works": [
+    "Search for vaporwave album artwork from the early 2010s",
+    "Look up the perspective-grid sunset motif in 1980s synth album covers that vaporwave borrowed",
+    "Search for screenshots of mid-1990s desktop operating systems and their bevelled window frames"
+   ]
+  },
+  "no": "127",
+  "slug": "loop-digging",
+  "file": "tools/127-loop-digging.html"
+ },
+ {
+  "title": "Woven Automaton",
+  "deep": true,
+  "category": "generative systems",
+  "date": "2026-12-02",
+  "interaction": "Weaving: flick a shuttle across a loom; a simple rule (the tie-up) decides which warp threads lift for each new row, and the shuttle plucks every lifted thread as it passes, at the speed you threw it; the cloth you weave is then read back slowly as an ambient score",
+  "interaction_family": "Weaving (throwing a shuttle)",
+  "kicker": "GENERATIVE SYSTEMS · CELLULAR AUTOMATA: ONE ROW AND ONE SIMPLE RULE, WOVEN INTO AN ENDLESS CLOTH",
+  "bpm": 72,
+  "idea": "A cellular automaton is a row of cells, each on or off, and a rule that decides every cell of the next row from the three cells above it. That is all, yet some rules weave triangles inside triangles, some settle into stripes and some never repeat. A loom does the same job: each pass of the shuttle makes one new row from the threads that are lifted. Woven Automaton joins the two. You throw the shuttle, the rule lifts the threads, the shuttle plucks them as it passes, and the cloth grows into a score that the loom keeps playing quietly, like a garden you tend rather than a building you design.",
+  "controls": "7 slots (warp pluck, weft pad, reed thud, shuttle swish, bass, repeat bell, loom room); the rule (eight treadles, or presets such as 30, 90, 110 and 184), number of warp threads, edges (wrap or fixed), seed (one thread, random, or your own), auto shuttle and how often, pattern length read back, tempo, key and scale, lowest note; levels and reverb; a weaving-draft VJ view.",
+  "how": "Flick (or drag) across the loom, from one side to the other, in the band under the cloth: that throws the shuttle. The rule lifts some warp threads for the new row and the shuttle plucks each lifted thread as it passes, so a fast flick is a fast, loud strum and a slow drag is a slow one. Click the eight treadles in the tie-up (or press 1 to 8) to change the rule; click a thread number at the top to flip it in the newest row. T throws the shuttle for you, C cuts the cloth and starts again. PLAY (Space) sets the loom going: the shuttle throws itself and the last rows of cloth are read back as a slow pad and bass. Settings (G) hold the rule, threads, seed and key; the deck (D) holds your sounds with the S and E trim handles; F is full screen.",
+  "play": "You play it like a weaver at a loom. Each throw of the shuttle is a strum, and its speed is your dynamics; the direction you throw is the direction of the strum. But you do not choose the notes: the rule does, from the row before. Your choices are when to throw, how fast, and which treadles to press, so you tend the pattern rather than compose it. Press PLAY and walk away, and the loom weaves on its own.",
+  "fonts": "family=Kalam:wght@400;700&family=Space+Mono:wght@400;700",
+  "try": [
+   "Load a single plucked note of your own (a guitar string, a kalimba, a tapped glass) into slot 1 and trim it with S and E to the attack and a little ring. Every lifted thread now plucks your instrument, tuned to the scale.",
+   "Load a long, soft recording (a held vowel, a bowed string, wind) into slot 2 and set PATTERN LENGTH to 16: the cloth is read back as a slow, changing pad made of your own sound.",
+   "Try rule 30 with a single seed thread, then rule 90, then 184 with a random seed, and throw the shuttle at a steady pace each time. Listen for which rules repeat (the bell rings when the cloth comes back to a row it has already woven) and which never do."
+  ],
+  "manifesto": {
+   "name": "Cellular automata: a row of cells and a local rule that decides each next row, studied as a model of self-reproduction from the 1940s and catalogued as 256 elementary rules in the 1980s",
+   "short": "Cellular automata",
+   "author": "Inspired by the cellular automata studied by mathematicians from the 1940s and the 256 elementary one-dimensional rules catalogued in the 1980s, and by the punched-card looms of the early 1800s",
+   "year": "1940s (first models); 1980s (the elementary rules); punched-card looms from 1804",
+   "where": "Mathematics, computing and the history of weaving",
+   "ideas": [
+    "In our words: a cellular automaton is a line of cells, each on or off. A rule looks at each cell and its two neighbours and says whether that cell is on in the next row. There are only eight possible neighbourhoods, so a rule is just eight yes-or-no answers, which gives 256 rules.",
+    "In our words: very simple rules can make very complex patterns. Some rules die out, some freeze into stripes, some draw triangles inside triangles, and some look random forever.",
+    "In our words: nobody draws the picture. You choose the rule and the first row, and then the pattern makes itself, which is what generative music is about: design the system, not the piece.",
+    "In our words: a loom already works row by row. Each pass of the shuttle weaves one row, and which warp threads are lifted for it decides the pattern; punched-card looms of the early 1800s read those choices from cards, an ancestor of the computer program.",
+    "In our words: in a garden you set things going and then tend them. Here you throw, listen, and nudge the rule, rather than writing every note."
+   ],
+   "quotes": [],
+   "system": "There are THREADS warp threads, each tuned to a degree of the scale from LOWEST NOTE upwards, left to right. The newest row of cloth is the state of the automaton. When you throw the shuttle, the next row is worked out: for each thread, the rule's treadle for the pattern of that thread and its two neighbours in the row above (wrapping round at the edges, or treating them as off) decides whether it is lifted. As the shuttle passes each thread it plucks it (slot 1) if lifted, louder and brighter the faster it is moving, and ticks quietly over the others; reaching the far side beats the row in (slot 3). With PLAY on, AUTO SHUTTLE throws every so many beats, and a reading line steps through the last PATTERN LENGTH rows, one per beat, playing up to four lifted threads of each as a soft pad (slot 2) and the lowest as bass (slot 5) on the bar. If a new row matches one of the last 64, the cloth has entered a cycle and the bell rings (slot 6) and the length of the cycle is shown.",
+   "dubious": "Real looms lift threads by shafts and treadles in a tie-up, not by a neighbourhood rule; the tie-up here is a playful stand-in for the automaton's rule table."
+  },
+  "design": {
+   "name": "Weaving draft: the handweaver's squared-paper notation, with the threading along the top, the tie-up in a corner, the treadling down the side and the drawdown (the cloth) filling the middle",
+   "short": "Weaving draft",
+   "who": "Handweavers and weaving teachers, mostly anonymous, and printed pattern books",
+   "era": "18th century to now",
+   "hallmarks": [
+    "A squared-paper grid with four regions, threading, tie-up, treadling and drawdown, each filled square by square; here the threading is your warp notes, the tie-up is the rule and the drawdown is the music you have woven.",
+    "Two colours only, usually a dark dye such as indigo against undyed linen, so the structure reads at a glance; here the lifted threads are indigo.",
+    "Hand-written numbers and notes in pencil around the edges of the draft; here the row numbers, rules and cycle notes are written in a handwritten face."
+   ],
+   "works": [
+    "Look up 18th and 19th-century coverlet weaving drafts in museum textile collections",
+    "Search for handweaving pattern books with overshot drafts",
+    "Look up early punched-card loom pattern cards in science and textile museums"
+   ]
+  },
+  "no": "128",
+  "slug": "woven-automaton",
+  "file": "tools/128-woven-automaton.html"
+ },
+ {
+  "title": "Three Against Two",
+  "deep": true,
+  "category": "music theory",
+  "date": "2026-12-02",
+  "interaction": "Juggling: flick a ball up from either hand; the higher you toss it, the more beats it stays in the air (a 2 lands back in the same hand two beats later, a 3 crosses to the other hand three beats later), and the hands keep catching and re-throwing so every ball becomes its own repeating rhythm; click a ball in the air to snatch it",
+  "interaction_family": "Juggling (toss and catch)",
+  "kicker": "MUSIC THEORY · HEMIOLA AND CROSS-RHYTHM: THREE BEATS AGAINST TWO IN THE SAME SPAN OF TIME",
+  "bpm": 100,
+  "idea": "Hemiola is the old name for the ratio of three to two, and in music it means two ways of dividing the same span: six beats heard as two groups of three, or as three groups of two. Baroque dances throw it in just before a cadence, and in much West African and Afro-Cuban drumming two such rhythms run against each other all the time. Jugglers have their own number for it: a ball thrown to height 3 comes down three beats later, a 2 two beats later. Three Against Two lets you juggle the rhythm. Toss a 3 and a 2 and you hear the hemiola; add a 4 or a 5 and you have four against three or five against two, while the lamps show both groupings of the bar.",
+  "controls": "6 slots (twos voice, threes voice, other heights, downbeat bass, clave, snatch); tempo, beats per bar, accent pattern (hemiola alternation, always in twos, always in threes, none), melody (by height, climbing, fixed), chord progression, key and scale, gravity look, maximum balls; levels and reverb; presets for 3:2, 4:3, 5:2, a three-ball cascade and more; a pinball-backglass VJ view.",
+  "how": "Press on a hand (the flippers at the bottom), drag upwards and let go: the higher you drag, the higher the toss (the number shows its height in beats). The hands catch and re-throw every ball at the same height, so a 2 repeats every two beats and a 3 every three. Click a ball in the air to snatch it. Keys 1 to 7 toss a ball of that height from the next hand, X snatches every ball. PLAY (Space) adds the bar: a bass on the downbeat and claves that alternate between three groups of two and two groups of three, the classic hemiola. Settings (G) hold tempo, accents, melody and key; the deck (D) holds your sounds with the S and E trim handles; F is full screen.",
+  "play": "You play it by juggling. The height of each toss is a length of time, so you are choosing rhythms by throwing. Toss one ball to 2 and one to 3 and the hemiola appears by itself: the two balls meet on the downbeat every six beats. A low toss of 1 is a quick pass, a high 5 floats over everything. You never have to keep time, because the hands always catch on the beat; your job is choosing the heights and snatching balls out of the air when the pattern gets too busy.",
+  "fonts": "family=Monoton&family=Orbitron:wght@500;800&family=Exo+2:wght@400;700",
+  "try": [
+   "Load two short percussive sounds of your own (a knock on a table and a tap on a glass) into slots 1 and 2, trimmed tight with S and E. Toss a 2 and a 3 and you have a hemiola played on your kitchen.",
+   "Load a sung note into slot 2 and a spoken syllable into slot 1, set MELODY to climbing and toss two 3s and one 2: the threes walk up through the chord while the two keeps the pulse.",
+   "Press PLAY with ACCENTS on hemiola, toss nothing at first and just listen to the claves switch between two groups of three and three groups of two; then toss balls of 2 and 3 and hear which accents they agree with."
+  ],
+  "manifesto": {
+   "name": "Hemiola and cross-rhythm: three against two, the same span of time divided two ways at once",
+   "short": "Hemiola",
+   "author": "Inspired by the hemiola of Renaissance and Baroque music, by cross-rhythm in West African and Afro-Cuban drumming, and by the numbers jugglers use to write down throws",
+   "year": "an ancient Greek term; common in European music from the 1400s to the 1700s; juggling notation from the 1980s",
+   "where": "Music theory, dance music of many centuries, and the mathematics of juggling",
+   "ideas": [
+    "In our words: the Greek word hemiola means one and a half, the ratio of three to two. In rhythm it means a span of six beats felt either as two groups of three or as three groups of two.",
+    "In our words: in Baroque dances such as the courante and minuet, the bars just before a cadence often switch from threes to twos, so the music seems to stretch out and slow down without changing speed.",
+    "In our words: in much West African and Afro-Cuban drumming, three-against-two is not an effect but the ground: one part plays in threes while another plays in twos, and the listener can hear the whole either way.",
+    "In our words: a juggler counts a throw by how many beats it stays up. A 3 lands three beats later, in the other hand; a 2 lands two beats later, in the same hand; odd numbers cross and even numbers stay. A juggling pattern is therefore a rhythm, and two balls of different heights are a cross-rhythm.",
+    "In our words: the beat where both rhythms land together is the downbeat of their common cycle, every six beats for three against two, every twelve for four against three."
+   ],
+   "quotes": [],
+   "system": "There is a hidden beat at TEMPO. When you release a toss, its height h (1 to 7 beats) is read from how far you dragged upwards. The ball is given a landing time on the beat nearest to h beats later, so throws are always in time however they are released. Odd heights land in the other hand and even heights in the same hand. On every landing the ball sounds: twos with slot 1, threes with slot 2 and every other height with slot 3, at a pitch from MELODY (by height: a fixed chord tone for each height; climbing: up one chord tone per catch; fixed: the root) added to the root of the current chord of the PROGRESSION, which changes every bar of BEATS PER BAR beats. The hand then throws it again at the same height. With PLAY on, slot 4 plays the root on each downbeat and slot 5 plays claves on the accents: with ACCENTS on hemiola, bars alternate between two groups of three (accents on 1 and 4) and three groups of two (accents on 1, 3 and 5). The lamps at the top show both groupings and which balls agree with each.",
+   "dubious": "Real juggling patterns must be planned so that two balls never land in the same hand at once; here the hands can hold as many balls as you like, because the point is the rhythm, not the juggling."
+  },
+  "design": {
+   "name": "Pinball backglass: the painted glass panels at the top of pinball machines, with airbrushed neon colour, chrome lettering, score windows and rows of lamps (1960s to 1980s)",
+   "short": "Pinball backglass",
+   "who": "Pinball artists and glass screen-printers, mostly uncredited at the time",
+   "era": "1960s to 1980s",
+   "hallmarks": [
+    "Airbrushed fields of hot magenta, orange and electric blue over black, with starbursts; here the playfield glows behind the hands and flashes on every catch.",
+    "Chrome and outline lettering for the title, and score windows of glowing digits; here the score counts catches and the meter window shows the two groupings of the bar.",
+    "Rows of round lamps that chase and light up; here the beat lamps chase round the bar, with one row for groups of two and one for groups of three."
+   ],
+   "works": [
+    "Search for pinball backglass art of the 1970s in pinball museum archives",
+    "Look up how backglasses were screen-printed in reverse on the back of the glass",
+    "Search for 1960s pinball playfield art with flipper-and-bumper layouts"
+   ]
+  },
+  "no": "129",
+  "slug": "three-against-two",
+  "file": "tools/129-three-against-two.html"
+ },
+ {
+  "title": "Waggle Dance",
+  "deep": true,
+  "category": "nature/philosophy",
+  "date": "2026-12-02",
+  "interaction": "Dancing a waggle run: on the honeycomb, drag a straight run while wiggling side to side; the angle of the run from straight up (towards the sun) is the direction, the time it lasts is the distance and the number of wiggles is how many bees you recruit; the bees fly to that spot in the meadow and back, and every trip is a note",
+  "interaction_family": "Dancing (a waggle run)",
+  "kicker": "NATURE · THE WAGGLE DANCE: HONEYBEES TELL EACH OTHER WHERE THE FLOWERS ARE BY DANCING",
+  "bpm": 96,
+  "idea": "A honeybee that has found good flowers comes home and dances on the comb in the dark hive. She runs straight while waggling her body, loops back and runs again. The angle of the run from straight up tells the others the direction of the flowers compared with the sun, and the length of the waggling tells them how far. Waggle Dance makes that language an instrument. You dance on the comb; bees take your directions out into the meadow, and each round trip, out to a flower and back home, plays a note, so distance becomes rhythm and direction becomes pitch. The sun moves, so the same dance later points somewhere new.",
+  "controls": "7 slots (near flowers, middle flowers, far flowers, home delivery, hive hum, waggle buzz, comb tick); tempo, flight time per distance, trips each bee makes, most bees, quantise trips to the beat, sun (follows your clock, drifts, or fixed) and its drift speed, scouts that dance by themselves, key and scale; levels and reverb; a lantern-slide VJ view.",
+  "how": "On the honeycomb (the left window), press and drag a short straight line while wiggling side to side, then let go. Straight up the comb means towards the sun. The bees fly that way in the meadow (the right window): the longer your run lasted, the further they go, and the more you wiggled, the more bees follow. Each bee plays a note when it reaches its flower and a softer one when it gets home, again and again. Click a flower to let it wither. W makes a scout dance for you, C calls every bee home. PLAY (Space) adds the hive hum, the comb tick and scouts that dance by themselves. Settings (G) hold flight time, trips, sun and key; the deck (D) holds your sounds with the S and E trim handles; F is full screen.",
+  "play": "You play it by dancing, the way a bee does. A short run with lots of wiggles sends a crowd of bees to nearby flowers, which comes back as a quick, busy rhythm; a long, calm run sends a few bees far away, which comes back slowly. The angle you dance at picks the flower and so the note. You cannot make a bee play on demand: you can only tell them where to go, and the rhythm is how long the journey takes.",
+  "fonts": "family=Sorts+Mill+Goudy:ital@0;1&family=Josefin+Sans:wght@400;700",
+  "try": [
+   "Record a few seconds of bees, flies or any buzzing (a phone on a table, a kazoo) and load it into slot 6, trimmed to the buzziest part with S and E: every wiggle of your dance now buzzes with it.",
+   "Load three notes you have sung or played, low, middle and high, into slots 1, 2 and 3. Dance once near, once at middle distance and once far: three bees take your three notes round in three different rhythms.",
+   "Set SUN to follow your clock and dance the same angle now and again in two hours. The sun has moved, so the bees go somewhere else and the tune changes, just as it does for real bees."
+  ],
+  "manifesto": {
+   "name": "The waggle dance: honeybees communicate the direction and distance of food by dancing on the comb, with the angle from vertical standing for the angle from the sun",
+   "short": "The waggle dance",
+   "author": "Inspired by research on honeybee communication from the 1920s to the 1940s that decoded the waggle dance, and by later studies of bee navigation",
+   "year": "decoded in the 1940s; bees have danced for millions of years",
+   "where": "Animal behaviour, beekeeping and the study of animal language",
+   "ideas": [
+    "In our words: a forager who has found good food dances on the vertical comb in the dark. She runs straight while waggling, circles back left, runs again, circles back right, tracing a figure of eight.",
+    "In our words: the angle of the straight run from vertical gives the direction of the food relative to the sun. Straight up means fly towards the sun; 60 degrees right of up means fly 60 degrees right of the sun.",
+    "In our words: the length of the waggle run gives the distance, roughly a second of waggling for every kilometre or so, though the exact scale differs between kinds of bee.",
+    "In our words: the sun moves across the sky, and bees allow for that. A dance given in the morning and one given in the afternoon for the same flowers point at different angles.",
+    "In our words: the more eager the dancer, the more bees she recruits. A colony keeps sending bees to the best flowers and drops the poor ones, without any bee seeing the whole picture."
+   ],
+   "quotes": [],
+   "system": "On the comb, a dance run is the line from where you press to where you let go. Its angle from straight up is added to the sun's bearing (shown on the meadow) to give a compass bearing, and its duration times RANGE gives a distance in the meadow (capped at the edge). Each side-to-side reversal while dragging is counted as a waggle, buzzes (slot 6), and every two waggles recruit one more bee, up to MOST BEES. If a flower is already near that spot the bees go to it, otherwise a new flower opens there. The flower's bearing chooses its scale degree (eight compass sectors) and its distance chooses its voice: near (slot 1), middle (slot 2) or far (slot 3, an octave up). Each bee flies a round trip whose time is FLIGHT TIME scaled by the distance, rounded to whole beats if QUANTISE is on; recruits leave half a beat apart. At the flower the bee plays the flower's note; at home it plays a softer note (slot 4) a fifth above. After TRIPS round trips a bee rests. With PLAY on, the hive hums (slot 5), the comb ticks on the beat (slot 7) and, if SCOUTS are on, a scout dances a random run every four bars when the meadow is quiet.",
+   "dubious": "Real dances are noisy and bees average over several runs; the mapping of waggle time to distance here is a simplified, single scale, and the bees in this meadow never get tired, hungry or rained on."
+  },
+  "design": {
+   "name": "Magic lantern slide: hand-tinted glass slides projected in Victorian and Edwardian lectures, with a round or rounded picture window in a black mask and paper title labels",
+   "short": "Magic lantern slide",
+   "who": "Lantern-slide makers, painters and colourists, mostly anonymous",
+   "era": "1850s to 1920s",
+   "hallmarks": [
+    "Pictures seen through round or arched windows cut into a black mask, glowing against the dark; here the comb and the meadow are two round windows.",
+    "Delicate hand tinting in transparent watercolour over fine line drawing, with soft blooms of colour; here the comb is amber and the meadow green and gold.",
+    "Paper labels along the edges with a slide number, a title and the lecture's name in small serif capitals; here they carry the tool's number, the dance reading and the state of the hive."
+   ],
+   "works": [
+    "Look up Victorian natural-history lantern slide sets in museum collections",
+    "Search for hand-coloured astronomical lantern slides of the 19th century",
+    "Look up lantern slide lecture sets on beekeeping and insects"
+   ]
+  },
+  "no": "130",
+  "slug": "waggle-dance",
+  "file": "tools/130-waggle-dance.html"
+ },
+ {
+  "title": "Futurist Cooking",
+  "deep": true,
+  "category": "art manifesto",
+  "date": "2026-12-02",
+  "interaction": "Stirring a pot: stir round and round inside the pot with the mouse; ingredients swirl with the broth and sound as they pass the ladle, faster when you stir faster, backwards when you stir the other way; tap the middle for a mouthful of every flavour at once, and tap an ingredient to eat it",
+  "interaction_family": "Stirring (circular gesture in a pot)",
+  "kicker": "ART MANIFESTO · FUTURIST COOKING, 1930: THE MEAL AS A WORK OF ART FOR ALL THE SENSES",
+  "bpm": 110,
+  "idea": "In 1930 the Italian Futurists published a manifesto about cooking. They wanted to abolish pasta, which they thought made people slow and heavy, and to turn the meal into a total work of art: dishes sculpted into shapes and colours that excite the imagination before they are tasted, food eaten with the fingers for its texture, perfume sprayed over the diners, mouthfuls that hold a dozen flavours at once, and music only in the pauses between courses. Futurist Cooking makes the pot an instrument. You stir, and the ingredients swirl past the ladle and play; the speed of your spoon is the tempo and its direction plays them forwards or backwards. Between courses, the interval music plays.",
+  "controls": "8 slots (five ingredients, bubbles, stove pulse, interval music); broth thickness (how fast it slows), how strongly the spoon drags the broth, quantise to the beat, heat (bubbling), kitchen motor speed with PLAY, five courses with their own key, scale and colours, tempo, how many ingredients; levels and reverb; a pot-from-above VJ view.",
+  "how": "Press inside the pot and stir round and round. The broth starts to turn and each ingredient plays as it passes the ladle at the top; stir faster and it plays faster, stir the other way and it plays backwards. Stop and the broth slows down by itself. Tap the middle of the pot for a mouthful of everything at once; tap an ingredient to eat it; click a jar on the shelf to add one. N serves the next course (new key and colours, with interval music between), P sprays the perfume (a wash of reverb), E empties the pot, [ and ] turn the heat down and up. PLAY (Space) switches on the kitchen motor and the stove pulse. Settings (G) hold the broth, heat, motor and courses; the deck (D) holds your sounds with the S and E trim handles; F is full screen.",
+  "play": "You play it with a spoon. Stirring is a rhythm you make with your whole arm, and the pot turns it into a melody: the order of the ingredients round the pot is the order of the notes, and the speed and direction of your stirring are tempo and direction of play. Thicker broth slows down faster, so you have to keep stirring; thin broth keeps spinning on its own. Like a Futurist meal it is meant to be eaten with the hands.",
+  "fonts": "family=Lobster+Two:ital,wght@0,700;1,400&family=Cabin:wght@400;700",
+  "try": [
+   "Record five short kitchen sounds of your own (a spoon on a pan, a fizzy can, a knife on a board, a kettle click, a sizzle) and load them into slots 1 to 5, trimmed with S and E to the sharpest part. Stir slowly and your kitchen plays a tune.",
+   "Load one sung vowel into all five ingredient slots, give each a different PITCH in the deck, and stir in both directions: forwards and backwards versions of your own voice swirl round the pot.",
+   "Press PLAY, set the KITCHEN MOTOR slow and leave the pot simmering, then press N every so often to serve the next course. The interval music between courses is the only music the manifesto allowed at table."
+  ],
+  "manifesto": {
+   "name": "Manifesto of Futurist Cooking (Manifesto della cucina futurista)",
+   "short": "Futurist Cooking",
+   "author": "Filippo Tommaso Marinetti, with the painter Fillìa",
+   "year": "1930",
+   "where": "Turin, published in a newspaper in December 1930, and in a cookbook in 1932",
+   "ideas": [
+    "In our words: pasta should be abolished, because a heavy national dish makes people sluggish and pessimistic; food should make you light and quick.",
+    "In our words: every meal should be an original work of art, with the table, the plates, the lighting and the sounds in harmony with the flavours and colours of the food.",
+    "In our words: dishes should be sculpted into shapes and colours that feed the eyes and the imagination before the lips, and some should be touched and eaten with the fingers, without knife and fork.",
+    "In our words: perfume can be sprayed over the diners, mouthfuls can hold many flavours to be tasted in a few seconds, and dishes may be brought past the diners' noses only to be smelt.",
+    "In our words: no speeches or politics at table; music should be kept to the intervals between courses, so that it does not distract from taste.",
+    "In our words: the kitchen should use scientific machines, such as ozonisers, ultraviolet lamps, electrolysers and colloid mills, to make new textures and flavours."
+   ],
+   "quotes": [],
+   "system": "The pot holds up to MOST INGREDIENTS pieces, each one of the five ingredient slots, at a distance from the centre that sets its pitch (the nearer the middle, the higher the scale degree). When you drag inside the pot, the angle your pointer turns each moment is the spoon's speed; the broth's spin is pulled towards it by SPOON DRAG and slows by itself according to BROTH THICKNESS. Pieces near the middle turn a little faster than those at the rim, so their order slowly changes. When a piece crosses the ladle at the top it plays its slot at its pitch, louder for faster spin, forwards for clockwise and reversed for anticlockwise; with QUANTISE on and PLAY running, it waits for the next sixteenth note. HEAT makes bubbles (slot 6) rise and pop at random scale degrees. A tap in the middle plays every piece at once; a tap on a piece plays it and removes it. N serves the next of five courses, each with its own key, scale and colour, and plays the interval music (slot 8) as a short arpeggio between them. With PLAY on, the KITCHEN MOTOR stirs steadily and the stove pulse (slot 7) plays on the beat.",
+   "dubious": "The manifesto is a deliberately provocative, partly comic text from a movement that was closely tied to the Fascist regime of its time; the tool takes up its ideas about the senses and the meal as art, not its politics."
+  },
+  "design": {
+   "name": "Two-colour cookbook: mid-20th-century home cookbooks printed in black plus one spot colour, with halftone tints, spot illustrations, numbered method steps and script headings",
+   "short": "Two-colour cookbook",
+   "who": "Cookbook designers and illustrators of mid-century publishers, mostly uncredited",
+   "era": "1940s to 1960s",
+   "hallmarks": [
+    "Black ink plus one spot colour (here a tomato red) on cream paper, with the colour used for headings, tints and the odd bold shape; here the pot, the ladle and the numbers are red.",
+    "Halftone dot tints instead of full colour, so shading is made of dots; here the broth is a field of red dots that swirl with it.",
+    "A script heading over a clear sans-serif body, with numbered method steps and a list of ingredients; here the method updates as you cook, and the shelf is the ingredients list."
+   ],
+   "works": [
+    "Search for mid-century two-colour cookbook illustrations in design archives",
+    "Look up 1950s home economics cookbooks printed in two colours",
+    "Search for the 1932 Futurist cookbook and its cover design in library collections"
+   ]
+  },
+  "no": "131",
+  "slug": "futurist-cooking",
+  "file": "tools/131-futurist-cooking.html"
  }
 ]

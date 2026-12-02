@@ -1,5 +1,37 @@
 # Devlog
 
+## 2 December 2026 · 127 to 131, five more instruments with their own ways to play: loop digging, woven automaton, three against two, waggle dance, futurist cooking
+
+**Feedback:** no comments on any GitHub feedback issue (#1 to #17) and no new notes in chat since the 30 November batch, so no feedback was received and no issue replies were needed. Direction still comes from the 27 October notes (joy, five a day, deeper, your own sounds), the 1 November note on 77 (keep the START and END trim handles) and the 30 November rule that every tool invents its own way to play.
+
+| # | Tool | Category | Source idea | Design homage | New way to play |
+|---|---|---|---|---|---|
+| 127 | Loop Digging | found-sound production | Digging: hunting long recordings for the few seconds that loop (crate digging, from the 1980s) | Vaporwave | Metal detecting: sweep a coil over a beach made of your recording; it beeps faster over good loop points and you hear the sand under it; hold still to dig, and each find joins a house or garage groove; four finds and the drop lands |
+| 128 | Woven Automaton | generative systems | Cellular automata (1940s; the 256 elementary rules of the 1980s) and the punched-card loom | Weaving draft | Weaving: flick a shuttle across a loom; the rule (the tie-up's eight treadles) lifts the threads of the new row and the shuttle plucks them at the speed you threw it; PLAY sets the loom going and reads the cloth back as a pad |
+| 129 | Three Against Two | music theory | Hemiola and cross-rhythm, with jugglers' throw numbers | Pinball backglass | Juggling: flick a ball up from a flipper; the height of the toss is how many beats it stays up, the hands re-throw it for ever, so a 2 and a 3 make a hemiola; click a ball to snatch it |
+| 130 | Waggle Dance | nature/philosophy | The honeybee waggle dance (decoded in the 1940s) | Magic lantern slide | Dancing: drag a short run on the comb while wiggling; its angle from up (the sun) is the direction, its length the distance, its wiggles the number of bees; each round trip to a flower is a note |
+| 131 | Futurist Cooking | art manifesto | Manifesto of Futurist Cooking (1930) | Two-colour cookbook | Stirring: stir round inside the pot; the ingredients swirl past the ladle and play, faster when you stir faster and backwards when you stir the other way; tap the middle for every flavour at once |
+
+All five keep the deck (D) with sample slots, pitch, gain, reverse, filter, pan, reverb and delay sends and the draggable **S and E trim handles** on each waveform, presets (localStorage plus JSON export and import), Web MIDI in, WAV recording, the limiter, keyboard shortcuts, a SETTINGS drawer (G) for the musical parameters, a VJ / big-screen view (F) and a LEARN panel with "How you play it" and three "try this" ideas for your own sounds. Each shows a one-line hint so a first-timer makes sound within ten seconds.
+
+**Sensors:** none of today's five needs a sensor. Waggle Dance can let the sun follow the computer's clock (it reads only the time, nothing else, and needs no permission). Everything else is mouse, touch or keyboard.
+
+**Tests (headless Chrome 1280x760, results in `test/results-127_128_129_130_131.txt`)**
+
+- `surface.js`: all five PASS with the transport stopped: 127 hover sweep (detector beeps and preview grains), hold to dig (a find is dug and the groove starts), three more digs reach the drop; 128 flick the shuttle (a row is woven and its lifted threads sound), press a treadle and throw back slowly; 129 a high toss (a 3) and a low toss (a 2) from the flippers, then snatch a ball in the air; 130 a wiggling waggle run (7 waggles, 4 bees, flower visits) and a long calm run (a far flower); 131 stir clockwise, stir anticlockwise (reversed playback), tap the middle (every flavour at once). Each gesture made sound; REC saved a WAV; no console errors.
+- `deep.js`: all five PASS (WAV and AIFF into slots, reverse, presets save, load, export and import, key sheet, MIDI enable, 10 s soak with no clipping). `handles.js`: all five PASS (S and E dragged to 0.25 and 0.70; VJ toggles). `run.js`: all five PASS (audio starts, LEARN opens, WAV and AIFF load and are played, WAV recording, thumbnails). Folder loading (FOLDER button with a folder of a WAV and an AIFF) filled the slots in all five, and LEARN shows "How you play it", "Try this" and "Works to look up".
+
+**Fixes found in testing**
+
+- 127: the canvas below the finds tray was not cleared each frame, so the find flash built up into a pink smear; it is now cleared. A newly loaded beach recording was silent until you swept it, so loading now plays a short wash of the new beach.
+- 128: with 16 threads, rule 90 from a single thread dies out after eight rows (it always does on a ring whose size is a power of two), so the default is now 17 threads; the loom also starts with twelve rows already woven so the drawdown is visible at once. Sounds loaded with SAMPLES only played when the shuttle next crossed a lifted thread, so a newly loaded sound now plays once at once.
+- 130: the captions under the two lantern windows collided with the sun marker; the windows were made a little smaller and the captions moved down, and the flowers drawn bigger.
+- 131: the ingredients were small against the pot; they were enlarged.
+
+**Hub:** the digitalplay.work repo still keeps a short curated `data/music-summaries.json`, not one entry per tool, so it was left unchanged.
+
+**Compliance:** tools are named after techniques and ideas; people appear only in short "Inspired by" credits in LEARN (and the 1930 manifesto's authors in the ledger's author column, as for earlier manifestos); no quotes (everything is paraphrased, marked "In our words"); no copied scores or patterns (the juggling presets are simple throw numbers and the automaton rules are numbers); only Google Fonts (VT323, Montserrat, Kalam, Space Mono, Monoton, Orbitron, Exo 2, Sorts Mill Goudy, Josefin Sans, Lobster Two, Cabin); all sounds are synthesised in the browser; no images, analytics, trackers or cookies; no Gemini calls in these five; no em dashes; secret scan clean.
+
 ## 30 November 2026 · 122 to 126, five instruments that each invent a new way to play: slingshot chops, pendulum garden, hocket hands, critical slope, air loops
 
 **Feedback:** no comments on any GitHub feedback issue (#1 to #16) and no new notes in chat since the 13 November batch, so no feedback was received and no issue replies were needed. Direction still comes from the 27 October notes (joy, five a day, deeper, your own sounds) and the 1 November note on 77 (keep the START and END trim handles).

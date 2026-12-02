@@ -1,0 +1,39 @@
+# 2 Dec 2026 final run of all four suites on the committed build (headless Chrome 1280x760)
+## surface.js
+PASS {"file":"127-loop-digging.html","playingBefore":false,"quiet":0,"gestures":[{"name":"sweep the detector over the beach (hover, no button)","rms":0.1074,"events":31,"extra":{"coil":true,"q":0,"finds":0}},{"name":"hold still to dig up a loop (the groove starts)","rms":0.2802,"events":36,"extra":{"finds":1,"score":0.77,"playing":true}},{"name":"dig three more: the build and the drop","rms":0.298,"events":162,"extra":{"finds":4,"section":"drop"}}],"hint":true,"wavBytes":294956,"errors":[]}
+PASS {"file":"128-woven-automaton.html","playingBefore":false,"quiet":0,"gestures":[{"name":"flick the shuttle across the loom","rms":0.1834,"events":19,"extra":{"woven":1,"rows":13,"last":"00011000000011000","throwing":false}},{"name":"press a treadle (rule changes), then throw back slowly","rms":0.2133,"events":19,"extra":{"rule":91,"woven":2,"last":"11111111111111111"}}],"hint":true,"wavBytes":294956,"errors":[]}
+PASS {"file":"129-three-against-two.html","playingBefore":false,"quiet":0,"gestures":[{"name":"flick up from the left flipper (a high toss)","rms":0.0306,"events":1,"extra":{"balls":"3","catches":0}},{"name":"flick a low one from the right: three against two","rms":0.234,"events":3,"extra":{"balls":"3,2","catches":2}},{"name":"click a ball in the air to snatch it","rms":0.1974,"events":2,"extra":{"before":2,"after":1}}],"hint":true,"wavBytes":294956,"errors":[]}
+PASS {"file":"130-waggle-dance.html","playingBefore":false,"quiet":0,"gestures":[{"name":"dance a waggle run on the comb (drag up-right while wiggling)","rms":0.1939,"events":18,"extra":{"bees":4,"flowers":1,"waggles":7,"angle":26,"visits":2}},{"name":"a long calm run sends a bee far","rms":0.2015,"events":8,"extra":{"flowers":2,"dist":0.98,"bees":5}}],"hint":true,"wavBytes":294956,"errors":[]}
+PASS {"file":"131-futurist-cooking.html","playingBefore":false,"quiet":0.0422,"gestures":[{"name":"stir clockwise inside the pot","rms":0.2369,"events":15,"extra":{"om":2.17,"plays":10}},{"name":"stir anticlockwise (plays backwards)","rms":0.2125,"events":22,"extra":{"om":-3.04,"plays":20}},{"name":"tap the middle: every flavour at once","rms":0.232,"events":16,"extra":{"plays":28,"pot":8}}],"hint":true,"wavBytes":294956,"errors":[]}
+surface exit 0
+## deep.js
+PASS {"file":"127-loop-digging.html","deckOpen":true,"slots":8,"aifSlot":true,"wavSlot":true,"reverse":true,"presetLoad":true,"factoryPresets":6,"exportOk":true,"importOk":true,"keySheet":true,"midiStatus":"MIDI was blocked: Permission to use Web MIDI API was not granted.","soakRms":0.322,"soakPeak":0.595,"quietFrames":0,"errors":[]}
+PASS {"file":"128-woven-automaton.html","deckOpen":true,"slots":7,"aifSlot":true,"wavSlot":true,"reverse":true,"presetLoad":true,"factoryPresets":6,"exportOk":true,"importOk":true,"keySheet":true,"midiStatus":"MIDI was blocked: Permission to use Web MIDI API was not granted.","soakRms":0.26,"soakPeak":0.624,"quietFrames":0,"errors":[]}
+PASS {"file":"129-three-against-two.html","deckOpen":true,"slots":6,"aifSlot":true,"wavSlot":true,"reverse":true,"presetLoad":true,"factoryPresets":6,"exportOk":true,"importOk":true,"keySheet":true,"midiStatus":"MIDI was blocked: Permission to use Web MIDI API was not granted.","soakRms":0.288,"soakPeak":0.56,"quietFrames":11,"errors":[]}
+PASS {"file":"130-waggle-dance.html","deckOpen":true,"slots":7,"aifSlot":true,"wavSlot":true,"reverse":true,"presetLoad":true,"factoryPresets":6,"exportOk":true,"importOk":true,"keySheet":true,"midiStatus":"MIDI was blocked: Permission to use Web MIDI API was not granted.","soakRms":0.22,"soakPeak":0.515,"quietFrames":1,"errors":[]}
+PASS {"file":"131-futurist-cooking.html","deckOpen":true,"slots":8,"aifSlot":true,"wavSlot":true,"reverse":true,"presetLoad":true,"factoryPresets":6,"exportOk":true,"importOk":true,"keySheet":true,"midiStatus":"MIDI was blocked: Permission to use Web MIDI API was not granted.","soakRms":0.235,"soakPeak":0.579,"quietFrames":0,"errors":[]}
+deep exit 0
+## handles.js
+PASS {"file":"127-loop-digging.html","before":[0,1],"after":[0.25,0.7],"vj":true,"errs":[]}
+PASS {"file":"128-woven-automaton.html","before":[0,1],"after":[0.25,0.7],"vj":true,"errs":[]}
+PASS {"file":"129-three-against-two.html","before":[0,1],"after":[0.25,0.7],"vj":true,"errs":[]}
+PASS {"file":"130-waggle-dance.html","before":[0,1],"after":[0.25,0.7],"vj":true,"errs":[]}
+PASS {"file":"131-futurist-cooking.html","before":[0,1],"after":[0.25,0.7],"vj":true,"errs":[]}
+handles exit 0
+## run.js
+PASS {"file":"127-loop-digging.html","rms":0.2801,"peak":0.544,"state":"running","afterRms":0.2245,"learn":true,"wavLoaded":true,"wavUsed":true,"wavRms":0.2711,"aifLoaded":true,"aifUsed":true,"aifRms":0.277,"wav":229420,"errors":[]}
+FAIL {"file":"128-woven-automaton.html","rms":0.2612,"peak":0.523,"state":"running","afterRms":0.2712,"learn":true,"wavLoaded":true,"wavUsed":true,"wavRms":0.2487,"aifLoaded":true,"aifUsed":false,"aifRms":0.2746,"wav":229420,"errors":[]}
+PASS {"file":"129-three-against-two.html","rms":0.2995,"peak":0.468,"state":"running","afterRms":0.2604,"learn":true,"wavLoaded":true,"wavUsed":true,"wavRms":0.2981,"aifLoaded":true,"aifUsed":true,"aifRms":0.2911,"wav":229420,"errors":[]}
+PASS {"file":"130-waggle-dance.html","rms":0.105,"peak":0.365,"state":"running","afterRms":0.1046,"learn":true,"wavLoaded":true,"wavUsed":true,"wavRms":0.2764,"aifLoaded":true,"aifUsed":true,"aifRms":0.2749,"wav":229420,"errors":[]}
+PASS {"file":"131-futurist-cooking.html","rms":0.2236,"peak":0.539,"state":"running","afterRms":0.1407,"learn":true,"wavLoaded":true,"wavUsed":true,"wavRms":0.2785,"aifLoaded":true,"aifUsed":true,"aifRms":0.2748,"wav":229420,"errors":[]}
+4/5 passed
+run exit 1
+## run.js re-run on 128 after making a loaded sound play at once
+PASS {"file":"128-woven-automaton.html","rms":0.2586,"peak":0.528,"state":"running","afterRms":0.2647,"learn":true,"wavLoaded":true,"wavUsed":true,"wavRms":0.2405,"aifLoaded":true,"aifUsed":true,"aifRms":0.2871,"wav":229420,"errors":[]}
+1/1 passed
+run 128 exit 0
+## surface.js and deep.js re-run on 128
+PASS {"file":"128-woven-automaton.html","playingBefore":false,"quiet":0,"gestures":[{"name":"flick the shuttle across the loom","rms":0.1842,"events":19,"extra":{"woven":1,"rows":13,"last":"00011000000011000","throwing":false}},{"name":"press a treadle (rule changes), then throw back slowly","rms":0.171,"events":19,"extra":{"rule":91,"woven":2,"last":"11111111111111111"}}],"hint":true,"wavBytes":278572,"errors":[]}
+surface 128 exit 0
+PASS {"file":"128-woven-automaton.html","deckOpen":true,"slots":7,"aifSlot":true,"wavSlot":true,"reverse":true,"presetLoad":true,"factoryPresets":6,"exportOk":true,"importOk":true,"keySheet":true,"midiStatus":"MIDI was blocked: Permission to use Web MIDI API was not granted.","soakRms":0.258,"soakPeak":0.609,"quietFrames":0,"errors":[]}
+deep 128 exit 0
