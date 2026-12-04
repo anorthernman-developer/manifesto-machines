@@ -1,5 +1,38 @@
 # Devlog
 
+## 4 December 2026 · 132 to 136, five more instruments with their own ways to play: scratch-off memory, ultrastable mobile, conducted canon, ring count, articulated madí
+
+**Feedback:** no comments on any GitHub feedback issue (#1 to #18) and no new notes in chat since the 2 December batch, so no feedback was received and no issue replies were needed. Direction still comes from the 27 October notes (joy, five a day, deeper, your own sounds), the 1 November note on 77 (keep the START and END trim handles) and the 30 November rule that every tool invents its own way to play.
+
+| # | Tool | Category | Source idea | Design homage | New way to play |
+|---|---|---|---|---|---|
+| 132 | Scratch-Off Memory | found-sound production | The memory treatment: phone audio made to sound muffled, worn and distant, then opened up at the drop (2010s to 2020s) | Instant-win scratchcard | Scratching off a scratchcard: rub the silver panels like a coin; what you uncover plays as you scrub (left to right through the sound, height is pitch), muffled until the panel is clear; the groove only chops from what you uncovered; clear the card and the drop lands |
+| 133 | Ultrastable Mobile | generative systems | Ultrastability and the homeostat (1948 to 1952) and the generative studio practice it fed | Pen-plotter computer art | Nudging a hanging mobile: swing the weights (each a tape loop of a different length, louder as it turns towards you), slide a knot to rebalance a bar, sweep the air (or blow on the optional microphone) for a breeze; it settles by itself, and a bar kept off balance changes its own pitch and tape speed |
+| 134 | Conducted Canon | music theory | The canon and the round (1200s to 1700s) | Chromolithographed sheet-music cover | Conducting: hold the button and beat time; each low point is a beat, the gap between beats is the tempo, the stroke size is the dynamics; beat over a voice to cue it in; stop and the voices hold |
+| 135 | Ring Count | nature/philosophy | Dendrochronology: tree rings as a record of the weather, and cross-dating (1900s to 1930s) | Shipping-crate stencil | Sawing: press at the bark and saw back and forth; each ring the blade passes through plays one year (wide wet years low, narrow dry years high, fire scars crack), more slowly through dense drought wood; a skeleton plot shows the cross-dated matches |
+| 136 | Articulated Madí | art manifesto | Madí Manifesto (Buenos Aires, 1946) | Pop-up book paper engineering | Bending a hinged sculpture: swing any cut-out shape round its hinge and every notch it clicks through is a note; it keeps the pose you leave it in; click to flip a shape (an octave up); pull the paper tab to fold every hinge at once |
+
+All five keep the deck (D) with sample slots, pitch, gain, reverse, filter, pan, reverb and delay sends and the draggable **S and E trim handles** on each waveform, presets (localStorage plus JSON export and import), Web MIDI in, WAV recording, the limiter, keyboard shortcuts, a SETTINGS drawer (G) for the musical parameters, a VJ / big-screen view (F, which now also hides the settings button and hint) and a LEARN panel with "How you play it" and three "try this" ideas for your own sounds. Each shows a one-line hint so a first-timer makes sound within ten seconds.
+
+**Sensors:** only 133 Ultrastable Mobile has one, and it is optional: USE MICROPHONE in its settings asks for the microphone, measures only how hard you blow (loudness, in the browser), never records, keeps or sends anything, and can be switched off. Headless Chrome cannot grant the microphone, so the test checked the fallback: the request is refused cleanly with a message to sweep the air with the mouse, and the mouse breeze was tested instead.
+
+**Tests (headless Chrome 1280x760, results in `test/results-132_133_134_135_136.txt`)**
+
+- `surface.js`: all five PASS with the transport stopped: 132 scratch zig-zags across a panel (92% uncovered, grains played), click an uncovered spot (a longer chop), wipe the card (riser, gap, drop); 133 pull a weight and let go (a swing), drag a knot (the bar settles at its new tilt, with notch ticks), sweep the air (breeze and chimes); 134 beat six down-up strokes (beats found, tempo followed, voices entered), beat over voice IV (cued early, consonance 100%), stop beating (the voices hold) then beat on the keyboard (they go on); 135 saw at the bark (years counted), a new cut on the other side sawn to the pith (all 110 years, 11 cross-dated matches), PLAY reads the counted years; 136 swing a shape (notches crossed and played), click to flip, pull the tab (24 notes cascade). Each gesture made sound; REC saved a WAV; no console errors.
+- `deep.js`: all five PASS (WAV and AIFF into slots, reverse, presets save, load, export and import, key sheet, MIDI enable, 10 s soak with no clipping). `handles.js`: all five PASS (S and E dragged to 0.25 and 0.70; VJ toggles). `run.js`: all five PASS (audio starts, LEARN opens, WAV and AIFF load and are played, WAV recording, thumbnails). Folder loading (FOLDER with a folder of a WAV and an AIFF) filled the slots in all five, and LEARN shows "How you play it", "Try this" and "Works to look up".
+
+**Fixes found in testing**
+
+- 132: wiping the card (or loading a preset) left a faint silver layer, because the erase used a see-through fill; it now clears fully. The WIN starbursts in the drop were too many and too big; fewer and smaller. The crackle bed could be heard before you touched anything; it is now silent until your first scratch.
+- 133: dragging a knot changed the balance silently; it now ticks a soft chime through notches as you slide it. Bar captions ran off the right edge; they are kept on screen.
+- 134: long notes in the score drew past the frame; the score is clipped. The stage arches ran up into the score; they are now elliptical.
+- 135: the saw went through half the tree in a few strokes; it now cuts at half the speed. The log overlapped the skeleton plot, and decade labels on the cut collided; the log is smaller and higher and the labels are spaced.
+- 136: the cut-out shapes overlapped each other; they are narrower.
+
+**Hub:** the digitalplay.work repo still keeps a short curated `data/music-summaries.json`, not one entry per tool, so it was left unchanged.
+
+**Compliance:** tools are named after techniques and ideas; people appear only in short "Inspired by" credits in LEARN (and the 1946 manifesto's group in the ledger's author column, as for earlier manifestos); no quotes (everything is paraphrased, marked "In our words"); no copied scores or patterns (the canon subjects, climates and sculptures are generated by the program); only Google Fonts (Bungee, Archivo Narrow, IBM Plex Mono, Cutive Mono, IM Fell English SC, Old Standard TT, Big Shoulders Stencil Display, Courier Prime, Fredoka, Nunito); all sounds are synthesised in the browser; no images, analytics, trackers or cookies; no Gemini calls in these five; no em dashes; secret scan clean.
+
 ## 2 December 2026 · 127 to 131, five more instruments with their own ways to play: loop digging, woven automaton, three against two, waggle dance, futurist cooking
 
 **Feedback:** no comments on any GitHub feedback issue (#1 to #17) and no new notes in chat since the 30 November batch, so no feedback was received and no issue replies were needed. Direction still comes from the 27 October notes (joy, five a day, deeper, your own sounds), the 1 November note on 77 (keep the START and END trim handles) and the 30 November rule that every tool invents its own way to play.

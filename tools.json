@@ -6507,5 +6507,285 @@
   "no": "131",
   "slug": "futurist-cooking",
   "file": "tools/131-futurist-cooking.html"
+ },
+ {
+  "title": "Scratch-Off Memory",
+  "deep": true,
+  "category": "found-sound production",
+  "date": "2026-12-04",
+  "interaction": "Scratching off a scratchcard: rub the silver panels with the mouse like a coin; under each panel is one of your recordings, and the bit you uncover plays as you scrub across it (left to right is through the sound, up and down is pitch); it starts muffled, as if through a wall, and gets clearer the more you uncover; uncover the whole card and you win the drop",
+  "interaction_family": "Scratching off a scratchcard (revealing hidden sound)",
+  "kicker": "FOUND-SOUND PRODUCTION · THE MEMORY TREATMENT: PHONE AUDIO HEARD THROUGH A WALL, THEN CLEAR AT THE DROP",
+  "bpm": 128,
+  "idea": "A trick all over recent found-sound dance music: phone recordings, voice notes and crowd noise are made to sound like a memory (muffled as if from the next room, warbling like worn tape, dusted with crackle) and then, at the drop, the wall comes down and everything is suddenly clear and close. Scratch-Off Memory makes that reveal something you do with your hand. Each silver panel hides one of your sounds; scratch it off and the uncovered part plays, clearer the more you uncover, and only what you have uncovered is used in the groove. Clear the whole card and the drop lands.",
+  "controls": "8 slots (voice memo, friends and crowd, field recording, chord stab, bass, kick, clap, hat); wall thickness (how muffled), tape wobble, crackle, coin size, grain length, chop density, how much of the card wins, riser and drop length, auto new card; tempo, groove (house, two-step garage, broken), key and scale, levels and reverb; a full-screen neon card for the VJ view.",
+  "how": "Rub the silver panels with the mouse held down, like scratching with a coin. The sound underneath plays as you scrub: left to right moves through the recording, higher up plays it higher in the key. At first it is muffled and warbly, as if through a wall; the more of a panel you uncover, the clearer it gets. Click an uncovered spot to play a longer chop from there. PLAY (Space) starts the drums, which also sit behind the wall, and chops only from the parts you have uncovered. Uncover most of the card and you win: a riser, a gap and a drop with everything clear; then a new card is printed for the next day. W wipes the whole card at once, C coats it again, N prints a new card (the next key), 1 to 5 play a chop from each panel, [ and ] make the wall thinner and thicker. Settings (G) hold the wall, groove and drop; the deck (D) holds your sounds with the S and E trim handles; F is full screen.",
+  "play": "You play it with a coin. Scratching is quick, small and greedy, and that is the point: you hear a second of a memory, muffled, and want more of it. Your scrub is a scrub through the recording, so a slow rub stretches a syllable and a fast one flicks through a sentence. The card keeps score of what you have uncovered, and the groove can only use those parts, so where you choose to scratch is how you choose your samples. Clearing the last corner is the build.",
+  "fonts": "family=Bungee&family=Archivo+Narrow:wght@400;700",
+  "try": [
+   "Record a thirty-second voice note on your phone of a friend talking about a night out, load it into slot 1 and trim it with S and E to the best ten seconds. Scratch slowly along one row and you hear their words come through the wall a syllable at a time.",
+   "Put a crowd or party recording in slot 2 and a street or rain recording in slot 3, press PLAY and uncover only small windows of each. The groove can only chop from what you uncovered, so a tiny window gives a stuttering, hypnotic loop; then press W for the drop.",
+   "Load one held sung note into slot 4 (the chord stab) and pitch it in the deck so it sits in the key; set the groove to two-step garage and the drop to sixteen bars. Your own voice becomes the stab of the drop."
+  ],
+  "manifesto": {
+   "name": "The memory treatment: found audio muffled, worn and distant, then opened up at the drop",
+   "short": "The memory treatment",
+   "author": "Inspired by found-sound dance producers of the 2010s and 2020s who build tracks from phone recordings, voice notes and crowd audio",
+   "year": "2010s to 2020s",
+   "where": "UK garage, house and club music made on laptops and phones",
+   "ideas": [
+    "In our words: personal recordings (a voice note, a phone video at a gig, friends talking on a night bus) carry feeling that a studio sample cannot, because they are of a real moment.",
+    "In our words: to make a recording sound like a memory, take away its top end (as if heard through a wall or from the next room), let its pitch drift like worn tape, and add dust and crackle.",
+    "In our words: the build is a slow return to clarity; the drop is the moment the wall comes down and the sound is suddenly close, bright and loud.",
+    "In our words: chop the recording into short pieces and put them in time over house or two-step garage drums, keeping the emotional fragments and throwing away the rest.",
+    "In our words: what you choose to keep from a long recording is the composition; a producer listens through hours of audio to find a few seconds."
+   ],
+   "quotes": [],
+   "system": "Each of the first five slots hides under a silver panel. The panel is a grid of 24 by 8 cells; scratching erases the silver along your stroke and marks the cells under the coin as uncovered. While you scratch, short grains of the slot play from the position under the coin (left to right through the trimmed region), pitched by height for the pitched slots, louder for faster strokes. Every grain goes through a low-pass filter whose cut-off rises with how much of that panel is uncovered (WALL THICKNESS sets the lowest cut-off), with a pitch wobble and a crackle bed that fade as you uncover more. With PLAY on, the drums play the chosen groove behind the same wall (its cut-off follows the whole card), and on each eighth note each panel may play a chop, chosen only from its uncovered cells, with a probability of DENSITY times how much of it is uncovered. When the uncovered share passes WIN, the next bar starts a riser (a swept noise and a clap roll), then a one-beat gap, then the drop: every filter opens, the chord stab follows a four-chord progression and the bass plays the roots, for DROP BARS bars. With AUTO NEW CARD on, a fresh card is printed afterwards and the key moves on.",
+   "dubious": "Producers differ, and none of this is a formula; the tool takes one widely shared idea (the reveal from muffled to clear) and makes it playable."
+  },
+  "design": {
+   "name": "Instant-win scratchcard printing: fluorescent spot inks, split-fountain rainbow backgrounds, starbursts and grey latex scratch panels, from lottery and promotional cards of the 1970s to the 2000s",
+   "short": "Instant-win scratchcard",
+   "who": "Security printers and promotional designers, mostly uncredited",
+   "era": "1970s to 2000s",
+   "hallmarks": [
+    "Fluorescent spot colours (magenta, yellow, cyan, green) that glow under shop lights; here the card is printed in them and the uncovered panels glow.",
+    "A split-fountain background, where two or three inks blend across the press into a rainbow; here each panel's prize area is a blend.",
+    "Starburst flashes and huge chunky display type shouting INSTANT WIN, with a grey latex panel and tiny security microprint; here the starburst shows how much is uncovered and the latex is the wall in front of your sounds."
+   ],
+   "works": [
+    "Search museum and archive collections for instant lottery tickets and promotional scratchcards",
+    "Look up split-fountain printing (rainbow roll) in letterpress and screenprint",
+    "Search for starburst price flashes in mid-century and 1980s retail graphics"
+   ]
+  },
+  "no": "132",
+  "slug": "scratch-off-memory",
+  "file": "tools/132-scratch-off-memory.html"
+ },
+ {
+  "title": "Ultrastable Mobile",
+  "deep": true,
+  "category": "generative systems",
+  "date": "2026-12-04",
+  "interaction": "Nudging a hanging mobile: grab a weight and swing it, flick it hard or let it go gently; slide a knot along a bar to change its balance point and the bar settles at a new tilt; sweep the empty air (or, if you choose, breathe on the microphone) to make a breeze that turns the bars; each weight carries a tape loop of a different length, louder and brighter as it turns towards you, and the mobile always settles back to balance on its own",
+  "interaction_family": "Nudging a hanging mobile (balance and breeze)",
+  "kicker": "GENERATIVE SYSTEMS · ULTRASTABILITY: A SYSTEM THAT RETURNS TO BALANCE, AND RESETS ITSELF WHEN IT CANNOT",
+  "bpm": 72,
+  "idea": "In 1948 a British psychiatrist built the homeostat, a machine of four linked units that always found its way back to a steady state, and when pushed too far for too long, changed its own settings at random until it found a new balance (he called this ultrastability). Cybernetics like this fed straight into generative studio practice: set up a system, give it rules, disturb it, and let it make the music. Ultrastable Mobile is a hanging mobile of five weights, each carrying a tape loop of a different length. As the bars turn, loops come towards you and fade away, so the mix never repeats. Push it and it swings back to balance; keep pushing a bar out of balance and it changes its own pitch and tape speed.",
+  "controls": "7 slots (five tape loops, a chime, the air); air thickness (damping), string twist, breeze strength, patience and tolerance for the ultrastable steps, tape wow, how far loops fade at the back; key and scale for the steps; levels of loops, chimes and air; an optional microphone breeze; a plotter-trace VJ view.",
+  "how": "Press on a weight and drag it to swing it; flick it and let go for a big swing, or let go gently. Each weight carries a tape loop: it plays louder and brighter as it turns towards you and fades as it turns away, and a chime rings when it passes in front. Drag a small knot (where a bar hangs from its string) along the bar to move its balance point: the bar settles at a new tilt and stays there. Sweep through the empty air to make a breeze. Leave it alone and it settles. If you keep a bar far from balance for longer than its PATIENCE, it makes an ultrastable step: it changes the pitch and tape speed of its own loops. PLAY (Space) opens the window for a gentle, endless breeze (music to listen to or ignore). B is a gust, H hushes the loops, K resets every knot to balance. Settings (G) hold the air, the steps, the key and the optional microphone; the deck (D) holds your sounds with the S and E trim handles; F is full screen.",
+  "play": "You play it like a mobile over a cot: a push, a breath, then you watch. The sound is the mobile's slow turning, so the playing is in how hard you disturb it and where. Small nudges make small waves in the mix; a hard flick sends every loop spinning past you and rings the chimes; sliding a knot changes the balance for good. The machine always tries to come to rest, and when you will not let it, it changes itself, so you are gardening a system rather than playing notes.",
+  "fonts": "family=IBM+Plex+Mono:wght@400;600&family=Cutive+Mono",
+  "try": [
+   "Record five long, quiet sounds of your own (a kettle coming to the boil, rain on a window, a fridge hum, a held hum of your voice, a distant road) and load them into slots 1 to 5. Trim each with S and E to a different length so the loops never line up; then press PLAY and leave the window open.",
+   "Load one sustained note you have sung or played into all five loop slots and give each a different PITCH in the deck (0, +3, +7, +10 and +14). The mobile turns your note into a slowly shifting chord.",
+   "Put a short struck sound (a glass, a spoon on a mug) into slot 6, the chime. Flick a weight hard and listen to your glass ring each time a weight swings past the front; then keep one bar tilted to hear it make an ultrastable step."
+  ],
+  "manifesto": {
+   "name": "Ultrastability and the homeostat (cybernetics, 1948 to 1952), and the generative studio practice it inspired",
+   "short": "Ultrastability",
+   "author": "Inspired by the homeostat built by the British psychiatrist and cybernetician W. Ross Ashby (described in his 1952 book Design for a Brain), and by the generative and ambient studio practice of the 1970s that borrowed from cybernetics",
+   "year": "1948 (the homeostat); 1952 (the book); 1970s (generative studio practice)",
+   "where": "Gloucestershire, England (the homeostat); later, recording studios in London and New York",
+   "ideas": [
+    "In our words: a system is stable if, when disturbed, it returns to the same state by itself, as a pendulum comes to rest or the body keeps its temperature.",
+    "In our words: an ultrastable system has a second loop: if it is pushed outside safe limits and stays there, it changes its own settings at random, step by step, until it finds settings that are stable again. Adapting is trial and error by the machine itself.",
+    "In our words: the homeostat had four linked units; disturb one, and all four moved until the whole group settled. The group, not any one part, found the balance.",
+    "In our words (on generative studio practice): instead of writing every note, design a system with simple rules, set it going and let it surprise you; tend it like a garden rather than plan it like a building.",
+    "In our words: such music can be listened to closely or left in the background; it should reward both."
+   ],
+   "quotes": [],
+   "system": "Four bars hang from each other with strings, carrying five weights. Each bar's balance point (its knot) can be dragged; the bar settles at the tilt where the weights on either side balance, found from the masses below it and the two arm lengths. Every bar swings back towards that tilt like a damped spring (AIR THICKNESS damps it) and also turns slowly about its string (STRING TWIST pulls it back towards facing you). Dragging a weight pulls on it like a spring, which turns its bar and, more weakly, every bar above it. Each weight plays one of slots 1 to 5 as a tape loop over its trimmed region. A weight's depth sets its loop's level and filter (in front: loud and bright; behind: quiet and dark, by BACK FADE), its sideways position sets the pan, and its swing speed bends the tape speed (TAPE WOW). A weight passing from behind to in front rings the chime (slot 6) at its own pitch. The air (slot 7) follows the breeze. Each bar keeps a running measure of how far it is from balance; if that stays above TOLERANCE for PATIENCE seconds, the bar makes a step: each of its weights jumps to a new random scale degree in the chosen key and scale and a new tape speed (half, normal or one and a half), and the counter resets.",
+   "dubious": "The homeostat was a scientific model of adaptation, not a musical instrument; the link to studio practice is one of influence on ideas, as described in later interviews and writing, which we paraphrase rather than quote."
+  },
+  "design": {
+   "name": "Pen-plotter computer art: drawings made by computer-driven pen plotters for the first computer-art exhibitions and catalogues of the 1960s",
+   "short": "Pen-plotter computer art",
+   "who": "Early computer artists, engineers and the catalogue designers of 1960s computer-art exhibitions",
+   "era": "1960s to early 1970s",
+   "hallmarks": [
+    "Thin, even ink lines of a single pen width on white paper, built from straight segments, with the slight wobble and overshoot of the plotter's pen; here the whole mobile is drawn in plotter lines.",
+    "A few pen colours used one at a time (black, then red, then blue), with shading made from parallel hatching rather than fills; here each weight is hatched and the traces of their paths are drawn in coloured pens.",
+    "Typewriter-style monospaced captions with plot numbers, parameters and dates, like an exhibition label or a program listing; here the captions list each bar's state and its ultrastable steps."
+   ],
+   "works": [
+    "Search for the 1968 London exhibition of cybernetic art and its catalogue",
+    "Look up early pen-plotter drawings in museum computer-art collections",
+    "Search for 1960s computer graphics exhibitions in Stuttgart and New York"
+   ]
+  },
+  "no": "133",
+  "slug": "ultrastable-mobile",
+  "file": "tools/133-ultrastable-mobile.html"
+ },
+ {
+  "title": "Conducted Canon",
+  "deep": true,
+  "category": "music theory",
+  "date": "2026-12-04",
+  "interaction": "Conducting with a baton: hold the mouse button and beat time in the air, down and up; each low point of your stroke is a beat, the time between beats is the tempo, and the size of the stroke is how loud; beat with the baton over a voice's place on the stage to cue it in; stop beating and the singers hold, then start again when you do",
+  "interaction_family": "Conducting (beating time with a baton)",
+  "kicker": "MUSIC THEORY · THE CANON AND THE ROUND: ONE TUNE CHASING ITSELF",
+  "bpm": 92,
+  "idea": "A canon is one melody sung against itself: a first voice (the leader) starts, and other voices (the followers) come in later with the same tune, sometimes higher or lower, upside down, backwards or slower. A round is a canon that loops for ever, which only works if every slice of the tune fits over the same chords. Conducted Canon gives you the baton. Beat time and the leader starts; the followers enter one by one, each a set number of beats later, or when you cue them. Your tempo, your dynamics and your cues shape the performance, and a meter shows how consonant the voices are as they overlap.",
+  "controls": "6 slots (four voices, a ground bass, the baton tick); entry gap, subject length, number of voices, each follower's interval (unison, octave, fifth, fourth) and form (as written, upside down, backwards, twice as slow); compose a new subject; key and scale; automatic entries; tempo for the ghost conductor; levels; a full-screen score and baton VJ view.",
+  "how": "Hold the mouse button down and beat time: move down and up, down and up, as if conducting. Every low point of your stroke is a beat. The leader (voice I) starts on your first beat; the followers come in after the entry gap, or straight away if you beat over their place on the stage (I, II, III and IV run left to right). Beat faster or slower and the choir follows; big strokes are loud, small strokes quiet. Stop beating and the voices hold until you start again. PLAY (Space) brings a ghost conductor who beats for you at the set tempo (your beats still steer it). Keyboard: B beats, 1 to 4 cue a voice, N composes a new subject, X cuts everyone off, [ and ] change the ghost's tempo. Settings (G) hold the canon's rules; the deck (D) holds your sounds with the S and E trim handles; F is full screen.",
+  "play": "You play it with your arm. The music only moves when you beat, so you feel the tempo rather than set it; leaning into bigger strokes swells the choir, and pointing at a part of the stage brings a voice in. Because a canon is the same tune entering again and again, the conductor's real job is the entries: bring the followers in early and the round thickens fast; hold them back and the leader sings alone. Try changing a follower to upside down or backwards and listen to the meter: rounds are built to fit only as written.",
+  "fonts": "family=IM+Fell+English+SC&family=Old+Standard+TT:ital,wght@0,400;0,700;1,400",
+  "try": [
+   "Sing one held vowel of your own (an 'ooh' on a comfortable note), load it into all four voice slots and trim it with S and E to the steady middle. Conduct slowly and your own voice sings the round in four parts.",
+   "Load four different instruments you have recorded (a hummed note, a whistled note, a plucked string, a struck glass) into slots 1 to 4 so each voice has its own colour; set the followers to an octave below, a fifth above and unison, and cue them in by pointing.",
+   "Put a low hum or a bass note in slot 5 (the ground bass) and a click of your own (a pen on a desk) in slot 6, the baton tick; press PLAY so the ghost conducts, then take over with your own beats and slow it down to a hush."
+  ],
+  "manifesto": {
+   "name": "The canon and the round: strict imitation of a melody by later voices",
+   "short": "Canon and round",
+   "author": "Inspired by the canon and round traditions of European music, from the medieval round to the canons of the Baroque, and by the theory of imitation in counterpoint",
+   "year": "1200s (the earliest surviving rounds) to the 1700s (the learned canons of the Baroque)",
+   "where": "England, France, Italy and the German lands",
+   "ideas": [
+    "In our words: in a canon a leader sings a melody and one or more followers sing exactly the same melody starting later; the rule (the canon, meaning law) says when they come in and how they change it.",
+    "In our words: a follower may enter at the same pitch or at another interval (an octave, a fifth, a fourth), and may sing the tune upside down (inversion), backwards (retrograde), slower (augmentation) or faster.",
+    "In our words: a round is a canon at the unison that loops: each voice goes back to the start when it reaches the end, so it can go on as long as the singers like.",
+    "In our words: a round works because the tune can be cut into slices of equal length that all fit over the same harmony; when the slices are stacked, every voice is on a note of the same chord.",
+    "In our words: the conductor's beat (the low point of each stroke is the ictus) gives the singers a shared tempo, the size of the gesture shows dynamics, and a look or a point brings a part in."
+   ],
+   "quotes": [],
+   "system": "A subject is composed for you over a repeating progression of chords, one chord per beat for as many beats as the ENTRY GAP; each slice of the subject (one gap long) uses a different rhythm but always lands on a note of that beat's chord, so the voices fit when stacked. Voice I sings the subject from your first beat and loops it (a round). Each follower enters ENTRY GAP beats after the one before (or at once if you cue it), at its own INTERVAL in scale steps and in its own FORM: as written, inverted around the first note, backwards, or at half speed. Your beats are found from the pointer: a fast downward movement followed by a turn upwards marks an ictus. The time between beats sets the tempo (smoothed), and the music's beat position is nudged towards whole beats at each ictus, so it locks to your hand. The height of the stroke sets the dynamics. If you stop beating for more than two beats, the music stops moving until your next beat. The ground bass plays the root of each beat's chord, and the meter counts how many pairs of sounding voices form consonant intervals (unison, thirds, fourths, fifths, sixths, octaves) at each beat.",
+   "dubious": "Real conductors use many styles of beat; the tool uses one simple rule (the low point of each stroke) so it can follow a mouse."
+  },
+  "design": {
+   "name": "Chromolithographed sheet-music cover: Victorian and Edwardian printed music covers with ornamental frames, decorated display lettering and rich lithographic colour",
+   "short": "Chromolithographed sheet-music cover",
+   "who": "Music publishers' lithographers and cover artists of the nineteenth and early twentieth centuries, mostly uncredited",
+   "era": "1840s to 1910s",
+   "hallmarks": [
+    "An ornate frame of scrolls, rules and corner pieces around a central picture, printed in several flat lithographic colours (deep red, ochre, teal, gold) on cream; here the stage, the score and the title sit inside such a frame.",
+    "Several typefaces on one page, from shadowed and decorated capitals to italic scripts, stacked and centred, with words like 'as performed by' and 'arranged for four voices'; here the title block credits your baton.",
+    "A picture of the performance itself: a stage with footlights, a conductor and the singers; here the four voices stand under arches on the stage and light up as they enter."
+   ],
+   "works": [
+    "Search national library collections for Victorian sheet-music covers",
+    "Look up chromolithography and nineteenth-century colour printing",
+    "Search for music-hall song sheet covers in museum print collections"
+   ]
+  },
+  "no": "134",
+  "slug": "conducted-canon",
+  "file": "tools/134-conducted-canon.html"
+ },
+ {
+  "title": "Ring Count",
+  "deep": true,
+  "category": "nature/philosophy",
+  "date": "2026-12-04",
+  "interaction": "Sawing a log: press at the bark wherever you want to cut and saw back and forth; each stroke rasps and cuts deeper, and every growth ring the blade passes through sounds as one year of the tree's life (wide wet years low and long, narrow dry years high and short, fire scars crack); start a new cut at another angle and the rings come out slightly different",
+  "interaction_family": "Sawing back and forth (cutting through layers)",
+  "kicker": "NATURE · DENDROCHRONOLOGY: A TREE WRITES ITS WEATHER IN RINGS",
+  "bpm": 100,
+  "idea": "Every year a tree in a seasonal climate adds a ring of wood: pale, open wood in spring and dark, dense wood in late summer. Good years make wide rings and hard years narrow ones, so a cross-section is a diary of the weather, and by matching the pattern of narrow years between trees (cross-dating) you can date a beam from a barn to the exact year it was felled. Ring Count makes you the saw. Cut into the log from the bark and each ring you pass through plays as one year, in order from the newest back to the tree's first summer, and a reader can play back the years you have counted as a melody.",
+  "controls": "6 slots (wide year, narrow year, fire scar and frost, saw strokes, bark drone, year pulse); how sharp the saw is, how many years the tree lived, climate (wet, dry, cycles, droughts), eccentricity of the rings, key and scale, reading speed for the chronology; levels; a full-screen sawn-log VJ view.",
+  "how": "Press on the log near the bark where you want to cut, and saw back and forth with the mouse button held down. Each stroke rasps and cuts deeper; every ring the blade passes through sounds: wide, wet years are low and long, narrow, dry years are high and short, and fire scars and frost rings crack. The cut goes towards the pith (the middle). Press at another place on the bark to start a new cut. The strip at the bottom is a skeleton plot: your tree's narrow years above, the region's known narrow years below; red marks are matches (that is how cross-dating works). PLAY (Space) reads the years you have counted as a melody, oldest first, one year per step. N brings a new log from the same forest, M moves to a new forest (new climate), C clears the cut, [ and ] make the saw blunter or sharper. Settings (G) hold the saw, the tree and the climate; the deck (D) holds your sounds with the S and E trim handles; F is full screen.",
+  "play": "You play it with a saw, so the rhythm is in your arm: long steady strokes cut a smooth run of years, short fast ones rattle through them. Narrow rings are dense wood, so the blade slows down in hard years and you feel the droughts as resistance. Where you cut matters too: rings are never perfect circles, so a cut on the sunny side gives a different melody from the shady side. The tree's whole life is in there, and you hear it backwards, from this year to its first.",
+  "fonts": "family=Big+Shoulders+Stencil+Display:wght@500;800&family=Courier+Prime:wght@400;700",
+  "try": [
+   "Record yourself tapping a wooden spoon on a chopping board (one dull knock and one bright knock) and load them into slots 1 and 2, trimmed tight with S and E. Saw slowly and the tree plays your kitchen wood back to you, year by year.",
+   "Load a recording of real sawing or sanding (or a rough rasp of your voice) into slot 4, the saw strokes. Pitch it down in the deck and saw in long slow strokes to hear the blade work through the drought years.",
+   "Load a long sustained hum into slot 5, the bark drone, and press PLAY with a slow reading speed: your hum holds the key while the counted years play over it as a melody, and every decade lands on the pulse."
+  ],
+  "manifesto": {
+   "name": "Dendrochronology: dating and reading the past from tree rings",
+   "short": "Dendrochronology",
+   "author": "Inspired by the science of tree-ring dating, founded in the early twentieth century by an American astronomer studying sunspot cycles in Arizona pines, and developed by many researchers since",
+   "year": "1900s to 1930s (founded); used ever since in climate science, archaeology and art history",
+   "where": "The American Southwest at first; now forests, timbers and buildings worldwide",
+   "ideas": [
+    "In our words: in a climate with seasons, a tree adds one ring of wood each year, light and open in spring, dark and dense later in the summer; the boundary between them marks the year.",
+    "In our words: the width of a ring records how good a growing year it was; a run of narrow rings means drought or cold, a wide ring a wet, mild year.",
+    "In our words: trees in the same region share the same weather, so they share the same pattern of narrow and wide years; matching that pattern (cross-dating) lines up rings to the exact calendar year.",
+    "In our words: a skeleton plot marks only the narrowest years as lines, making the pattern quick to compare between a sample and a master chronology built from many trees.",
+    "In our words: rings also hold events: scars from fires that burned the bark, frost rings from late freezes, and wood that grows off-centre where the tree leaned or the light came from one side."
+   ],
+   "quotes": [],
+   "system": "Each log is a tree of YEARS rings, grown from a climate made of two weather cycles, random variation and occasional droughts, plus an age effect (young trees grow wide rings). The rings are drawn off-centre by ECCENTRICITY. Pressing near the bark sets a cut at that angle; dragging with the button down cuts deeper in proportion to the distance your stroke travels and SAW SHARPNESS, and more slowly through narrow (denser) rings. Each change of stroke direction plays the saw slot, at a lower pitch on the push than on the pull. Whenever the cut passes a ring boundary at that angle, that year plays: rings wider than about average use the wide-year slot and narrower ones the narrow-year slot, pitched by width on the chosen scale (narrower is higher) and lasting longer for wider rings; fire scars and frost rings also play the event slot. Years whose narrowness matches the region's master chronology are marked in red and played with an extra fifth. PLAY reads the counted years from the oldest to the bark at READING SPEED steps a beat, with the pulse slot on every fourth year and a heavier pulse on every tenth, while the bark drone holds the key.",
+   "dubious": "The climate, trees and master chronology here are invented by the program, not real data; real cross-dating also checks many more statistics than this simple match."
+  },
+  "design": {
+   "name": "Shipping-crate stencil lettering: sprayed or brushed stencil type, handling marks, lot numbers and inspection stamps on wooden crates, sacks and timber",
+   "short": "Shipping-crate stencil",
+   "who": "Shippers, timber merchants and military quartermasters, using stock stencil alphabets, mostly uncredited",
+   "era": "1900s to 1960s",
+   "hallmarks": [
+    "Stencil letters with bridges (the small gaps that hold the centres of O, A and B in the stencil), sprayed so the edges are slightly soft; here every heading is a stencil face.",
+    "Handling marks and codes stamped on raw wood: arrows, THIS WAY UP, FRAGILE, lot and batch numbers, weights and dates; here the log is a numbered lot with its years and forest of origin.",
+    "Two inks only, usually black and a red, on the colour of the plank, with grain showing through; here the planks are drawn behind the log and the skeleton plot is printed like an inspection label."
+   ],
+   "works": [
+    "Search for stock stencil alphabets used on crates and military equipment",
+    "Look up timber merchants' and shipping marks in museum industrial collections",
+    "Search for tree-ring skeleton plots in dendrochronology laboratory archives"
+   ]
+  },
+  "no": "135",
+  "slug": "ring-count",
+  "file": "tools/135-ring-count.html"
+ },
+ {
+  "title": "Articulated Madí",
+  "deep": true,
+  "category": "art manifesto",
+  "date": "2026-12-04",
+  "interaction": "Bending a hinged sculpture: a chain of seven irregular cut-out shapes joined by hinges; grab any shape and swing it round its hinge, and every notch the hinge clicks through plays a note (the angle is the pitch); let go and it stays bent; click a shape to flip it over (an octave up); pull the paper tab to fold the whole sculpture like a pop-up page and hear every hinge cascade",
+  "interaction_family": "Bending hinged shapes (an articulated sculpture)",
+  "kicker": "ART MANIFESTO · MADÍ, 1946: INVENTION, THE CUT-OUT FRAME AND THE WORK YOU CAN MOVE",
+  "bpm": 112,
+  "idea": "In 1946 a group of young artists in Buenos Aires launched Madí, a movement of pure invention. They broke the rectangle of the picture into cut-out, irregular frames, made paintings and sculptures with hinged and movable parts that the viewer could rearrange, and wanted the same playful inventiveness in music, dance, poetry and architecture. Articulated Madí is a hinged sculpture you play by bending it. Seven irregular shapes are joined in a chain; swing any one round its hinge and each notch it clicks through is a note, so the shape you leave it in is a melody, and PLAY reads the sculpture from end to end.",
+  "controls": "6 slots (four shape voices, the hinge click, the pulse); notch size (how many notes per turn), key and scale, how far each shape steps up the scale, the fold depth of the paper tab, snap to notches, reading speed and direction for PLAY; new sculpture, flatten, pop; levels; a full-screen glowing sculpture VJ view.",
+  "how": "Press on any coloured shape and swing it round its hinge (the dashed fold line it hangs from); every notch the hinge clicks through plays a note, higher as you bend it one way and lower the other, and the shapes beyond it swing along. Let go and it stays where you left it: the sculpture holds its shape. Click a shape without dragging to flip it over (its back colour shows and it plays an octave higher). Pull the PULL tab at the bottom right sideways to fold every hinge at once, like a pop-up page; push it back to unfold. PLAY (Space) sends a light along the chain that reads each shape's note in turn. N makes a new sculpture, Z flattens it, P pops it into a random pose, 1 to 7 play the shapes, [ and ] change the notch size. Settings (G) hold the notches, key and reading; the deck (D) holds your sounds with the S and E trim handles; F is full screen.",
+  "play": "You play it with your hands, like the movable sculptures the Madí artists invited people to rearrange. Each hinge is a little pitch wheel with notches: a slow swing walks up the scale step by step, a fast swing throws a run, and a swing of a shape near the anchor moves the whole chain and its shadows. Because it keeps the pose you leave it in, you compose by sculpting and perform by reading the sculpture, then bending it again while it plays.",
+  "fonts": "family=Fredoka:wght@500;700&family=Nunito:wght@400;700",
+  "try": [
+   "Record four short notes of your own (a sung 'ba', a plucked rubber band, a tapped glass, a blown bottle) and load them into slots 1 to 4, trimmed with S and E to the attack. Each shape plays one of them, so bending the sculpture plays a melody in four of your colours.",
+   "Load a creak of a real door or drawer into slot 5, the hinge click, and turn its level up: every notch now creaks, and folding the whole sculpture with the pull tab becomes a cascade of your own creaks.",
+   "Load one long sustained sound into all four shape slots, set the notch size small and PLAY slowly: each shape reads a different part of your sound (pitched by its angle), and you can bend shapes while it plays to rewrite the melody live."
+  ],
+  "manifesto": {
+   "name": "Madí Manifesto",
+   "short": "Madí",
+   "author": "The Madí group in Buenos Aires (founding members included Gyula Kosice, Carmelo Arden Quin and Rhod Rothfuss)",
+   "year": "1946",
+   "where": "Buenos Aires, first shown and read at an exhibition in August 1946",
+   "ideas": [
+    "In our words: art should be invention, not the copying of nature or the expression of feelings; a work is a new object in the world.",
+    "In our words: the picture need not be a rectangle; its edge can be cut out into any shape (the cut-out frame), so the frame becomes part of the composition.",
+    "In our words: works can be articulated and movable, with hinged, sliding or turning parts that the viewer rearranges, so the work changes and the viewer takes part.",
+    "In our words: the same invention applies to every art: drawing, painting, sculpture, architecture, music, poetry, theatre and dance.",
+    "In our words: art should be playful and joyful, free of heavy symbolism and of any single fixed meaning."
+   ],
+   "quotes": [],
+   "system": "Seven irregular shapes (generated, not copied) hang from each other by hinges, anchored by a pin at the left. Each hinge has an angle; dragging a shape turns its hinge so that the shape points at your pointer (keeping the point you grabbed), and every shape beyond it moves with it. The hinge angle is divided into notches of NOTCH SIZE degrees; each time a hinge crosses into a new notch, that shape plays its slot (shapes 1 to 7 use slots 1 to 4 in turn) at the scale degree given by the notch number plus the shape's own STEP UP, louder for faster swings, with a quiet hinge click. Flipped shapes play an octave up. With SNAP on, a released hinge settles into the middle of its notch. The PULL tab blends every hinge towards an alternating zig-zag fold of FOLD DEPTH, so a pull crosses many notches at once. PLAY moves a light along the chain at READING SPEED (forwards, backwards or there and back), playing each shape's note for a length set by its size, with the pulse slot on each bar.",
+   "dubious": "Madí's founding history is disputed between its members, including the date and meaning of the name; the tool keeps to the ideas they shared and paraphrases them."
+  },
+  "design": {
+   "name": "Pop-up book paper engineering: movable books with folds, tabs, flaps and layered card that rise from the page",
+   "short": "Pop-up book paper engineering",
+   "who": "Paper engineers and illustrators of movable books, from the nineteenth century to today",
+   "era": "1850s onwards, especially the 1960s to 1990s",
+   "hallmarks": [
+    "Flat shapes of bright printed card that stand up off the page, with soft shadows showing they are lifted; here every shape casts a shadow onto the page and lifts when you hold it.",
+    "Fold lines marked as dashes (valley folds) and dash-dots (mountain folds), with glue tabs and slots; here every hinge is a dashed fold line with a tiny fold symbol.",
+    "Pull-tabs and wheels with arrows and friendly instructions (PULL, TURN, LIFT THE FLAP) printed in a round, chunky typeface on a two-page spread with a gutter; here the PULL tab folds the whole sculpture."
+   ],
+   "works": [
+    "Search library special collections for nineteenth-century movable and pop-up books",
+    "Look up paper engineering techniques: v-folds, parallel folds and pull-tabs",
+    "Search museum collections for Madí articulated works and cut-out frames from 1940s Buenos Aires"
+   ]
+  },
+  "no": "136",
+  "slug": "articulated-madi",
+  "file": "tools/136-articulated-madi.html"
  }
 ]
