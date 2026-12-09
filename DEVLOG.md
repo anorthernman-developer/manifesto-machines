@@ -1,5 +1,37 @@
 # Devlog
 
+## 9 December 2026 · 137 to 141, five more instruments with their own ways to play: skipping stutter, kaleidoscope mirrors, braided fugue, oars and current, faceted viewpoints
+
+**Feedback:** no comments on any GitHub feedback issue (#1 to #19) and no new notes in chat since the 4 December batch, so no feedback was received and no issue replies were needed. Direction still comes from the 27 October notes (joy, five a day, deeper, your own sounds), the 1 November note on 77 (keep the START and END trim handles) and the 30 November rule that every tool invents its own way to play.
+
+| # | Tool | Category | Source idea | Design homage | New way to play |
+|---|---|---|---|---|---|
+| 137 | Skipping Stutter | found-sound production | The stutter edit and buffer repeat: a tiny slice of a voice memo or phone recording repeated at rhythmic subdivisions, speeding up, as a fill that tips into a drop (2010s to 2020s) | Nautical chart (engraved admiralty-style chart) | Skipping a stone: flick a flat stone from the near shore across the chart-water; speed and angle set the number of skips; each touchdown is a stutter of the trimmed chop and the gaps shrink as the stone slows (quarters to thirty-seconds); the splash opens the drop |
+| 138 | Kaleidoscope Mirrors | generative systems | The kaleidoscope (1816) as a generative system: a few loose fragments reflected by angled mirrors into a symmetrical pattern that changes when you twist the barrel | Stained-glass leading (rose window) | Twisting a kaleidoscope barrel: grab the outer ring and rotate it; fragments and their mirror images slide into new wedges, and each one crossing the fixed reading line plays a grain of its slot; PLAY lets the barrel creep on its own |
+| 139 | Braided Fugue | music theory | The fugue: subject, answer (a fifth higher or a fourth lower), countersubject, episodes and stretto (Baroque, roots in the ricercar) | Tartan sett (an original generated sett) | Braiding strands: drag a strand across its neighbour, slightly up for over or down for under; every crossing with a strand on top is a fugue entry (subject, answer, countersubject), an under crossing is an episode, close crossings make a stretto; PLAY reads the braid from top to bottom |
+| 140 | Oars and Current | nature/philosophy | Stoicism and the dichotomy of control: some things are up to us and some are not (paraphrased) | Roman inscriptional capitals (carved square capitals, triangular interpuncts) | Rowing: pull an oar blade through the water; each drive plays a phrase from that oar's slot; with the current it glides and stays in tune, against it it strains, bends and slows; the current is a quiet bed you cannot stop |
+| 141 | Faceted Viewpoints | art manifesto | Cubism (the 1912 book Du Cubisme): one object shown from several viewpoints at once, broken into facets and planes (paraphrased, no quotes) | Pochoir (hand-stencilled colour plates) | Spinning a faceted solid: drag the generated solid like a trackball; each facet is a viewpoint and plays when it turns to face you, several facing facets sound together, and pitch follows the tilt |
+
+All five keep the deck (D) with sample slots, pitch, gain, reverse, filter, pan, reverb and delay sends and the draggable **S and E trim handles** on each waveform, presets (localStorage plus JSON export and import, five factory presets each), Web MIDI in, WAV recording, the limiter, keyboard shortcuts, a SETTINGS drawer (G) for the musical parameters, a VJ / big-screen view (F) and a LEARN panel with "How you play it" and three "try this" ideas for your own sounds. Each shows a one-line hint so a first-timer makes sound within ten seconds.
+
+**Sensors:** none. All five are played with the pointer, touch or keyboard.
+
+**Tests (headless Chrome 1280x760, results in `test/results-137_138_139_140_141.txt`)**
+
+- `surface.js`: all five PASS with the transport stopped: 137 flick the stone (11 skips, subdivisions from 1/4 to 1/32), click the stone (a gentle skim, then the splash and the drop, which starts the groove); 138 twist the barrel (11 grains), PLAY (the barrel creeps on its own); 139 drag strand I across its neighbour upwards (an over crossing, an entry), drag a strand downwards (an under crossing, an episode), PLAY reads the braid; 140 pull the left oar back and forth (4 drives with the current, 4 against), keyboard rowing; 141 drag the solid to spin it (13 viewpoints sounded), arrow keys turn and tip it. Each gesture made sound; REC saved a WAV; no console errors.
+- `deep.js`: all five PASS (WAV and AIFF into slots, reverse, presets save, load, export and import, key sheet, MIDI enable, 10 s soak with no clipping). `handles.js`: all five PASS (S and E dragged to 0.25 and 0.70; VJ toggles). `run.js`: all five PASS (audio starts, LEARN opens, WAV and AIFF load and are played, WAV recording, thumbnails). Folder loading (FOLDER with a folder of a WAV and an AIFF) filled slots 1 and 2 in all five, and LEARN shows "How you play it", "Try this" and "Works to look up".
+
+**Fixes found in testing**
+
+- 137: a syntax error (a misplaced parenthesis in the pan calculation) stopped the tool loading; fixed. A click with no movement could be misread; a slow or tiny drag now gives a gentle three-skip skim.
+- 138: the BARREL label sat below the centre medallion and was hard to read; it now sits inside the gold medallion.
+- 139: dragging upwards to bring a strand over the top was read as under; upwards is now over. The default braid had voice II stating the subject; it now opens with voice I, then II answers, then III. The reading was slow, so the first entry came late; the braid is read faster, and PLAY opens with the ground bass. Leader marks beside the entry labels drew as blobs and ticks (round line caps); they are removed.
+- 140: the carved labels on the left bank ran off the left edge; they are stacked and fitted to the bank.
+
+**Hub:** the task was to leave digitalplay-work unchanged, and it was not touched.
+
+**Compliance:** tools are named after techniques and ideas; people appear only in short "Inspired by" credits in LEARN and the ledger's author column (the 1912 Cubism book is credited this way); no quotes (everything is paraphrased, marked "In our words"); no copied scores, tartans or patterns (the chart, fragments, subject, sett and solid are generated by the programs); only Google Fonts (IM Fell English, IM Fell English SC, Cinzel, Cormorant Garamond, Libre Baskerville, EB Garamond, Italiana, Jost); all sounds are synthesised in the browser; no images, analytics, trackers or cookies; no Gemini calls in these five; no em dashes; secret scan clean.
+
 ## 4 December 2026 · 132 to 136, five more instruments with their own ways to play: scratch-off memory, ultrastable mobile, conducted canon, ring count, articulated madí
 
 **Feedback:** no comments on any GitHub feedback issue (#1 to #18) and no new notes in chat since the 2 December batch, so no feedback was received and no issue replies were needed. Direction still comes from the 27 October notes (joy, five a day, deeper, your own sounds), the 1 November note on 77 (keep the START and END trim handles) and the 30 November rule that every tool invents its own way to play.

@@ -6787,5 +6787,285 @@
   "no": "136",
   "slug": "articulated-madi",
   "file": "tools/136-articulated-madi.html"
+ },
+ {
+  "title": "Skipping Stutter",
+  "deep": true,
+  "category": "found-sound production",
+  "date": "2026-12-09",
+  "interaction": "Skipping a stone: a flat stone waits on the near shore of a chart; grab it and flick it out across the water. The flick's speed and angle decide how many times it skips. Each touchdown plays one stutter of the trimmed chop (a tiny slice repeated at the subdivision), and the gaps between touchdowns shrink as the stone loses speed, so the stutter accelerates from quarters to thirty-seconds. When the stone sinks, a low splash lands and the drop opens: the drums come in full and the filter opens. Click the stone for a gentle skim",
+  "interaction_family": "Skipping a stone across water",
+  "kicker": "FOUND-SOUND PRODUCTION · THE STUTTER EDIT AND BUFFER REPEAT, 2010S TO 2020S",
+  "bpm": 126,
+  "idea": "In found-sound dance production of the 2010s and 2020s, a tiny slice of a voice memo or phone recording is grabbed and repeated at rhythmic subdivisions, often speeding up from quarters to eighths, sixteenths and thirty-seconds, as a fill that tips into a drop over house or garage drums. Skipping Stutter turns that fill into a stone skipped across chart-water. Flick the stone from the near shore: the flick's speed and angle decide how many times it skips, each touchdown is one stutter of the trimmed chop, and the skips come closer together as the stone loses speed, so the stutter accelerates. When the stone sinks, a low splash lands and the drop opens.",
+  "controls": "8 slots (three stutter chops, splash, chord stab, kick, clap, hat); stutter tightness (how fast the subdivisions shrink), longest and shortest subdivision, repeats per skip, chop slice position, filter sweep on the stutter, drop behaviour and drop length, groove (house, garage, broken), tempo, key and scale; levels; a full-screen glowing chart VJ view.",
+  "how": "A flat stone waits on the near shore at the bottom of the chart. Press on it and flick it out across the water (press, drag quickly and let go). A fast, flat flick gives many skips; a slow or steep flick gives few. Each touchdown plays one stutter: a tiny slice of the trimmed chop repeated at the current subdivision, and the gaps between touchdowns shrink as the stone loses speed, so the stutter speeds up from quarters towards thirty-seconds. When the stone sinks, a low splash lands and the drop opens: the drums come in full and the filter opens, for the drop length in settings. Click the stone without flicking for a gentle three-skip skim. The skips work whether PLAY is on or off. 1, 2 and 3 choose which chop the stone stutters, Space throws a medium flick from the keyboard, X clears the ripples. Settings (G) hold tightness, subdivisions, groove, drop, tempo and key; the deck (D) holds your sounds with the S and E trim handles; F is full screen.",
+  "play": "Skipping a stone is a single throw that becomes a rhythm you cannot quite control: you choose the speed and the angle, and the water decides the rest. That is the stutter edit as a gesture. Flick hard and flat for a long accelerating fill; flick softly for two or three lazy skips and a splash. Throw again while the drop is open to stutter over the full drums, or let the stone sink on the beat and ride the drop.",
+  "fonts": "family=IM+Fell+English:ital@0;1&family=IM+Fell+English+SC",
+  "try": [
+   "Record a short voice memo on your phone (a sentence, a laugh, a sung word) and load it into slot 1, the stutter chop. Trim it with the S and E handles to one syllable. Every skip now stutters your own voice, faster and faster until the splash.",
+   "Load three different phone recordings into slots 1 to 3 and press 1, 2 or 3 between throws: each stone stutters a different memory, so a run of throws becomes a call and response of found sounds over the drums.",
+   "Load your own drum loop into the kick, clap and hat slots, or a bass line into slot 5, set the groove to garage and the drop behaviour to 'drop for a few bars, then back to the bed', and throw stones as fills that tip into your own drop."
+  ],
+  "manifesto": {
+   "name": "Found-sound production: the stutter edit and buffer repeat, a tiny slice of a recording repeated at rhythmic subdivisions as a fill that tips into a drop",
+   "short": "The stutter edit",
+   "author": "Inspired by the stutter-edit and buffer-repeat techniques of 2010s and 2020s found-sound dance production, where phone audio and voice memos are chopped and repeated over house and garage drums",
+   "year": "2010s to 2020s, from older tape-edit, beat-repeat and glitch practice",
+   "where": "Home studios and clubs, with phones as the recorder and sampler",
+   "ideas": [
+    "In our words: a stutter edit takes a very short slice of a sound, often a fraction of a beat of a voice, and repeats it in time, so one syllable becomes a rhythm.",
+    "In our words: the repeats are often stepped through subdivisions, from quarters to eighths, sixteenths and thirty-seconds, so the stutter accelerates and builds tension.",
+    "In our words: the stutter usually works as a fill at the end of a phrase, a moment of held breath that tips into a drop where the drums return in full.",
+    "In our words: because the source is a phone recording, the stutter keeps the voice's character, its room and its accidents, even when it is cut into tiny pieces.",
+    "In our words: the producer plays the stutter live, by hand, timing the throw of the fill against the groove."
+   ],
+   "quotes": [],
+   "system": "The stone is flicked with the pointer: its release speed and direction are read from the last tenth of a second of the drag. The number of skips grows with the speed along the throw and shrinks as the throw turns away from straight out to sea or gets steeper, from one to eleven. The gaps between touchdowns are musical subdivisions of the tempo: the first gap is the LONGEST SUBDIVISION (a quarter, an eighth or a half), and each next gap is multiplied by the STUTTER TIGHTNESS (0.5 halves it every skip, 0.9 shrinks it slowly), never shorter than the SHORTEST SUBDIVISION, optionally snapped to the tempo grid. Each touchdown plays one stutter of the chosen chop (slots 1 to 3): a slice starting at the SLICE POSITION inside the trimmed region, repeated REPEATS times within the gap, with a low-pass filter that opens as the stutter accelerates. As the stone loses speed its hops get shorter, so the drawn skips bunch up towards the splash. At the splash, slot 4 lands low, and the drop opens according to DROP BEHAVIOUR: the drums (slots 6 to 8) and the chord stab (slot 5) come in full for the drop length, either starting the groove if PLAY was stopped, only if PLAY is on, or not at all (splash only).",
+   "dubious": "Real skipping stones can skip more than twenty times; the tool caps the skips at eleven so the fill stays a musical length."
+  },
+  "design": {
+   "name": "Nautical chart: engraved admiralty-style charts with cream paper, depth soundings as small numbers, seabed contour lines, compass roses and fine serif labels in navy and sepia ink",
+   "short": "Nautical chart",
+   "who": "Hydrographic surveyors and chart engravers, from the copperplate charts of the eighteenth century onwards",
+   "era": "Late 1700s to the mid 1900s (engraved charts); printed charts since",
+   "hallmarks": [
+    "Depth soundings: hundreds of small upright numbers scattered over the water, each giving the depth at that spot; here the soundings are the beats of the groove, and they pulse as the drums play.",
+    "Seabed contour lines in fine engraved strokes, with hachured coastlines and stippled shallows; here the contours ripple outwards from each skip.",
+    "Compass roses with many points, rhumb lines radiating across the chart, and titles and notes in fine copperplate serif lettering inside a double ruled border; here a compass rose marks north and the title sits in a ruled cartouche."
+   ],
+   "works": [
+    "Search national library and hydrographic office archives for engraved coastal charts of the eighteenth and nineteenth centuries",
+    "Look up the history of copperplate chart engraving and compass rose design",
+    "Search museum collections for hand-coloured sea charts with depth soundings"
+   ]
+  },
+  "no": "137",
+  "slug": "skipping-stutter",
+  "file": "tools/137-skipping-stutter.html"
+ },
+ {
+  "title": "Kaleidoscope Mirrors",
+  "deep": true,
+  "category": "generative systems",
+  "date": "2026-12-09",
+  "interaction": "Twisting a kaleidoscope barrel: grab the outer ring of the rose window (the barrel) and rotate it. The mirrors turn with the barrel and the jewel fragments slide into new wedges; every time a fragment (or one of its mirror images) crosses the fixed reading line at the top, it plays a grain of its slot. A slow twist is a slow drift of harmony. When PLAY is on, the barrel creeps on its own so the piece continues if you ignore it; twisting overrides the creep. Scroll over the ring or use the arrow keys to twist too",
+  "interaction_family": "Twisting a kaleidoscope barrel",
+  "kicker": "GENERATIVE SYSTEMS · THE KALEIDOSCOPE, 1816: A FEW FRAGMENTS MADE SYMMETRICAL BY MIRRORS",
+  "bpm": 72,
+  "idea": "The kaleidoscope, invented in 1816, holds a few loose fragments of coloured glass between angled mirrors. The mirrors repeat the fragments into a symmetrical pattern, and every twist of the barrel shakes them into a new one. Kaleidoscope Mirrors treats that as a generative system in the spirit of ambient studio practice: a small set of loops, recombined by symmetry, rewarding both listening and ignoring, tended rather than composed note by note. Grab the outer ring and twist: the mirrors turn, the jewel fragments slide into new wedges, and each fragment that crosses a fixed radial reading line plays a grain of its slot.",
+  "controls": "7 slots (six fragments, the glass chime); number of mirrors (4 to 12 fold symmetry), mirror angle feel, creep speed when PLAY is on, grain length, density (chance a crossing sounds), key, scale and chord drift, tempo; levels; a full-screen glowing rose-window VJ view.",
+  "how": "Grab the outer ring of the rose window, the barrel, and drag it round. The mirrors turn with the barrel, and the jewel-coloured fragments (each one a slot) and their mirror images slide into new wedges. A fixed reading line runs up from the centre to twelve o'clock: every time a fragment or one of its images crosses it, that fragment plays a grain of its slot, pitched in the key and coloured by where it sits. Twist slowly for a slow drift of harmony; twist quickly for a shimmer of grains. Press PLAY (Space) and the barrel creeps on its own at the creep speed, so the piece continues if you ignore it; when you twist, you override the creep. The scroll wheel over the ring and the left and right arrow keys also twist it. 1 to 6 play a fragment, N shakes the fragments into a new arrangement. Settings (G) hold the mirrors, creep, grain and key; the deck (D) holds your sounds with the S and E trim handles; F is full screen.",
+  "play": "A kaleidoscope is tended, not played note by note. You turn the barrel, look (or listen) at what the mirrors make of a few loose pieces, and turn it again. Here each twist is a small act of recombining: the same six loops return in new orders and new harmonies, and if you stop, the slow creep keeps the pattern changing without you, like a piece that rewards both listening and ignoring.",
+  "fonts": "family=Cinzel:wght@400;700&family=Cormorant+Garamond:ital,wght@0;400;0;600;1;400",
+  "try": [
+   "Load six short loops of your own (a field recording, a voice hum, a guitar harmonic, a bell, a synth pad, a bowl) into slots 1 to 6 and trim each with the S and E handles. Each jewel fragment is one of your loops, and twisting the barrel recombines them by symmetry.",
+   "Load one long sustained recording into all six fragment slots but trim each to a different part with S and E: the mirrors now show six views of one sound, and a slow twist drifts through them.",
+   "Load a bright glass or bell sound into slot 7, the glass chime, and set the mirrors to 12: every full turn of the barrel rings the chime twelve times, a slow clock under your fragments."
+  ],
+  "manifesto": {
+   "name": "The kaleidoscope as a generative system: a few loose fragments, reflected by angled mirrors, make a symmetrical pattern that changes whenever you twist the barrel",
+   "short": "The kaleidoscope",
+   "author": "Inspired by the kaleidoscope (patented in 1816) and by generative and ambient studio practice that sets a small system of loops going and tends it",
+   "year": "1816 (the kaleidoscope); 1970s onwards (generative and ambient studio practice)",
+   "where": "Scotland (the kaleidoscope patent); studios in Europe and North America (the generative practice)",
+   "ideas": [
+    "In our words: a kaleidoscope has a few loose pieces of coloured glass in a cell at one end, and two or more mirrors set at an angle running down the tube. The mirrors reflect the pieces again and again, so a handful of fragments becomes a symmetrical pattern.",
+    "In our words: turning the barrel, or tapping it, moves the loose pieces and turns the mirrors relative to them, and the pattern changes completely from a very small cause.",
+    "In our words: no two views are quite the same, yet all are made from the same few fragments; the variety comes from reflection and symmetry, not from new material.",
+    "In our words (on generative studio practice): instead of composing every note, choose a few sounds and a simple rule, set it going and let it recombine them; the listener can attend closely or let it run in the background.",
+    "In our words: such systems are tended like a garden: you nudge, turn and adjust, and the system does the rest."
+   ],
+   "quotes": [],
+   "system": "Six jewel fragments sit inside the rose window. Each fragment k has a fixed angle a(k) and radius in the object cell. The barrel angle B is turned by dragging the outer ring (the ring between the inner lead circle and the outer rim), by the scroll wheel or by the arrow keys. With M mirrors there are M wedges of 360/M degrees; the fragment and its images appear at angles B + a(k) + j·360/M, and in alternate wedges the image is mirrored (B − a(k) + j·360/M), as in a real kaleidoscope. A fixed reading line points to twelve o'clock. Whenever any image of a fragment crosses that line, the fragment plays a grain of its slot (slots 1 to 6): the grain's start position inside the trimmed region follows the fragment's own loop phase, which advances at a different speed for each fragment (loops of different lengths), and its pitch is a scale degree from the fragment's place in the chosen key and scale, drifting slowly through a chord cycle. The loudness and pan follow the distance from the centre and the side of the window. DENSITY sets the chance that a crossing sounds. With PLAY on and nobody twisting, the barrel creeps at CREEP SPEED. Every full wedge that passes the line rings the glass chime (slot 7) softly.",
+   "dubious": "Real kaleidoscopes usually have two or three mirrors in a tube seen end-on; the tool lays the same idea out flat as a rose window with four to twelve mirror wedges."
+  },
+  "design": {
+   "name": "Stained-glass leading: windows built from jewel-coloured glass held by black lead cames, often in round rose-window compositions",
+   "short": "Stained-glass leading",
+   "who": "Glaziers and stained-glass workshops, from medieval cathedrals to the nineteenth-century revival",
+   "era": "12th century onwards; rose windows especially 12th to 14th centuries",
+   "hallmarks": [
+    "Black lead cames: H-section lead strips that hold each piece of glass and draw every outline in strong black lines; here every mirror line, ring and fragment edge is a lead came.",
+    "Flat jewel colours, ruby, cobalt, emerald, amber and violet, lit from behind and separated by the leading; here each fragment and its mirror images are jewel panes.",
+    "Round rose-window compositions with radial spokes, concentric rings of panels and a central medallion, framed by a heavy outer ring; here the rose window is the kaleidoscope and its outer ring is the barrel."
+   ],
+   "works": [
+    "Search cathedral collections for thirteenth-century rose windows in northern France",
+    "Look up the craft of leaded stained glass and how cames hold the glass",
+    "Search museum decorative-arts collections for kaleidoscopes made in the nineteenth century"
+   ]
+  },
+  "no": "138",
+  "slug": "kaleidoscope-mirrors",
+  "file": "tools/138-kaleidoscope-mirrors.html"
+ },
+ {
+  "title": "Braided Fugue",
+  "deep": true,
+  "category": "music theory",
+  "date": "2026-12-09",
+  "interaction": "Braiding strands: three or four coloured strands hang down the tartan like a braid being made. Grab a strand and drag it across its neighbour, and they swap places with one strand passing over the other. Drag a little upwards as you cross to bring your strand over the top, or a little downwards to tuck it under. Every new crossing where a strand comes over the top is a fugue entry: the first voice states the subject, the next answers at the fifth, then the countersubject accompanies. Crossings close together make a stretto. The braid you leave is the score; PLAY reads it from top to bottom",
+  "interaction_family": "Braiding strands (crossing over and under)",
+  "kicker": "MUSIC THEORY · THE FUGUE: SUBJECT, ANSWER, COUNTERSUBJECT, EPISODE AND STRETTO",
+  "bpm": 84,
+  "idea": "A fugue is built from one short subject. One voice states it, the next voice answers (usually a fifth higher or a fourth lower), and a countersubject accompanies the answer; between groups of entries, episodes develop fragments of the subject, and in a stretto the entries overlap, each voice starting before the last has finished. Braided Fugue turns the fugue into a braid. Three or four coloured strands hang down a tartan; drag one strand across its neighbour, over or under. Each new crossing where a strand comes over the top is a fugue entry, crossings close together make a stretto, and the braid you leave is the score that PLAY reads from top to bottom.",
+  "controls": "6 slots (four strand voices, a ground bass, a cadence chord); number of strands (3 or 4), answer (fifth above or fourth below, real or tonal), subject length, stretto distance, reading speed, loop the braid, tempo, key and scale; levels; a full-screen glowing tartan VJ view.",
+  "how": "Three or four coloured strands hang down the tartan. Press on a strand and drag it sideways across its neighbour: the two strands swap places, and one passes over the other. If you drag a little upwards as you cross, your strand comes over the top; if you drag a little downwards, it is tucked under. Every crossing where a strand comes over the top is a fugue entry for that strand's voice: the first entry states the subject, the next answers a fifth higher, and from the second entry a countersubject accompanies in the voice that entered before. A crossing that goes under is an episode: a short sequence on a fragment of the subject. Crossings close together on the braid make a stretto, entries that overlap. The braid you leave is the score: PLAY (Space) reads it from top to bottom at the reading speed, with the ground bass under the entries. N makes a new subject, Z unbraids everything, 1 to 4 play a strand's entry. Settings (G) hold the strands, answer, subject and reading; the deck (D) holds your sounds with the S and E trim handles; F is full screen.",
+  "play": "Braiding is crossing: each time a strand goes over or under its neighbour, the braid gains a stitch. In a fugue, each entry is a voice taking up the subject. Here the two crafts are one: you braid the fugue with your hands, choosing which strand comes over the top (that voice enters) and how close together the crossings sit (how tightly the entries overlap). Then you listen to the braid by letting PLAY read it downwards.",
+  "fonts": "family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=EB+Garamond:wght@400;600",
+  "try": [
+   "Record four short sustained notes, one for each voice (a sung 'ah' at four pitches, four piano notes, four bowed strings), and load them into slots 1 to 4. Trim each with S and E. Every entry in your braid now sings in one of your voices.",
+   "Load a spoken phrase into slot 1 and a hummed version into slot 2: the subject becomes your speech and the answer at the fifth your hum, a fugue of found voices.",
+   "Load a low bass note or a cello drone into slot 5, the ground bass, and set the stretto distance small: the entries pile up in stretto over a pedal, and you can record the result to WAV."
+  ],
+  "manifesto": {
+   "name": "The fugue: one subject stated by a voice, answered by the next, with a countersubject, episodes and stretto",
+   "short": "The fugue",
+   "author": "Inspired by the fugue in Baroque practice, with roots in the ricercar of the sixteenth century",
+   "year": "16th century (the ricercar); 17th and 18th centuries (the Baroque fugue)",
+   "where": "Italy, Germany, France and England",
+   "ideas": [
+    "In our words: a fugue grows from one short theme, the subject. One voice states it alone; the next voice answers with the same subject usually a fifth higher or a fourth lower.",
+    "In our words: while the answer is heard, the first voice often continues with a countersubject, a companion melody designed to fit against the subject.",
+    "In our words: the opening group of entries, one per voice, is the exposition; later, episodes (passages without a full entry, often sequences on fragments of the subject) lead to further entries in related keys.",
+    "In our words: in stretto the entries are crowded together so that a new voice begins the subject before the previous voice has finished it, which builds intensity.",
+    "In our words: an answer can be real (an exact transposition) or tonal (adjusted so the music stays in the home key, for example answering the fifth of the scale with the tonic)."
+   ],
+   "quotes": [],
+   "system": "Three or four strands (STRANDS in settings) hang from the top of the tartan. The order of the strands from left to right starts as 1, 2, 3, 4. A crossing records a gap (between two neighbouring positions), whether the strand moving from the left goes over or under, and its height on the braid. Dragging a strand sideways past the middle of a neighbour adds a crossing at the height of your pointer; the vertical direction of the drag decides over (up) or under (down), and a level drag defaults to over. Each crossing in which a strand is on top is a fugue entry for that strand's voice: entries alternate subject, answer, subject, answer. The ANSWER setting chooses a fifth above or a fourth below, real (exact) or tonal. From the second entry, the voice that entered just before plays the countersubject. A crossing that goes under is an episode: a three-note sequence on a fragment of the subject in the under strand's voice. The subject is generated by the program (N makes a new one). PLAY moves a reading line down the braid at READING SPEED; the height of each crossing sets its time, so two crossings closer than the STRETTO DISTANCE start their entries before the earlier one has finished. The ground bass plays the roots under the entries and a cadence chord closes the reading; if the braid is empty, PLAY states the subject once so the fugue is never silent.",
+   "dubious": "Real fugues have many more procedures (middle entries, inversions, augmentations, pedal points); the tool keeps to the subject, answer, countersubject, episode and stretto."
+  },
+  "design": {
+   "name": "Tartan sett: textile design diagrams of crossing bands of colour, with sett counts of threads written along the edges",
+   "short": "Tartan sett",
+   "who": "Weavers and tartan designers recording setts as thread counts",
+   "era": "18th century onwards (written setts); diagrams in the 19th and 20th centuries",
+   "hallmarks": [
+    "A sett is the repeating unit of a tartan, written as a count of threads of each colour (for example 4 red, 2 green, 12 blue); here the sett counts are written along the top and left edges.",
+    "The pattern is made of bands crossing at right angles, and where two bands of the same colour cross the colour deepens; here the background is an original generated sett, not a clan tartan.",
+    "Woven texture: fine warp and weft lines visible in the cloth, with a slight sheen along the threads; here fine lines run through every band, and the braid strands are thicker cords laid over it."
+   ],
+   "works": [
+    "Search textile museum collections for tartan pattern books and sett diagrams",
+    "Look up how a tartan sett is written as thread counts and how the pattern mirrors at the pivot",
+    "Search for diagrams of braid structures and plaiting patterns in craft books"
+   ]
+  },
+  "no": "139",
+  "slug": "braided-fugue",
+  "file": "tools/139-braided-fugue.html"
+ },
+ {
+  "title": "Oars and Current",
+  "deep": true,
+  "category": "nature/philosophy",
+  "date": "2026-12-09",
+  "interaction": "Rowing: a boat seen from above on a river, with the current always flowing past it in streamlines. Grab an oar (left or right) by its blade and pull it through the water in a stroke. Each drive of a stroke plays a phrase from that oar's slot, in the chosen scale. A stroke that goes with the current (downstream) glides and stays in tune; a stroke against the current (upstream) strains, bends and is slower. You cannot stop the current: it is a quiet generative bed that keeps flowing whether PLAY is on or off. Carved labels say what is up to you (the stroke) and what is not (the current)",
+  "interaction_family": "Rowing (pulling oars in a current)",
+  "kicker": "NATURE AND PHILOSOPHY · STOICISM: WHAT IS UP TO US AND WHAT IS NOT",
+  "bpm": 66,
+  "idea": "Stoic philosophy draws a line between what is up to us (our own choices, judgements and efforts) and what is not (the weather, other people, the course of events). In our words, the advice is to put your effort into the first and meet the second calmly. Oars and Current puts you in a boat on a river. The current always flows: that is what is not up to you, a quiet generative bed. The stroke is up to you. Grab an oar and pull it through the water: each drive plays a phrase in the chosen scale. A stroke with the current glides and stays in tune; a stroke against it strains, bends and is slower.",
+  "controls": "6 slots (left oar phrase, right oar phrase, the current bed, strain, river birds, eddy); current strength, strain (how much an upstream stroke bends), phrase length, glide (how smooth a downstream stroke is), tempo, key and scale; levels; a full-screen carved-stone VJ view.",
+  "how": "A boat seen from above sits on a river, and the current always flows from the top of the screen to the bottom in streamlines. Press on the blade of an oar (left or right) and pull it through the water along the boat, as in a rowing stroke. Each drive plays a short phrase from that oar's slot in the chosen scale: pull the blade downstream, with the current, and the phrase glides and stays in tune; pull it upstream, against the current, and the phrase strains, bends in pitch and is slower. Keep pulling back and forth and the drives alternate. You cannot stop the current: it keeps flowing as a quiet generative bed, with occasional river sounds, whether PLAY is on or off; PLAY makes the bed fuller. The carved labels say THE STROKE IS UP TO YOU and THE CURRENT IS NOT. 1 and 2 row the left and right oars from the keyboard. Settings (G) hold the current, strain, phrase and key; the deck (D) holds your sounds with the S and E trim handles; F is full screen.",
+  "play": "Rowing is a rhythm of effort and release in moving water. You cannot choose the current, only how you row in it. Here the river is a quiet generative bed you never control, and your strokes are the phrases you choose: row with the flow for smooth, in-tune phrases, or pull against it and hear the strain and the bend. The contrast between the two is the lesson: put your effort into the stroke.",
+  "fonts": "family=Cinzel:wght@400;600;700&family=EB+Garamond:ital,wght@0,400;0,500;1,400",
+  "try": [
+   "Record two short phrases of your own voice or an instrument (a hummed line, a spoken sentence, a guitar phrase) and load them into slots 1 and 2, the left and right oars, trimmed with S and E. Each stroke now rows your own phrases, gliding with the current or straining against it.",
+   "Load a river or sea recording into slot 3, the current bed, and turn the current strength up: the thing you cannot control becomes your own water.",
+   "Load a creaking sound (a wooden chair, a door) into slot 4, the strain, and row against the current: every upstream stroke creaks with effort."
+  ],
+  "manifesto": {
+   "name": "Stoicism and the dichotomy of control: some things are up to us and some are not",
+   "short": "Stoicism: up to us or not",
+   "author": "Inspired by Stoic philosophy, especially the distinction between what is in our power and what is not",
+   "year": "3rd century BC (founding of the Stoa) to the 2nd century AD",
+   "where": "Athens and Rome",
+   "ideas": [
+    "In our words: some things are up to us, such as our own judgements, choices, desires and efforts, and some are not, such as the body, property, reputation, the weather and what other people do.",
+    "In our words: trouble comes from treating what is not up to us as if it were, and from neglecting what is.",
+    "In our words: the advice is to work carefully on what is up to us and to accept calmly what is not, without pretending it does not matter.",
+    "In our words: the Stoics often compared life to a voyage: you cannot command the wind, but you can set the sail and steer.",
+    "In our words: practice matters more than theory: the distinction is something to use, again and again, in ordinary actions."
+   ],
+   "quotes": [],
+   "system": "A boat seen from above lies along the river, bow upstream (towards the top). Two oars pivot at the oarlocks on the left and right sides. Grabbing an oar blade and dragging moves the blade along the river: the oar swings about its oarlock. The drag is measured along the current (down the screen). Every time the blade has travelled one STROKE LENGTH in one direction, that is a drive: a downstream drive (with the current) plays the oar's phrase gliding and in tune; an upstream drive (against the current) plays it slower (stretched by the STRAIN setting), with a pitch bend that sags and recovers, a darker filter and the strain sound (slot 4) under it. The phrase is a few scale degrees from the chosen key and scale, read from the oar's slot (1 left, 2 right), each note starting further into the trimmed region. The current is a looping bed (slot 3) whose level follows CURRENT STRENGTH; it flows whether PLAY is on or off, but is quieter when stopped. River birds (slot 5) and eddies (slot 6) appear now and then in the bed when PLAY is on. Streamlines on the water show the current's speed.",
+   "dubious": "The Stoics wrote about judgements and actions, not music or rowing; the boat and the current are our image for the distinction."
+  },
+  "design": {
+   "name": "Roman inscriptional capitals: carved square capitals on weathered stone, with small triangular interpuncts between words",
+   "short": "Roman inscriptional capitals",
+   "who": "Roman stone-cutters and letter-cutters working for public monuments",
+   "era": "1st century BC to 3rd century AD",
+   "hallmarks": [
+    "Square capitals with modulated thick and thin strokes, bracketed serifs and carefully proportioned letters, carved into stone with a V-shaped cut that catches light and shadow; here the title and labels are carved capitals with a shadow and highlight to suggest the cut.",
+    "Small triangular dots (interpuncts) set at mid-height between words; here the labels read THE · STROKE · IS · UP · TO · YOU.",
+    "Weathered stone: mottled, pitted surfaces, chips at the edges and faint ruled guide lines left by the cutter; here the background is a slab of weathered stone and the river is a channel cut through it."
+   ],
+   "works": [
+    "Search museum collections for Roman inscriptions and milestone stones with square capitals",
+    "Look up the proportions and serifs of Roman inscriptional capitals and the use of interpuncts",
+    "Search for Roman river boats and oared vessels in archaeological collections"
+   ]
+  },
+  "no": "140",
+  "slug": "oars-and-current",
+  "file": "tools/140-oars-and-current.html"
+ },
+ {
+  "title": "Faceted Viewpoints",
+  "deep": true,
+  "category": "art manifesto",
+  "date": "2026-12-09",
+  "interaction": "Spinning a faceted solid: a generated gem-like object of flat triangular planes sits in the middle of a pochoir plate. Drag it to spin it, like a trackball (drag sideways to turn it left or right, up or down to tip it). Each facet is one viewpoint and plays a slot when it turns to face you; several facets visible at once sound together, which is simultaneous viewpoints. The pitch of each facet follows its tilt. When PLAY is on the solid turns slowly by itself; a flick sends it spinning with inertia",
+  "interaction_family": "Spinning a faceted solid (trackball)",
+  "kicker": "ART MANIFESTO · CUBISM, 1912: ONE OBJECT FROM SEVERAL VIEWPOINTS AT ONCE",
+  "bpm": 90,
+  "idea": "In 1912 a book on Cubism argued that a painting need not show an object from one fixed viewpoint. In our words, the painter can walk around the object, remember it from several sides and bring those sides together on one canvas, breaking the object into facets and planes, so the picture is a construction rather than a single view. Faceted Viewpoints turns this into a way of playing: a generated faceted solid sits in the middle; drag to spin it like a trackball, and each facet is one viewpoint and one slot. When a facet turns to face you it plays, and several facets visible at once sound together.",
+  "controls": "8 slots (seven facet voices, a facet click); number of facets (an octahedron, an icosahedron or a subdivided icosahedron), facing threshold, retrigger while facing (PLAY), auto-turn speed, inertia, tempo, key and scale, pitch range of the tilt; levels; a full-screen pochoir VJ view.",
+  "how": "A faceted solid of flat triangular planes sits in the middle of the plate. Press on it and drag to spin it like a trackball: drag sideways to turn it left or right, drag up or down to tip it. Each facet is one viewpoint and uses one of the facet slots (slots 1 to 7, in turn). When a facet turns to face you (its normal points towards you past the facing threshold) it plays; several facets facing you at once sound together, simultaneous viewpoints. The pitch of a facet follows its tilt: higher on the screen, higher in the key. Flick and let go and the solid keeps spinning with inertia. PLAY (Space) turns the solid slowly by itself and, if RETRIGGER is on, repeats the facing facets on the beat. 1 to 7 play a facet voice, N makes a new solid. Settings (G) hold the facets, threshold, auto-turn and key; the deck (D) holds your sounds with the S and E trim handles; F is full screen.",
+  "play": "Spinning a faceted object is a way of choosing viewpoints with one gesture. A small turn brings a new facet to the front and a new sound; a big spin tumbles through many viewpoints quickly, and several facets can face you together, like the simultaneous views in a Cubist picture. Because the pitch follows the tilt, tipping the solid up and down plays a melody while turning it sideways changes which voices you hear.",
+  "fonts": "family=Italiana&family=Jost:ital,wght@0,300;0,400;0,500;1,300",
+  "try": [
+   "Record seven short sounds of your own, one per facet voice (a plucked string, a tapped mug, a sung note, a bottle, a bell, a clap, a wooden knock), and load them into slots 1 to 7. Trim each with S and E. Every facet that turns to face you now plays one of your sounds as a viewpoint.",
+   "Load one sustained chord or voice into all seven facet slots, but set a different pitch on each slot in the deck: spinning the solid builds chords from different viewpoints of the same sound.",
+   "Load a dry click or a fingernail tap into slot 8, the facet click, and spin quickly: every facet that comes into view clicks, like the edges of the planes turning."
+  ],
+  "manifesto": {
+   "name": "Cubism (the 1912 book Du Cubisme): one object shown from several viewpoints at the same time, broken into facets and planes",
+   "short": "Cubism: simultaneous viewpoints",
+   "author": "Inspired by the 1912 book Du Cubisme by Albert Gleizes and Jean Metzinger, and by the Cubist practice of showing an object from several viewpoints at once",
+   "year": "1912 (the book); Cubism from about 1907",
+   "where": "Paris",
+   "ideas": [
+    "In our words: traditional perspective shows an object from one fixed point, as if the viewer never moved; Cubism gives this up.",
+    "In our words: the painter can move around the object and bring together views from several sides, above and below, so that one picture holds many viewpoints at the same time.",
+    "In our words: to do this the object is broken into facets and planes, flat faces that tilt in different directions, and these are reassembled as a construction.",
+    "In our words: the picture is therefore not a copy of a single view but a new object built from knowledge of the thing, from memory and from many observations.",
+    "In our words: colour, line and form are treated freely to serve this construction, rather than to imitate light and shadow."
+   ],
+   "quotes": [],
+   "system": "The solid is a convex polyhedron generated by the program: an octahedron (8 faces), an icosahedron (20 faces) or a subdivided icosahedron (80 faces), with its vertices pushed in and out a little by a seed (N) so no two solids are alike. It is turned by a rotation matrix. Dragging on the solid rotates it around an axis perpendicular to the drag, like a trackball; on release the spin continues with inertia set by INERTIA. Each face has an outward normal; after rotation, the normal's z component (towards the viewer) decides whether the facet faces you: it faces you when z is above the FACING THRESHOLD. When a facet changes from not facing to facing, it plays its slot (facet k uses slot k mod 7) with a pitch from its TILT: the vertical direction of its normal on screen is mapped to scale degrees in the key and scale over the PITCH RANGE, plus a facet click (slot 8). Facets facing at the same time overlap and sound together. With PLAY on, the solid turns slowly at AUTO-TURN SPEED, and if RETRIGGER is on, every facing facet is replayed on each beat, louder the more directly it faces you. Hidden back faces are not drawn.",
+   "dubious": "Cubist painters built their simultaneous views on a flat canvas; the tool uses a rotating solid as a way of playing viewpoints, not as a reconstruction of any painting."
+  },
+  "design": {
+   "name": "Pochoir: hand-stencilled colour plates in luxury art books, with flat unmodulated colour, slight offset between colours and generous margins",
+   "short": "Pochoir",
+   "who": "Stencil colourists and publishers of luxury illustrated books in Paris",
+   "era": "Early 20th century, especially the 1910s to 1930s",
+   "hallmarks": [
+    "Flat, unmodulated areas of colour applied through hand-cut stencils, with crisp edges and no gradients; here every facet is a flat colour.",
+    "Slight misregistration: each colour is stencilled separately, so colours can sit a little off from their outlines; here each facet's colour is offset slightly from its black outline.",
+    "Generous margins of plain paper around the plate, with fine caption type in a thin elegant face beneath, often with a plate number; here the solid sits in a wide margin with a fine caption."
+   ],
+   "works": [
+    "Search library special collections for pochoir fashion and art plates of the 1910s and 1920s",
+    "Look up the pochoir stencil process and why colours are slightly offset",
+    "Search museum collections for Cubist paintings and books of 1912 that discuss simultaneous viewpoints"
+   ]
+  },
+  "no": "141",
+  "slug": "faceted-viewpoints",
+  "file": "tools/141-faceted-viewpoints.html"
  }
 ]

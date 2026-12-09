@@ -1,6 +1,46 @@
 // Per-tool simulated gestures for surface.js. Each returns a promise; coordinates come from the tool's own geometry.
 const box = async (page) => page.evaluate(() => { const r = document.querySelector('#cv').getBoundingClientRect(); return { x: r.left, y: r.top, w: r.width, h: r.height }; });
 module.exports = {
+  '141': [
+    ['drag the faceted solid to spin it (trackball)', async (page) => { const b = await box(page); const c = await page.evaluate(() => ({ cx: G.cx, cy: G.cy }));
+      await page.mouse.move(b.x + c.cx, b.y + c.cy); await page.mouse.down(); for (let k = 1; k <= 20; k++) { await page.mouse.move(b.x + c.cx + k * 10, b.y + c.cy - k * 4); await page.waitForTimeout(16); } await page.mouse.up(); await page.waitForTimeout(400);
+      return page.evaluate(() => ({ viewpointsSounded: plays, facing: views, facets: faces.length })); }],
+    ['arrow keys turn and tip the solid', async (page) => { for (const k of ['ArrowRight', 'ArrowRight', 'ArrowUp', 'ArrowLeft', 'ArrowDown']) { await page.keyboard.press(k); await page.waitForTimeout(120); }
+      return page.evaluate(() => ({ viewpointsSounded: plays, facing: views })); }],
+  ],
+  '140': [
+    ['grab the left oar blade and pull it back and forth (with and against the current)', async (page) => { const b = await box(page); const bl = await page.evaluate(() => blade(0));
+      let x = b.x + bl.x + 10, y = b.y + bl.y; await page.mouse.move(x, y); await page.mouse.down();
+      for (let k = 0; k < 4; k++) { for (let j = 1; j <= 8; j++) { await page.mouse.move(x, y + (k % 2 ? -1 : 1) * 14 * j); await page.waitForTimeout(15); } y += (k % 2 ? -1 : 1) * 14 * 8; }
+      await page.mouse.up(); return page.evaluate(() => ({ withCurrent: withN, againstCurrent: againstN })); }],
+    ['row the right oar from the keyboard (2, then Shift+2 against)', async (page) => { await page.keyboard.press('2'); await page.waitForTimeout(300); await page.keyboard.press('Shift+2'); await page.waitForTimeout(300);
+      return page.evaluate(() => ({ withCurrent: withN, againstCurrent: againstN })); }],
+  ],
+  '139': [
+    ['drag strand I across its neighbour, slightly upwards (over: an entry)', async (page) => { const b = await box(page);
+      const q = await page.evaluate(() => { const y = G.top + 0.85 * (G.bot - G.top); const o = orderAt(yToU(y), false); const p = o.indexOf(0); return { y, x0: strandX(p), x1: strandX(p + 1) }; });
+      await page.mouse.move(b.x + q.x0, b.y + q.y); await page.mouse.down(); await page.mouse.move(b.x + (q.x0 + q.x1) / 2 + 12, b.y + q.y - 30, { steps: 10 }); await page.mouse.up();
+      return page.evaluate(() => ({ crossings: crossings.length, kinds: annotate().map((e) => e.kind + ':' + e.voice) })); }],
+    ['drag a strand across its neighbour, downwards (under: an episode)', async (page) => { const b = await box(page);
+      const q = await page.evaluate(() => { const y = G.top + 0.5 * (G.bot - G.top); const o = orderAt(yToU(y), false); const p = o.indexOf(3); const nb = p > 0 ? p - 1 : p + 1; return { y, x0: strandX(p), x1: strandX(nb) }; });
+      await page.mouse.move(b.x + q.x0, b.y + q.y); await page.mouse.down(); await page.mouse.move(b.x + (q.x0 + q.x1) / 2 + (q.x1 > q.x0 ? 12 : -12), b.y + q.y + 40, { steps: 10 }); await page.mouse.up();
+      return page.evaluate(() => ({ crossings: crossings.length, kinds: annotate().map((e) => e.kind + ':' + e.voice) })); }],
+    ['PLAY reads the braid from top to bottom', async (page) => { await page.keyboard.press('Space'); await page.waitForTimeout(1500); return page.evaluate(() => ({ readY: +readY.toFixed(2), fired: fired.size, playing: MM.playing })); }],
+  ],
+  '138': [
+    ['grab the outer ring (the barrel) and twist it', async (page) => { const b = await box(page); const c = await page.evaluate(() => ({ cx: G.cx, cy: G.cy, rr: (G.Ro + G.Rb) / 2 })); const a0 = -Math.PI / 2 + 0.6;
+      await page.mouse.move(b.x + c.cx + Math.cos(a0) * c.rr, b.y + c.cy + Math.sin(a0) * c.rr); await page.mouse.down();
+      for (let k = 1; k <= 40; k++) { const a = a0 + k * 0.05; await page.mouse.move(b.x + c.cx + Math.cos(a) * c.rr, b.y + c.cy + Math.sin(a) * c.rr); await page.waitForTimeout(25); }
+      await page.mouse.up(); return page.evaluate(() => ({ barrel: +B.toFixed(2), grains: plays })); }],
+    ['PLAY: the barrel creeps on its own', async (page) => { const b0 = await page.evaluate(() => B); await page.keyboard.press('Space'); await page.waitForTimeout(2500); return page.evaluate((b0) => ({ crept: +(B - b0).toFixed(2), grains: plays }), b0); }],
+  ],
+  '137': [
+    ['grab the stone on the near shore and flick it out across the water', async (page) => { const b = await box(page); const s = await page.evaluate(() => ({ x: G.sx, y: G.sy }));
+      await page.mouse.move(b.x + s.x, b.y + s.y); await page.mouse.down(); for (let k = 1; k <= 6; k++) await page.mouse.move(b.x + s.x + 200 * k / 6, b.y + s.y - 340 * k / 6); await page.mouse.up(); await page.waitForTimeout(600);
+      return page.evaluate(() => ({ throws, skips: flight ? flight.n : 0, stutters, subdivisions: flight ? flight.subs.map((v) => subLabel(v)) : [] })); }],
+    ['click the stone for a gentle skim, then wait for the splash and the drop', async (page) => { const b = await box(page); const s = await page.evaluate(() => ({ x: G.sx, y: G.sy })); await page.mouse.click(b.x + s.x, b.y + s.y);
+      await page.waitForTimeout(3500); return page.evaluate(() => ({ throws, sunk: flight && flight.sunk, inDrop, playing: MM.playing })); }],
+  ],
   '136': [
     ['grab shape 3 and swing it round its hinge', async (page) => { const b = await box(page); const p = await page.evaluate(() => { const C = chain(), ps = poly(2, C); const cx = ps.reduce((s, q) => s + q[0], 0) / ps.length, cy = ps.reduce((s, q) => s + q[1], 0) / ps.length; return { x: cx, y: cy, hx: C.P[2].x, hy: C.P[2].y }; });
       await page.mouse.move(b.x + p.x, b.y + p.y); await page.mouse.down(); const r = Math.hypot(p.x - p.hx, p.y - p.hy), a0 = Math.atan2(p.y - p.hy, p.x - p.hx);
