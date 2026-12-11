@@ -1,0 +1,36 @@
+Manifesto Machines 142 to 146 tests, 11 December 2026, headless Chrome 1280x760
+
+== surface.js
+PASS {"file":"142-echo-throw.html","playingBefore":false,"quiet":0,"gestures":[{"name":"press on the ball and flick it across the room","rms":0.2976,"events":7,"extra":{"throws":1,"bounces":[5],"echoes":5,"walls":["top:filtered","right:up","bottom:plain","top:filtered","bottom:plain"],"times":[0.363,0.726,1.089,1.452,1.815]}},{"name":"aim with the arrow keys and throw with Enter, then P pulls the dry phrase away","rms":0.274,"events":7,"extra":{"throws":2,"echoes":9,"pull":true,"build":0.68}}],"hint":true,"wavBytes":294956,"errors":[]}
+PASS {"file":"143-aeolian-harp.html","playingBefore":false,"quiet":0,"gestures":[{"name":"move the pointer across the strings like a gust (pointer fallback for the microphone)","rms":0.2297,"events":6,"extra":{"plays":6,"harmonics":[0,0,0,0,0,6,0,0]}},{"name":"a slow pass, then prompt card 2 and PLAY for the autonomous breeze","rms":0.1962,"events":11,"extra":{"plays":17,"card":1,"breeze":0.7,"playing":true,"mic":null}}],"hint":true,"wavBytes":294956,"errors":[]}
+PASS {"file":"144-passacaglia-dominoes.html","playingBefore":false,"quiet":0,"gestures":[{"name":"push a ground domino along the ring","rms":0.3013,"events":18,"extra":{"fallen":2,"variationNotes":4,"wave":true}},{"name":"PLAY keeps the pusher going round; click a domino and press Up to change its degree","rms":0.3161,"events":36,"extra":{"selected":3,"degreeBefore":4,"degreeAfter":5,"fallen":6,"repetition":0,"playing":true}}],"hint":true,"wavBytes":294956,"errors":[]}
+PASS {"file":"145-chambered-spiral.html","playingBefore":false,"quiet":0,"gestures":[{"name":"press on the spiral and trace outward along it","rms":0.2411,"events":12,"extra":{"chambersPlayed":6,"out":6,"in":0,"zoom":1}},{"name":"trace inward with the arrow keys, then zoom into the centre with + and trace again","rms":0.2313,"events":8,"extra":{"chambersPlayed":10,"out":8,"in":2,"zoom":2.44}}],"hint":true,"wavBytes":294956,"errors":[]}
+PASS {"file":"146-capsule-metabolism.html","playingBefore":false,"quiet":0,"gestures":[{"name":"drag capsule 1 from the tray onto a socket on the spine","rms":0.2355,"events":2,"extra":{"plugs":1,"sockOfCapsule1":1,"voice":true}},{"name":"plug capsules 2 and 4 with the number keys, then drag capsule 2 off the spine to unplug it","rms":0.2488,"events":5,"extra":{"plugs":3,"unplugs":1,"sockets":[1,-1,-1,0,-1,-1,-1,-1]}}],"hint":true,"wavBytes":294956,"errors":[]}
+
+== deep.js
+PASS {"file":"142-echo-throw.html","deckOpen":true,"slots":8,"aifSlot":true,"wavSlot":true,"reverse":true,"presetLoad":true,"factoryPresets":6,"exportOk":true,"importOk":true,"keySheet":true,"midiStatus":"MIDI was blocked: Permission to use Web MIDI API was not granted.","soakRms":0.279,"soakPeak":0.59,"quietFrames":0,"errors":[]}
+PASS {"file":"143-aeolian-harp.html","deckOpen":true,"slots":7,"aifSlot":true,"wavSlot":true,"reverse":true,"presetLoad":true,"factoryPresets":6,"exportOk":true,"importOk":true,"keySheet":true,"midiStatus":"MIDI was blocked: Permission to use Web MIDI API was not granted.","soakRms":0.228,"soakPeak":0.381,"quietFrames":0,"errors":[]}
+PASS {"file":"144-passacaglia-dominoes.html","deckOpen":true,"slots":8,"aifSlot":true,"wavSlot":true,"reverse":true,"presetLoad":true,"factoryPresets":6,"exportOk":true,"importOk":true,"keySheet":true,"midiStatus":"MIDI was blocked: Permission to use Web MIDI API was not granted.","soakRms":0.293,"soakPeak":0.592,"quietFrames":0,"errors":[]}
+PASS {"file":"145-chambered-spiral.html","deckOpen":true,"slots":7,"aifSlot":true,"wavSlot":true,"reverse":true,"presetLoad":true,"factoryPresets":6,"exportOk":true,"importOk":true,"keySheet":true,"midiStatus":"MIDI was blocked: Permission to use Web MIDI API was not granted.","soakRms":0.211,"soakPeak":0.413,"quietFrames":3,"errors":[]}
+PASS {"file":"146-capsule-metabolism.html","deckOpen":true,"slots":9,"aifSlot":true,"wavSlot":true,"reverse":true,"presetLoad":true,"factoryPresets":6,"exportOk":true,"importOk":true,"keySheet":true,"midiStatus":"MIDI was blocked: Permission to use Web MIDI API was not granted.","soakRms":0.282,"soakPeak":0.578,"quietFrames":0,"errors":[]}
+
+== handles.js
+PASS {"file":"142-echo-throw.html","before":[0,1],"after":[0.25,0.7],"vj":true,"errs":[]}
+PASS {"file":"143-aeolian-harp.html","before":[0,1],"after":[0.25,0.7],"vj":true,"errs":[]}
+PASS {"file":"144-passacaglia-dominoes.html","before":[0,1],"after":[0.25,0.7],"vj":true,"errs":[]}
+PASS {"file":"145-chambered-spiral.html","before":[0,1],"after":[0.25,0.7],"vj":true,"errs":[]}
+PASS {"file":"146-capsule-metabolism.html","before":[0,1],"after":[0.25,0.7],"vj":true,"errs":[]}
+
+== run.js
+PASS {"file":"142-echo-throw.html","rms":0.2593,"peak":0.545,"state":"running","afterRms":0.2569,"learn":true,"wavLoaded":true,"wavUsed":true,"wavRms":0.2803,"aifLoaded":true,"aifUsed":true,"aifRms":0.2858,"wav":229420,"errors":[]}
+PASS {"file":"143-aeolian-harp.html","rms":0.0309,"peak":0.077,"state":"running","afterRms":0.0684,"learn":true,"wavLoaded":true,"wavUsed":true,"wavRms":0.2869,"aifLoaded":true,"aifUsed":true,"aifRms":0.2824,"wav":229420,"errors":[]}
+PASS {"file":"144-passacaglia-dominoes.html","rms":0.3082,"peak":0.611,"state":"running","afterRms":0.3076,"learn":true,"wavLoaded":true,"wavUsed":true,"wavRms":0.2784,"aifLoaded":true,"aifUsed":true,"aifRms":0.2877,"wav":229420,"errors":[]}
+PASS {"file":"145-chambered-spiral.html","rms":0.1322,"peak":0.254,"state":"running","afterRms":0.1121,"learn":true,"wavLoaded":true,"wavUsed":true,"wavRms":0.2547,"aifLoaded":true,"aifUsed":true,"aifRms":0.2975,"wav":229420,"errors":[]}
+PASS {"file":"146-capsule-metabolism.html","rms":0.2456,"peak":0.373,"state":"running","afterRms":0.2393,"learn":true,"wavLoaded":true,"wavUsed":true,"wavRms":0.249,"aifLoaded":true,"aifUsed":true,"aifRms":0.2583,"wav":229420,"errors":[]}
+
+== folder loading
+142-echo-throw {"userSamples":3,"slotsWithUser":3,"names":["b.aif","a.wav","c.wav","","","","",""]} errors []
+143-aeolian-harp {"userSamples":3,"slotsWithUser":3,"names":["b.aif","a.wav","c.wav","","","",""]} errors []
+144-passacaglia-dominoes {"userSamples":3,"slotsWithUser":3,"names":["b.aif","a.wav","c.wav","","","","",""]} errors []
+145-chambered-spiral {"userSamples":3,"slotsWithUser":3,"names":["b.aif","a.wav","c.wav","","","",""]} errors []
+146-capsule-metabolism {"userSamples":3,"slotsWithUser":3,"names":["b.aif","a.wav","c.wav","","","","","",""]} errors []

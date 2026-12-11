@@ -1,6 +1,48 @@
 // Per-tool simulated gestures for surface.js. Each returns a promise; coordinates come from the tool's own geometry.
 const box = async (page) => page.evaluate(() => { const r = document.querySelector('#cv').getBoundingClientRect(); return { x: r.left, y: r.top, w: r.width, h: r.height }; });
 module.exports = {
+  '146': [
+    ['drag capsule 1 from the tray onto a socket on the spine', async (page) => { const b = await box(page); const tr = await page.evaluate(() => trayRect(0)); const sk = await page.evaluate(() => sockPos(1, 1.1));
+      await page.mouse.move(b.x + tr.x + tr.w / 2, b.y + tr.y + tr.h / 2); await page.mouse.down(); for (let k = 1; k <= 16; k++) { await page.mouse.move(b.x + tr.x + tr.w / 2 + (sk.x - tr.x - tr.w / 2) * k / 16, b.y + tr.y + tr.h / 2 + (sk.y - tr.y - tr.h / 2) * k / 16); await page.waitForTimeout(16); } await page.mouse.up(); await page.waitForTimeout(1200);
+      return page.evaluate(() => ({ plugs, sockOfCapsule1: caps[0].sock, voice: !!caps[0].voice })); }],
+    ['plug capsules 2 and 4 with the number keys, then drag capsule 2 off the spine to unplug it', async (page) => { const b = await box(page); await page.keyboard.press('2'); await page.keyboard.press('4'); await page.waitForTimeout(600);
+      const p = await page.evaluate(() => { const s = caps[1].sock; const q = sockPos(s, 1.1); return [q.x, q.y, sockSide(s)]; });
+      await page.mouse.move(b.x + p[0], b.y + p[1]); await page.mouse.down(); for (let k = 1; k <= 10; k++) { await page.mouse.move(b.x + p[0] + p[2] * 16 * k, b.y + p[1] + 6 * k); await page.waitForTimeout(16); } await page.mouse.up(); await page.waitForTimeout(1200);
+      return page.evaluate(() => ({ plugs, unplugs, sockets: caps.map((c) => c.sock) })); }],
+  ],
+  '145': [
+    ['press on the spiral and trace outward along it', async (page) => { const b = await box(page); const pts = await page.evaluate(() => { const out = []; for (let k = 0; k <= 40; k++) { const th = theta + k * 0.12; const p = pt(th); out.push([p.x, p.y]); } return out; });
+      await page.mouse.move(b.x + pts[0][0], b.y + pts[0][1]); await page.mouse.down(); for (const [x, y] of pts.slice(1)) { await page.mouse.move(b.x + x, b.y + y); await page.waitForTimeout(14); } await page.mouse.up(); await page.waitForTimeout(300);
+      return page.evaluate(() => ({ chambersPlayed, out: outN, in: inN, zoom: +zoom.toFixed(2) })); }],
+    ['trace inward with the arrow keys, then zoom into the centre with + and trace again', async (page) => { for (let k = 0; k < 5; k++) { await page.keyboard.press('ArrowLeft'); await page.waitForTimeout(60); }
+      for (let k = 0; k < 4; k++) { await page.keyboard.press('+'); await page.waitForTimeout(40); }
+      for (let k = 0; k < 5; k++) { await page.keyboard.press('ArrowRight'); await page.waitForTimeout(60); }
+      return page.evaluate(() => ({ chambersPlayed, out: outN, in: inN, zoom: +zoom.toFixed(2) })); }],
+  ],
+  '144': [
+    ['push a ground domino along the ring', async (page) => { const b = await box(page); const p = await page.evaluate(() => pos(1, G.Ro)); const tg = await page.evaluate(() => tangent(1));
+      await page.mouse.move(b.x + p.x, b.y + p.y); await page.mouse.down(); for (let k = 1; k <= 8; k++) { await page.mouse.move(b.x + p.x + tg.x * 8 * k, b.y + p.y + tg.y * 8 * k); await page.waitForTimeout(15); } await page.mouse.up(); await page.waitForTimeout(1500);
+      return page.evaluate(() => ({ fallen, variationNotes: varPlays, wave: !!wave })); }],
+    ['PLAY keeps the pusher going round; click a domino and press Up to change its degree', async (page) => { const b = await box(page); const p = await page.evaluate(() => pos(3, G.Ro)); await page.mouse.click(b.x + p.x, b.y + p.y); const g0 = await page.evaluate(() => ground[sel]); await page.keyboard.press('ArrowUp');
+      await page.keyboard.press('Space'); await page.waitForTimeout(3000);
+      return page.evaluate((g0) => ({ selected: sel, degreeBefore: g0, degreeAfter: ground[sel], fallen, repetition: rep, playing: MM.playing }), g0); }],
+  ],
+  '143': [
+    ['move the pointer across the strings like a gust (pointer fallback for the microphone)', async (page) => { const b = await box(page); const s = await page.evaluate(() => ({ x0: G.x0, x1: G.x1, ys: G.ys })); const x = (s.x0 + s.x1) / 2;
+      await page.mouse.move(b.x + x, b.y + s.ys[0] - 50); for (let k = 1; k <= 30; k++) { await page.mouse.move(b.x + x + Math.sin(k * 0.7) * 40, b.y + s.ys[0] - 50 + k * ((s.ys[s.ys.length - 1] - s.ys[0] + 100) / 30)); await page.waitForTimeout(12); }
+      return page.evaluate(() => ({ plays, harmonics: harmHist })); }],
+    ['a slow pass, then prompt card 2 and PLAY for the autonomous breeze', async (page) => { const b = await box(page); const s = await page.evaluate(() => ({ x0: G.x0, x1: G.x1, ys: G.ys }));
+      for (let k = 0; k <= 24; k++) { await page.mouse.move(b.x + s.x0 + 20 + k * (s.x1 - s.x0 - 40) / 24, b.y + s.ys[2] - 20 + k * 1.8); await page.waitForTimeout(60); }
+      const c = await page.evaluate(() => cardRects[1]); await page.mouse.click(b.x + c.x + c.w / 2, b.y + c.y + c.h / 2); await page.keyboard.press('Space'); await page.waitForTimeout(2500);
+      return page.evaluate(() => ({ plays, card: st.card, breeze: st.breeze, playing: MM.playing, mic })); }],
+  ],
+  '142': [
+    ['press on the ball and flick it across the room', async (page) => { const b = await box(page); const s = await page.evaluate(() => ({ x: G.hx, y: G.hy }));
+      await page.mouse.move(b.x + s.x, b.y + s.y); await page.mouse.down(); for (let k = 1; k <= 6; k++) await page.mouse.move(b.x + s.x + 150 * k / 6, b.y + s.y - 300 * k / 6); await page.mouse.up(); await page.waitForTimeout(600);
+      return page.evaluate(() => ({ throws, bounces: balls.map((b) => b.nb), echoes, walls: balls[0].hits.map((h) => h.wall + ':' + h.ch), times: balls[0].pts.filter((p) => p.wall).map((p) => +p.tau.toFixed(3)) })); }],
+    ['aim with the arrow keys and throw with Enter, then P pulls the dry phrase away', async (page) => { await page.keyboard.press('ArrowLeft'); await page.keyboard.press('ArrowLeft'); await page.keyboard.press('Enter'); await page.waitForTimeout(500); await page.keyboard.press('p'); await page.waitForTimeout(800);
+      return page.evaluate(() => ({ throws, echoes, pull: st.pull, build: +build.toFixed(2) })); }],
+  ],
   '141': [
     ['drag the faceted solid to spin it (trackball)', async (page) => { const b = await box(page); const c = await page.evaluate(() => ({ cx: G.cx, cy: G.cy }));
       await page.mouse.move(b.x + c.cx, b.y + c.cy); await page.mouse.down(); for (let k = 1; k <= 20; k++) { await page.mouse.move(b.x + c.cx + k * 10, b.y + c.cy - k * 4); await page.waitForTimeout(16); } await page.mouse.up(); await page.waitForTimeout(400);

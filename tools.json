@@ -7067,5 +7067,282 @@
   "no": "141",
   "slug": "faceted-viewpoints",
   "file": "tools/141-faceted-viewpoints.html"
+ },
+ {
+  "title": "Echo Throw",
+  "deep": true,
+  "category": "found-sound production",
+  "date": "2026-12-11",
+  "interaction": "Throwing a ball that bounces off the walls: a ball waits at the bottom of a room drawn as a sound-system poster, seen from above. Press on it and flick (drag and release); the release sets speed and direction. The throw sends the trimmed voice-memo chop into the echo, and every wall the ball hits plays one echo repeat, each quieter and darker than the last and alternating left and right. Wall distance and ball speed set the echo spacing; with a quantised echo (1/8, dotted 1/8, 1/4) the bounces are snapped to that spacing. Each wall has a character (filtered, octave up, octave down, plain). When the ball rolls to a stop the dry chop returns, and if the build meter is full the drop lands on the next bar",
+  "interaction_family": "Throwing a ball that bounces off the walls",
+  "kicker": "FOUND-SOUND PRODUCTION · THE ECHO THROW IN DUB MIXING AND FOUND-SOUND DANCE MUSIC",
+  "bpm": 124,
+  "idea": "In dub mixing from the late 1960s and 1970s, and in its descendants in found-sound dance production of the 2010s and 2020s, the producer sends one phrase of a voice memo, phone recording or vocal chop into a delay or tape echo at a chosen moment. The repeats come back, each quieter, darker and more filtered, bouncing around the stereo field, while house or garage drums keep the groove. Pulling the dry phrase away leaves the echoes hanging as a dub breakdown, and then the drop returns. Echo Throw turns that gesture into throwing a ball across a room: flick the ball, and every wall it hits is one echo repeat.",
+  "controls": "8 slots (two voice-memo chops, bass, chord stab, kick, clap, hat, dub siren); echo spacing (1/8, dotted 1/8, 1/4 quantised, or free), free echo time, dub echo feedback, repeat decay and darkening per bounce, the character of each of the four walls, floor friction, longest echo tail, dry phrase return, build per throw, drop length, groove (house, garage), tempo, key and scale; levels; a full-screen poster VJ view.",
+  "how": "A ball waits at the bottom of a room seen from above, drawn as a sound-system poster. Press on the ball and flick it: press, drag quickly and let go. The release speed and direction set how the ball flies. The throw plays the trimmed voice-memo chop (slot 1) once, dry, and sends it into the echo. Every time the ball hits a wall, one echo repeat of the chop plays: each repeat is quieter and darker (the low-pass closes), and the repeats alternate left and right. Wall distance and ball speed set the spacing; choose a quantised echo (1/8, dotted 1/8 or 1/4) in settings and the bounces are snapped to it, or choose free timing. Each wall has a character, shown on the wall: filtered, octave up, octave down or plain, editable in settings. A hard throw hits more walls, so the echo tail is longer. When the ball rolls to a stop, the dry chop returns, and if the build meter (filled by each throw) is full, the drop lands on the next bar: drums full, filter open. Several balls can be in play. P pulls the dry phrase away so only the echoes hang (a dub breakdown); P again brings it back. Arrow keys aim, Enter throws along the aim arrow. PLAY runs the house or garage groove. Settings (G) hold echo spacing, walls, friction, build and drop; the deck (D) holds your sounds with the S and E trim handles; F is full screen.",
+  "play": "Throwing a ball into a room is a way of playing an echo with one gesture: the direction chooses which walls are hit and so which echo characters you hear, and the strength chooses how long the tail lasts. Throw across the room into a side wall for octave jumps, or up into the top wall for a filtered tail. Throw three times to fill the build, pull the dry phrase away with P to leave the echoes hanging, and let the next stop land the drop.",
+  "fonts": "family=Anton&family=Oswald:wght@400;500;600",
+  "try": [
+   "Record a short voice memo on your phone (a sentence, a laugh, a sung line) and load it into slot 1. Trim it with the S and E handles to one phrase. Every throw now sends your phrase into the echo, and every wall the ball hits brings back a repeat of your voice.",
+   "Load two different phone recordings into slots 1 and 2 and switch with 1 and 2 between throws: one voice goes into the echo from one side of the room, the other from the other side.",
+   "Load your own drum loop into the kick, clap and hat slots and a bass line into slot 3, set the groove to garage and the echo to dotted 1/8, then throw hard and press P to pull the dry phrase away: your drums keep the groove under a hanging dub tail until the drop."
+  ],
+  "manifesto": {
+   "name": "The echo throw: sending one phrase of a voice memo or vocal chop into a delay or tape echo, so the repeats return quieter, darker and bouncing across the stereo field (dub mixing, late 1960s to 1970s, and its descendants in found-sound dance production)",
+   "short": "The echo throw",
+   "author": "Inspired by the echo and delay throws of Jamaican dub mixing from the late 1960s and 1970s, and by found-sound dance producers of the 2010s and 2020s who throw voice memos and phone recordings into echoes over house and garage drums",
+   "year": "late 1960s to 1970s (dub mixing); 2010s to 2020s (found-sound dance production)",
+   "where": "Kingston studios and sound systems, then clubs and home studios worldwide",
+   "ideas": [
+    "In our words: an echo throw sends a single sound, often one sung or spoken phrase, into a delay at a chosen moment, so the phrase is followed by its own repeats.",
+    "In our words: each repeat is quieter and usually darker or more filtered than the one before, and in many dub mixes the repeats bounce from left to right across the stereo field.",
+    "In our words: taking the dry sound away, by pulling down its fader, leaves only the repeats hanging in space: a dub breakdown.",
+    "In our words: feedback on the echo unit, turned up and then down, makes the tail swell and decay, and a siren or other effect can be thrown in with it.",
+    "In our words: in found-sound dance production the thrown phrase often comes from a voice memo or phone recording, and house or garage drums keep the groove underneath until the drop."
+   ],
+   "quotes": [],
+   "system": "The ball is flicked with the pointer; its release velocity is read from the last 0.12 seconds of the drag. A physics simulation flies the ball across the top-down room with floor friction and bouncy walls, recording each wall hit. The throw plays the trimmed chop (slot 1 or 2) once, dry. Each wall hit plays one echo repeat: its level is multiplied by REPEAT DECAY PER BOUNCE each time, its low-pass closes by DARKENING PER BOUNCE, and the pan alternates right and left. The wall's character changes the repeat: filtered (low-pass closed further), octave up, octave down or plain. ECHO SPACING can be quantised (1/8, dotted 1/8, 1/4): the release speed is rescaled so a typical wall-to-wall flight lasts one echo period and each bounce time is snapped to that grid; on free timing the spacing comes only from wall distance and ball speed. The echo repeats also feed a dub delay with feedback at the same spacing. When the ball stops, the dry chop returns (always, only if the build is full, or never). Each throw adds BUILD PER THROW to the build meter; when the ball stops with the meter full, the drop is queued for the next bar: drums and bass in full and unfiltered, with chord stabs. P mutes the dry bus so the dry phrase goes only into the echo (dub breakdown).",
+   "dubious": "A real dub mix throws echoes by hand on a mixing desk with send knobs and faders; here the throw is a ball, and the wall characters are a playful mapping rather than a feature of any desk."
+  },
+  "design": {
+   "name": "Jamaican sound-system dancehall poster: letterpress and screen-printed gig flyers for sound-system dances, with heavy condensed sans capitals, starbursts, halftone photo-blocks, bold two or three colour inks on coloured stock and stacked billing lines",
+   "short": "Sound-system dancehall poster",
+   "who": "Letterpress and screen-print poster printers in Jamaica, and the sound-system promoters who billed the dances",
+   "era": "1960s to 1980s",
+   "hallmarks": [
+    "Heavy condensed sans-serif capitals in stacked billing lines, often alternating black and a bright ink; here the side columns stack TONIGHT, ALL NIGHT, DANCE and SOUND SYSTEM, LIVE.",
+    "Starbursts and jagged flashes that shout the main billing; here starbursts in the bottom corners read ECHO and DUB, and a starburst marks every wall hit.",
+    "Halftone photo-blocks of performers or speaker stacks printed in one ink, with slight misregistration between colours on bright coloured stock; here generated dot patterns draw speaker stacks in the side columns, and the room is printed on mustard stock in black and red."
+   ],
+   "works": [
+    "Search library and archive collections for Jamaican sound-system dance flyers and posters printed by letterpress or screen printing in the 1960s to 1980s",
+    "Look up the history of letterpress jobbing printing and wood-type poster faces in the Caribbean",
+    "Search museum graphic-design collections for two-colour and three-colour screen-printed gig posters with starbursts and halftone blocks"
+   ]
+  },
+  "no": "142",
+  "slug": "echo-throw",
+  "file": "tools/142-echo-throw.html"
+ },
+ {
+  "title": "Aeolian Harp",
+  "deep": true,
+  "category": "generative systems",
+  "date": "2026-12-11",
+  "interaction": "Blowing wind across strings: horizontal strings stretch across a herbarium sheet. Move the pointer across them: the pointer is a gust and its speed is the wind strength. A slow pass makes a soft fundamental swell; a fast sweep excites higher harmonics of the string, quantised to the harmonic series or to the chosen scale. An optional microphone reads the loudness of blowing locally. A slow autonomous breeze can tend the strings when you leave them alone, and prompt cards change wind, damping and tuning",
+  "interaction_family": "Blowing wind across strings",
+  "kicker": "GENERATIVE SYSTEMS · THE AEOLIAN HARP: WIND PLAYING STRINGS TUNED TO ONE PITCH",
+  "bpm": 60,
+  "idea": "The aeolian harp, or wind harp, is a box of strings all tuned to the same pitch, placed in a window, which the wind plays. As the breeze rises the strings move from the fundamental to higher harmonics, and it became a Romantic image of nature composing by itself. Aeolian Harp frames this as generative ambient studio practice: set strings going, let the wind tend them, and make music that rewards listening or ignoring. Move the pointer across the strings like a gust: slow passes swell the fundamental, fast sweeps excite higher overtones, and a slow autonomous breeze can keep playing when you leave it alone.",
+  "controls": "7 slots (six sustained strings and a wind chime); number of strings (3 to 6), overtone tuning (harmonic series or scale), highest harmonic, wind sensitivity, swell length, damping, autonomous breeze and whether it waits for PLAY, microphone sensitivity, key and scale; levels including wind noise; five original prompt cards; a full-screen herbarium VJ view.",
+  "how": "Horizontal strings stretch across a herbarium sheet. Move the pointer across them, with or without pressing: the pointer is a gust and its speed is the wind strength. Crossing a string excites it. A slow pass makes a soft fundamental swell; a fast sweep excites higher harmonics, so the pitch of the sounding harmonic follows the wind strength. The overtones are quantised to the harmonic series of each string's fundamental, or to the chosen scale (settings). Gusts leave visible trails like wind lines, and the vibrating strings ripple. An optional, clearly labelled USE MICROPHONE (OPTIONAL) button asks permission and reads only the loudness of blowing, locally in this browser; nothing is recorded or uploaded, and the pointer is always the fallback. A slow autonomous breeze (the IGNORE side) can blow when you leave it alone, adjustable in settings, and can wait for PLAY. Five original prompt cards at the lower left change wind, damping and tuning. 1 to 6 blow a gust on one string. Settings (G) hold strings, tuning, swell, breeze and key; the deck (D) holds your sounds with the S and E trim handles; F is full screen.",
+  "play": "Moving the pointer like wind is a way of playing that feels like tending rather than striking: you do not choose notes directly, you choose how strongly the air moves, and the strings answer with their fundamental or their overtones. Sweep quickly up through all the strings for a bright rising chord of harmonics; drift slowly for a quiet hum. Then stop, press PLAY, and listen to the autonomous breeze take over.",
+  "fonts": "family=IM+Fell+English:ital@0;1&family=IM+Fell+English+SC&family=Caveat:wght@400;600",
+  "try": [
+   "Load a sustained sound of your own, such as a bowed note, a sung vowel or a synth pad, into each string slot (slots 1 to 6), and trim each with the S and E handles to its steady middle. Your sounds now become the strings of the harp, and fast sweeps bring out their overtones.",
+   "Load one long field recording of wind or sea into slot 7 is not needed: instead load a field recording into a string slot, set the overtone tuning to the scale, and let slow passes play fragments of your recording as soft swells.",
+   "Set the autonomous breeze to a low value, press PLAY and leave the page open while you work: the prompt cards change the character of the breeze, so you can choose a still room or a squall for the background."
+  ],
+  "manifesto": {
+   "name": "The aeolian harp (wind harp): a box of strings tuned to one pitch, placed in a window and played by the wind, which rises from the fundamental to higher harmonics",
+   "short": "The aeolian harp",
+   "author": "Inspired by the aeolian harp (wind harp), known in Europe from the seventeenth century and a favourite Romantic image of nature composing by itself, and by generative and ambient studio practice",
+   "year": "17th century onwards (the instrument); Romantic era (the image); 1970s onwards (generative ambient practice)",
+   "where": "Windows and gardens in Europe, then studios",
+   "ideas": [
+    "In our words: an aeolian harp has several strings, all tuned to the same pitch, stretched over a sound box and set where the wind can reach them.",
+    "In our words: a light breeze makes the strings sound their fundamental; a stronger wind sets them vibrating in parts, so higher harmonics (overtones) appear.",
+    "In our words: because nobody plucks the strings, the music seems to be composed by nature, which made the harp a favourite image for poets and thinkers of the Romantic era.",
+    "In our words: in generative ambient studio practice the composer sets a system going and lets it run, tending it now and then, making music that can be listened to closely or ignored."
+   ],
+   "quotes": [],
+   "system": "Each string is one sample slot holding a sustained sound (slots 1 to 6), with fundamentals spread across the chosen key. The pointer's speed is measured between move events and smoothed; it is the wind strength. When the pointer's path crosses a string, that string is excited: the harmonic number is 1 plus the wind strength scaled by WIND SENSITIVITY, up to HIGHEST HARMONIC. In harmonic-series tuning the pitch is the fundamental times the harmonic number (partials 1, 2, 3, 4, 5, 6 ...); in scale tuning the harmonic number is a scale degree. Each excitation is a swell of SWELL LENGTH seconds with a slow attack for soft winds and a brighter, shorter attack for strong gusts, fading with DAMPING. Gusts draw wind-line trails. The autonomous breeze is a virtual gust that wanders across the strings, optionally only while PLAY is on. The optional microphone connects to an analyser only: its loudness drives gusts on random strings; the stream is never connected to the output, recorded or uploaded. Prompt cards set breeze, damping, highest harmonic, tuning and swell.",
+   "dubious": "A real aeolian harp's strings share one pitch and the harmonics come from the way wind makes a string vibrate in segments; here each string can hold a different sound, and the harmonic number is mapped from pointer speed."
+  },
+  "design": {
+   "name": "Herbarium sheet: pressed-plant specimen sheets of eighteenth and nineteenth century botany, with cream laid paper, a pressed specimen mounted with thin paper strips, a handwritten-style label at the lower right with genus, locality and date, and a fine ruled border",
+   "short": "Herbarium sheet",
+   "who": "Botanists, plant collectors and herbarium curators",
+   "era": "18th and 19th centuries",
+   "hallmarks": [
+    "Cream laid paper with faint chain lines and a fine ruled border; here the sheet is the whole playing surface and the strings run across it like stretched threads.",
+    "A pressed and dried plant specimen mounted with thin paper strips, drawn or arranged to show stem, leaves and seed heads; here a generated grass-like specimen is mounted on the left with paper strips.",
+    "A handwritten-style label at the lower right giving the genus, locality, collector and date; here the label reads Aeolian Harp, with the number of strings, the locality (a window facing the wind) and the tuning."
+   ],
+   "works": [
+    "Search natural history museum and botanic garden digital collections for herbarium sheets with handwritten labels from the eighteenth and nineteenth centuries",
+    "Look up the history of pressed-plant collections and the mounting strips used on herbarium sheets",
+    "Search library collections for bound herbaria and albums of pressed flowers"
+   ]
+  },
+  "no": "143",
+  "slug": "aeolian-harp",
+  "file": "tools/143-aeolian-harp.html"
+ },
+ {
+  "title": "Passacaglia Dominoes",
+  "deep": true,
+  "category": "music theory",
+  "date": "2026-12-11",
+  "interaction": "Toppling dominoes: a ring (closed loop) of standing dominoes is drawn on graph paper; each domino is one step of the ground bass. Push a domino (press and drag along the ring, or flick it) and it topples into the next, a wave travels round the ring, and each domino that falls plays the next ground-bass note, then springs back up. Inner concentric rings of smaller dominoes are the variation voices: when a ground domino falls, the inner dominoes beside it fall too and play the variation for that repetition. Drag inner dominoes in or out to add or mute variations. PLAY keeps a pusher going round",
+  "interaction_family": "Toppling dominoes in a ring",
+  "kicker": "MUSIC THEORY · THE PASSACAGLIA AND CHACONNE: A GROUND BASS AND VARIATIONS",
+  "bpm": 72,
+  "idea": "The passacaglia and chaconne are forms built on a short ground bass (basso ostinato) that repeats over and over while the upper parts play a new variation on each repetition. They began in early seventeenth century Spain and Italy and reached a peak in the Baroque. Passacaglia Dominoes turns the repeating ground into a ring of dominoes: push one and the wave travelling round the ring plays the ground, while inner rings of smaller dominoes fall beside it and play the variations: ornamentation, diminution, arpeggiation, imitation, change of register and rhythmic displacement.",
+  "controls": "8 slots (ground bass, three variation rings, domino click, three spare voices); ground length (4, 8 or 16 notes), editable ground degrees, one domino every half beat, beat or two beats, ring direction, variation type for each of three inner rings (ornamentation, diminution, arpeggiation, imitation, change of register, rhythmic displacement) and whether each ring is in play, pusher on PLAY, tempo, key and scale; levels; a full-screen graph-paper VJ view.",
+  "how": "A ring of standing dominoes is drawn on graph paper; each domino is one step of the ground bass, numbered, with its note name. Press on a ground domino and drag it along the ring (or flick it): it topples into the next, a wave travels round the ring at the tempo (one domino every beat by default), and each domino that falls plays the next ground-bass note (slot 1) and springs back up shortly after, so the loop can continue. Inner rings of smaller dominoes, concentric, are the variation voices (slots 2 to 4): when a ground domino falls, the inner dominoes beside it fall too and play the variation chosen for that ring. Choose or cycle which variation each inner ring plays in settings (or V), and drag an inner domino in towards the centre to add that ring or out to mute it. Click a ground domino to select it and use Up and Down to change its degree. N changes the ground length (4, 8 or 16). PLAY keeps a pusher going round the ring. Settings (G) hold ground length, step, variations, tempo and key; the deck (D) holds your sounds with the S and E trim handles; F is full screen.",
+  "play": "Toppling dominoes makes repetition physical: one push sets off a chain, and because the ring is closed the chain comes back to where it started, just as a ground bass returns to its first note. Each lap is one repetition of the ground, and the inner rings decide what the variations do on that lap: add an inner ring for an ornamented or arpeggiated upper voice, drag it out to hear the ground alone. Change a ground degree with the arrow keys and the whole cycle changes with it.",
+  "fonts": "family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500",
+  "try": [
+   "Load a low sustained sound of your own, such as a bowed bass note, a synth bass or a hummed low note, into slot 1, the ground bass. Trim it with the S and E handles. Each domino that falls now plays your sound at the ground's degree, and the ring becomes your own ostinato.",
+   "Load three different short sounds, such as a plucked string, a music box and a bell, into slots 2 to 4, the variation rings. Choose ornamentation for ring 1, arpeggiation for ring 2 and change of register for ring 3, and push a domino: each lap of the ground now carries your three variation voices.",
+   "Load a wooden click or a finger snap into slot 5, the domino click, and set the ground length to 16 with one domino every half beat: the clicks mark each falling domino, like the clatter of a domino run over your ground."
+  ],
+  "manifesto": {
+   "name": "The passacaglia and chaconne: a short ground bass (basso ostinato) that repeats while the upper parts play a new variation on each repetition",
+   "short": "Ground bass and variations",
+   "author": "Inspired by the passacaglia and chaconne of early seventeenth century Spain and Italy and their Baroque descendants",
+   "year": "early 17th century (Spain and Italy); 17th and 18th centuries (Baroque peak)",
+   "where": "Spain, Italy, France, Germany and England",
+   "ideas": [
+    "In our words: a ground bass is a short bass pattern, often four or eight bars, repeated again and again as the foundation of a piece.",
+    "In our words: above the ground, the upper parts play variations, so each repetition of the same bass carries new figuration.",
+    "In our words: common kinds of variation include ornamentation (adding decorative notes), diminution (dividing notes into shorter ones), arpeggiation (breaking chords into single notes), imitation (echoing a figure in another voice), change of register (moving a line up or down an octave) and rhythmic displacement (shifting a figure off its usual place in the beat).",
+    "In our words: the passacaglia and the chaconne are closely related, and writers of the time did not always agree on how to tell them apart; both use a repeated bass or harmonic pattern with variations.",
+    "In our words: because the bass keeps returning, the listener hears both sameness and change at once: the ground stays, the variations move."
+   ],
+   "quotes": [],
+   "system": "The ring has GROUND LENGTH dominoes (4, 8 or 16), each holding a scale degree of the ground (editable: click a domino to select it, Up and Down change the degree). A push starts a wave at that domino in the drag direction; the wave moves one domino every step (ONE DOMINO EVERY: half beat, beat or two beats) and each domino it reaches falls and plays the ground-bass slot at its degree, then springs back after about half a step. When a ground domino falls, each inner ring that is in play drops the domino beside it and plays its variation on its own slot: ornamentation (upper neighbour, lower neighbour? upper and lower neighbours around the ground note an octave up), diminution (the ground note and the next ground note, each half a step), arpeggiation (a broken chord on the ground note: root, third, fifth, octave), imitation (the ground note from two steps earlier, an octave up), change of register (the ground note two octaves up) and rhythmic displacement (the ground note an octave up, half a step late). The repetition counter in the centre counts laps: each time the wave passes the first domino. PLAY keeps a pusher going round, starting a new wave when none is running.",
+   "dubious": "Historical grounds are specific bass lines; the grounds here are generated for this tool, and no score is copied. Real dominoes do not spring back up; here they do so the ring can keep looping."
+  },
+  "design": {
+   "name": "Graph paper: engineering computation and squared paper, with a pale blue or green square grid, heavier lines every fifth or tenth square, fine ruled margins, technical lettering, pencil-grey drawing lines and one red accent",
+   "short": "Graph paper",
+   "who": "Engineers, draughtspeople and printers of computation and squared paper",
+   "era": "19th and 20th centuries",
+   "hallmarks": [
+    "A pale square grid with heavier lines every fifth square, here pale blue on a pale green-white sheet; the ring of dominoes is laid out over it like a plotted construction.",
+    "Fine ruled margins and a title block in a corner with the drawing name, number and notes, set in technical lettering; here the title block at the lower right reads PASSACAGLIA DOMINOES, DWG 144.",
+    "Pencil-grey drawing lines with one red accent for emphasis; here the dominoes are drawn in pencil grey, and the selected domino, the direction arrow and the pusher are red."
+   ],
+   "works": [
+    "Search museum and library collections for engineering computation sheets and squared paper from the nineteenth and twentieth centuries",
+    "Look up the history of graph paper and its use in technical drawing and plotting data",
+    "Search design archives for engineering drawing title blocks and technical lettering"
+   ]
+  },
+  "no": "144",
+  "slug": "passacaglia-dominoes",
+  "file": "tools/144-passacaglia-dominoes.html"
+ },
+ {
+  "title": "Chambered Spiral",
+  "deep": true,
+  "category": "nature/philosophy",
+  "date": "2026-12-11",
+  "interaction": "Tracing the spiral (with nested zoom): a chambered shell spiral is drawn with its chamber walls (septa) as a patent drawing. Press on the spiral and trace along it with the pointer: every chamber wall you cross plays that chamber's voice and note. Going outward the pitch rises by a fixed ratio per chamber (a constant interval); going inward it falls and can play reversed. Tracing speed sets loudness and brightness. The scroll wheel or pinch zooms into the centre, where smaller self-similar chambers continue, or out to larger outer chambers. A bead shows where you are",
+  "interaction_family": "Tracing a spiral (nested zoom)",
+  "kicker": "NATURE AND PHILOSOPHY · THE LOGARITHMIC SPIRAL: GROWTH BY A CONSTANT RATIO",
+  "bpm": 80,
+  "idea": "The logarithmic spiral (equiangular spiral) is a curve that cuts every radius at the same angle, so it grows without changing shape. It appears in the chambered nautilus shell, where each chamber is larger than the last by a constant ratio, and in many growth patterns. It was studied in the seventeenth century and later called the marvellous spiral. Because equal ratios of pitch are equal musical intervals (an octave is a doubling), the spiral maps naturally onto pitch: each chamber outward raises the pitch by the same interval. Chambered Spiral lets you trace the spiral: every chamber wall you cross plays, outward rising, inward falling and reversed, and zooming reveals nested self-similar turns.",
+  "controls": "7 slots (six chamber voices and a septum click); growth ratio per turn (3:2, 2:1, 8:3, 3:1), chambers per turn (3 to 16), septa shape (straight or curved), pitch per chamber (constant interval or scale degrees), interval per chamber in semitones, reversed playback when tracing inward, tracing speed to brightness, PLAY auto-trace, tempo, key and scale; levels; a full-screen patent-drawing VJ view.",
+  "how": "A chambered shell is drawn as a patent drawing: an outer spiral, an inner spiral one turn in, and chamber walls (septa) between them, hatched as a section. Press on the spiral and trace along it with the pointer. Every chamber wall (septum) you cross plays that chamber's voice (slots 1 to 6 in turn) at that chamber's pitch. Going outward the pitch rises by a fixed interval per chamber (default a whole tone; settings), going inward it falls, and if REVERSED is on the chamber sound plays backwards. Tracing speed sets loudness and brightness: slow tracing is soft and dark, fast tracing loud and bright. Nested zoom: the scroll wheel (or pinch) zooms into the centre, where smaller self-similar chambers continue, so there is always another turn to trace; zoom out reveals larger outer chambers. The red bead shows where you are. Arrow keys move the bead along the spiral, + and - zoom, 0 resets the zoom. PLAY can auto-trace outward slowly. Settings (G) hold growth, chambers, pitch and key; the deck (D) holds your sounds with the S and E trim handles; F is full screen.",
+  "play": "Tracing a spiral is a continuous gesture that turns growth into melody: each chamber wall is a step of a constant ratio, so steady tracing outward plays a rising sequence of equal intervals, like climbing a staircase of octaves divided evenly. Change direction and the sequence descends and reverses. Zoom in to find finer turns near the centre, or out to the big outer chambers, and the same shape and the same intervals return at every scale.",
+  "fonts": "family=Courier+Prime:wght@400;700",
+  "try": [
+   "Load six short sounds of your own, such as tapped shells, glasses or pebbles, into slots 1 to 6. Trim each with the S and E handles. Each chamber wall you cross now plays one of your sounds, rising by a constant interval as you trace outward.",
+   "Load one sustained sound, a bowed note or a sung vowel, into all six chamber slots, set the interval per chamber to 1 semitone and the chambers per turn to 12: one full turn outward is one octave of your sound.",
+   "Load a sound with a clear attack, like a plucked string, into a chamber slot and trace inward with REVERSED on: your attacks become backwards swells as you spiral in towards the centre."
+  ],
+  "manifesto": {
+   "name": "The logarithmic spiral (equiangular spiral): a curve that cuts every radius at the same angle, growing without changing shape, as in the chambered nautilus",
+   "short": "The logarithmic spiral",
+   "author": "Inspired by the study of the logarithmic spiral in the seventeenth century, including work by Descartes in 1638, and by later studies of spiral growth in shells; the spiral was later called the marvellous spiral by Jakob Bernoulli",
+   "year": "1638 (mathematical study); spiral shells observed for far longer",
+   "where": "Mathematics and natural history in Europe",
+   "ideas": [
+    "In our words: a logarithmic spiral cuts every straight line from its centre at the same angle, which is why it is also called equiangular.",
+    "In our words: as you go around the centre, the distance from the centre grows by the same ratio for every equal turn, so the curve keeps the same shape at every size.",
+    "In our words: in a chambered nautilus shell, each chamber is larger than the one before by roughly a constant ratio, and the chamber walls (septa) divide the spiral into chambers.",
+    "In our words: because equal ratios of frequency are equal musical intervals, and an octave is a doubling of frequency, a spiral that grows by a constant ratio maps naturally onto pitch."
+   ],
+   "quotes": [],
+   "system": "The spiral is r = a e^(b theta), with b = ln(GROWTH RATIO PER TURN) / 2 pi, so the radius is multiplied by the growth ratio every full turn. Septa are placed every 2 pi / CHAMBERS PER TURN of theta, and the chamber number k is floor(theta / dtheta). When the bead's theta moves, every septum index crossed between the old and new theta plays a chamber: outward, chamber k at pitch base + k x INTERVAL PER CHAMBER semitones (a constant ratio of frequency), or at scale degree k in scale mode; inward, the pitch falls and, if REVERSED is on, the slot's buffer is played reversed. Loudness and low-pass brightness follow tracing speed. The chamber voice cycles through slots 1 to 6. The nested zoom multiplies the drawn scale; zooming by the growth ratio per turn is the same as turning by one full turn, which is the self-similarity of the spiral. The inner wall of the shell is the outer spiral scaled by 1 / growth ratio, and the shell wall between them is hatched as a section. PLAY can move the bead outward slowly (auto-trace).",
+   "dubious": "Real nautilus chambers do not grow by exactly one fixed ratio, and the tool uses ideal mathematical spirals. The idea that the spiral is self-similar is exact for the mathematical curve."
+  },
+  "design": {
+   "name": "Patent drawing: nineteenth and early twentieth century patent office drawings in precise black ink line work on white, with numbered figure labels such as Fig. 1, reference numerals with leader lines, cross-hatching for sections and a title block",
+   "short": "Patent drawing",
+   "who": "Patent office draughtspeople and patent illustrators",
+   "era": "19th and early 20th centuries",
+   "hallmarks": [
+    "Precise black ink outlines on white, with even line weights and clean geometry; here the spiral, the inner wall and the septa are drawn as fine ink lines.",
+    "Cross-hatching with parallel diagonal lines to show cut surfaces in sections; here the shell wall between the outer and inner spirals is hatched.",
+    "Figure labels such as Fig. 1, reference numerals (10, 12, 14) with leader lines and arrowheads pointing to parts, and a ruled title block; here numerals label the outer whorl, a septum and the tracing bead, and the title block reads CHAMBERED SPIRAL, No. 145."
+   ],
+   "works": [
+    "Search national patent office archives for nineteenth century patent drawings of mechanical devices and instruments",
+    "Look up the conventions of patent illustration: figure numbers, reference numerals, leader lines and section hatching",
+    "Search museum collections for patent drawings of scientific instruments with title blocks"
+   ]
+  },
+  "no": "145",
+  "slug": "chambered-spiral",
+  "file": "tools/145-chambered-spiral.html"
+ },
+ {
+  "title": "Capsule Metabolism",
+  "deep": true,
+  "category": "art manifesto",
+  "date": "2026-12-11",
+  "interaction": "Plugging capsules onto a spine (stacking modular blocks): an axonometric spine tower stands in the middle of an exploded-view technical drawing, with eight sockets up its sides and a tray of eight capsule blocks at the bottom. Drag a capsule from the tray and plug it into a socket: it clicks in and starts playing its loop (each capsule is one sample slot, and the capsules have different loop lengths so they drift against each other). Drag a plugged capsule off the spine to unplug it: it stops and falls back into the tray. Capsules age: each has a lifespan and slowly slides out and detaches by itself while PLAY runs the clock, but the spine stays. Height on the spine sets the pitch register or the filter brightness, and the side (left or right) sets the pan. Number keys 1 to 8 plug or unplug capsules.",
+  "interaction_family": "Plugging capsules onto a spine",
+  "kicker": "ART MANIFESTO · THE METABOLIST MANIFESTO (1960): CITIES AS LIVING ORGANISMS",
+  "bpm": 100,
+  "idea": "The Metabolist Manifesto (Metabolism: The Proposals for New Urbanism, Tokyo, 1960) described cities and buildings as living organisms that grow, change and renew themselves through metabolism. A permanent core or spine carries replaceable capsule units that are plugged in, age and are replaced. Capsule Metabolism turns this into an instrument: the spine is a silent, permanent core, and each capsule you plug into it adds a loop. Capsules age and drop off, new ones are plugged in, and the music renews itself while the core stays.",
+  "controls": "9 slots (eight capsule loops and a plug click); loop length in beats for each capsule (0.5 to 16) and whether loops are fitted to the tempo; capsule lifespan in seconds, ageing on or off, age only while PLAY runs, automatic replacement of aged capsules; height on the spine changes pitch register, filter brightness, both or nothing, and the pitch rise from bottom to top; tempo, key and scale; levels; a full-screen exploded-view VJ mode.",
+  "how": "An axonometric spine tower stands in the middle of an exploded-view technical drawing, with four levels of sockets on its left and right sides, and a tray of eight capsule blocks sits at the bottom. Drag a capsule from the tray onto a socket: it clicks in and starts playing its loop. Each capsule is one sample slot, and each has its own loop length in beats (defaults 4, 3, 2, 6, 8, 5, 3 and 7), so the loops drift in and out of phase. Drag a plugged capsule off the spine to unplug it (or click it): it stops and falls back into the tray. Drag a plugged capsule to another socket to move it. Capsules age: while PLAY runs (or always, if you choose), each plugged capsule's age ring fills, it slowly slides out along its assembly axis and, when its lifespan is over, it detaches and falls into the tray; the spine stays. Higher sockets raise the pitch register or open the filter, and left sockets pan left while right sockets pan right. Number keys 1 to 8 plug or unplug capsules, U unplugs all, A turns ageing on or off.",
+  "play": "Plugging capsules onto a spine makes arranging physical and temporary: you build the music by attaching parts to a core, and metabolism takes them away again. Because each capsule loops at its own length, a tower of a few capsules becomes a slowly shifting texture that never quite repeats. Let ageing run and the arrangement keeps renewing itself; turn it off and the tower holds whatever you build.",
+  "fonts": "family=IBM+Plex+Sans:wght@400;500;600",
+  "try": [
+   "Load eight short loops of your own, such as field recordings, voice phrases or drum loops, into slots 1 to 8, one per capsule, and trim each with the S and E handles. Plug them in at different heights: your sounds become capsule units stacked on the spine, panned left or right by side.",
+   "Load one long sustained sound, a pad or a choir, into several capsules and give them loop lengths of 3, 5 and 7 beats. Plug them into different levels: the same sound returns at different registers and drifts against itself.",
+   "Load a rhythmic loop into capsule 8 and set ageing to a short lifespan with automatic replacement: your rhythm keeps being replaced by other capsules as they age and fall, a city of sounds renewing itself."
+  ],
+  "manifesto": {
+   "name": "The Metabolist Manifesto (Metabolism: The Proposals for New Urbanism, Tokyo, 1960): cities and buildings as living organisms that grow, change and renew themselves, with a permanent core carrying replaceable capsule units",
+   "short": "Metabolist Manifesto (1960)",
+   "author": "Inspired by the Metabolist group and its manifesto of 1960",
+   "year": "1960",
+   "where": "Tokyo, Japan",
+   "ideas": [
+    "In our words: cities and buildings can be thought of as living organisms that grow, change and renew themselves, rather than as fixed, finished objects.",
+    "In our words: a permanent core or spine, such as a tower carrying lifts and services, holds replaceable units that are plugged in.",
+    "In our words: the replaceable units, often called capsules, have a shorter life than the core; they age, are removed and are replaced, while the core stays.",
+    "In our words: this cycle of attachment, ageing and replacement is the building's metabolism."
+   ],
+   "quotes": [],
+   "system": "The spine has NS = 8 sockets: four levels on the left side and four on the right. Each capsule i (slot i + 1) is either in the tray or plugged into one socket. A plugged capsule plays its trimmed slot as a loop; with FIT LOOPS TO THE TEMPO on, its playback rate is set so that one loop lasts LOOP BEATS beats. Height: level 0 to 3 adds 0 to HEIGHT AMT semitones (pitch register) or raises the low-pass cutoff from 500 Hz to 12 kHz (brightness). Side: left pan -0.65, right +0.65. Ageing: while the clock runs, age += dt / LIFESPAN; the capsule slides out along its dashed assembly axis as it ages, and at age 1 it detaches and falls into the tray. Presets store which capsules are plugged where.",
+   "dubious": "The manifesto is paraphrased in our words; no text is quoted. The drawing is an original exploded-view illustration generated by the tool, not a copy of any Metabolist project."
+  },
+  "design": {
+   "name": "Exploded-view technical illustration: axonometric exploded assembly drawings from product manuals and architectural presentations, with parts pulled apart along dashed assembly axes, isometric projection, thin precise line work and numbered part balloons",
+   "short": "Exploded-view technical illustration",
+   "who": "Technical illustrators, product manuals and architectural presentations",
+   "era": "20th century",
+   "hallmarks": [
+    "Isometric or axonometric projection, so all three axes are drawn at equal scale and parallel lines stay parallel.",
+    "Parts pulled apart along dashed assembly axes that show where each part fits.",
+    "Thin, precise black line work on white or pale paper, with numbered part balloons joined to the parts by leader lines and a title block."
+   ],
+   "works": [
+    "Search design and patent collections for exploded assembly drawings in twentieth century product manuals",
+    "Look up axonometric exploded views in architectural presentation drawings",
+    "Search museum collections for technical illustrations that use numbered part balloons"
+   ]
+  },
+  "no": "146",
+  "slug": "capsule-metabolism",
+  "file": "tools/146-capsule-metabolism.html"
  }
 ]
