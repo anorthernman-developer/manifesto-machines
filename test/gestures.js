@@ -1,6 +1,46 @@
 // Per-tool simulated gestures for surface.js. Each returns a promise; coordinates come from the tool's own geometry.
 const box = async (page) => page.evaluate(() => { const r = document.querySelector('#cv').getBoundingClientRect(); return { x: r.left, y: r.top, w: r.width, h: r.height }; });
 module.exports = {
+  '147': [
+    ['drag the memo list up and flick it (release while moving)', async (page) => { const b = await box(page); const g = await page.evaluate(() => ({ x: G.lx + G.lw / 2, y: G.ly + 160 }));
+      await page.mouse.move(b.x + g.x, b.y + g.y); await page.mouse.down(); for (let k = 1; k <= 8; k++) { await page.mouse.move(b.x + g.x, b.y + g.y - k * 40); await page.waitForTimeout(12); } await page.mouse.up(); await page.waitForTimeout(900);
+      return page.evaluate(() => ({ crossed, build: +build.toFixed(2), vel: Math.round(vel), phase })); }],
+    ['scroll hard with the mouse wheel to fill the build meter, then catch the moving list (catch mark set to 25%)', async (page) => { const b = await box(page); await page.evaluate(() => MMX.setParam('catchMin', 0.25)); const g = await page.evaluate(() => ({ x: G.lx + G.lw / 2, y: G.ly }));
+      await page.mouse.move(b.x + g.x, b.y + g.y); for (let k = 0; k < 40; k++) { await page.mouse.wheel(0, 500); await page.waitForTimeout(40); } const bl = await page.evaluate(() => build); await page.mouse.down(); await page.mouse.up(); await page.waitForTimeout(500);
+      return page.evaluate((bl) => ({ buildBeforeCatch: +bl.toFixed(2), catches, drops, phase, hook: hookCard >= 0 ? cards[hookCard].place : null, playing: MM.playing }), bl); }],
+  ],
+  '148': [
+    ['swipe across a branch like shears to prune it', async (page) => { const b = await box(page); const seg = await page.evaluate(() => { layout(); const n = all().find((x) => x.depth === 2); const c = copies()[0]; const A = toScreen(n.x0, n.y0, c), B = toScreen(n.x1, n.y1, c); const mx = (A.x + B.x) / 2, my = (A.y + B.y) / 2, dx = B.x - A.x, dy = B.y - A.y, L = Math.hypot(dx, dy); return { x0: mx - dy / L * 40, y0: my + dx / L * 40, x1: mx + dy / L * 40, y1: my - dx / L * 40 }; });
+      await page.mouse.move(b.x + seg.x0, b.y + seg.y0); await page.mouse.down(); for (let k = 1; k <= 10; k++) { await page.mouse.move(b.x + seg.x0 + (seg.x1 - seg.x0) * k / 10, b.y + seg.y0 + (seg.y1 - seg.y0) * k / 10); await page.waitForTimeout(15); } await page.mouse.up(); await page.waitForTimeout(600);
+      return page.evaluate(() => ({ snips, cuts, segments: all().length })); }],
+    ['tap a branch to hear it, then tap the soil to water the plant', async (page) => { const b = await box(page); const p = await page.evaluate(() => { layout(); const n = all().find((x) => x.depth === 1); const c = copies()[0]; const A = toScreen(n.x0, n.y0, c), B = toScreen(n.x1, n.y1, c); const s = toScreen(0, base().y, c); return { x: (A.x + B.x) / 2, y: (A.y + B.y) / 2, sx: s.x + 60, sy: s.y + 6 }; });
+      const g0 = await page.evaluate(() => gen); await page.mouse.click(b.x + p.x, b.y + p.y); await page.waitForTimeout(400); await page.mouse.click(b.x + p.sx, b.y + p.sy); await page.waitForTimeout(600);
+      return page.evaluate((g0) => ({ taps, waters, genBefore: g0, genAfter: gen, segments: all().length }), g0); }],
+  ],
+  '149': [
+    ['click into the light, then sweep the pointer across all the beams (no button held)', async (page) => { const b = await box(page); const g = await page.evaluate(() => ({ x0: G.x0 - 10, x1: G.x1 + 10, y: (G.top + G.floor) / 2, bx: beamX(3) }));
+      await page.mouse.click(b.x + g.bx, b.y + g.y); await page.waitForTimeout(200); await page.mouse.move(b.x + g.x0, b.y + g.y); for (let k = 1; k <= 24; k++) { await page.mouse.move(b.x + g.x0 + (g.x1 - g.x0) * k / 24, b.y + g.y); await page.waitForTimeout(16); }
+      for (let k = 23; k >= 0; k--) { await page.mouse.move(b.x + g.x0 + (g.x1 - g.x0) * k / 24, b.y + g.y); await page.waitForTimeout(16); } await page.waitForTimeout(300);
+      return page.evaluate(() => ({ breaks, holds, meets, type: st.type })); }],
+    ['press K, write a chant by clicking beams, press K, then O for composite organum and the arrow keys', async (page) => { const b = await box(page); await page.keyboard.press('k'); const xs = await page.evaluate(() => [3, 4, 5, 4, 3].map((k) => [beamX(k), (G.top + G.floor) / 2]));
+      for (const [x, y] of xs) { await page.mouse.click(b.x + x, b.y + y); await page.waitForTimeout(120); } await page.keyboard.press('k'); await page.keyboard.press('o'); await page.keyboard.press('ArrowRight'); await page.waitForTimeout(150); await page.keyboard.press('ArrowLeft');
+      return page.evaluate(() => ({ chant: chant.slice(), type: st.type, breaks })); }],
+  ],
+  '150': [
+    ['drag the fire left, right and nearer (pointer fallback; the camera cannot be granted headless)', async (page) => { const b = await box(page); const L = await page.evaluate(() => lampPx());
+      await page.mouse.move(b.x + L.x, b.y + L.y); await page.mouse.down(); for (let k = 1; k <= 12; k++) { await page.mouse.move(b.x + L.x - k * 25, b.y + L.y); await page.waitForTimeout(20); } for (let k = 1; k <= 20; k++) { await page.mouse.move(b.x + L.x - 300 + k * 35, b.y + L.y - k * 4); await page.waitForTimeout(20); } await page.mouse.up(); await page.waitForTimeout(300);
+      return page.evaluate(() => ({ dragPlays, plays, lamp: { x: +lamp.x.toFixed(2), y: +lamp.y.toFixed(2) }, rows: shadows.map((s) => s.row) })); }],
+    ['press T to turn round, then click a shadow on the wall', async (page) => { const b = await box(page); await page.keyboard.press('t'); await page.waitForTimeout(500); await page.keyboard.press('t'); const p = await page.evaluate(() => { const s = shadows.find((x) => x.on); return { x: s.sx, y: s.base - s.size * 0.8 }; });
+      await page.mouse.click(b.x + p.x, b.y + p.y); await page.waitForTimeout(300); return page.evaluate(() => ({ turns, plays, turned: st.turned, camera: !!cam })); }],
+  ],
+  '151': [
+    ['press and hold on the board to the right, then low down (pointer fallback for the tilt sensor)', async (page) => { const b = await box(page); const g = await page.evaluate(() => ({ x: G.bx + G.bw * 0.95, y: G.by + G.bh * 0.5, y2: G.by + G.bh * 0.97, x2: G.bx + G.bw * 0.5 }));
+      await page.mouse.move(b.x + g.x, b.y + g.y); await page.mouse.down(); await page.waitForTimeout(900); await page.mouse.move(b.x + g.x2, b.y + g.y2, { steps: 5 }); await page.waitForTimeout(900); await page.mouse.move(b.x + g.x2 - 300, b.y + g.y, { steps: 5 }); await page.waitForTimeout(700); await page.mouse.up();
+      return page.evaluate(() => ({ hits, lampHits, doors, tilt: { x: +tilt.x.toFixed(2), y: +tilt.y.toFixed(2) } })); }],
+    ['green Fastext button adds a marble, then the arrow keys tilt the board', async (page) => { const b = await box(page); const p = await page.evaluate(() => ({ x: G.W * 0.375, y: G.ch * 24.5 })); await page.mouse.click(b.x + p.x, b.y + p.y);
+      for (const k of ['ArrowLeft', 'ArrowLeft', 'ArrowUp', 'ArrowUp', 'ArrowRight', 'ArrowRight', 'ArrowDown', 'ArrowDown']) { await page.keyboard.press(k); await page.waitForTimeout(180); }
+      return page.evaluate(() => ({ marbles: balls.length, hits, tilt: { x: +tilt.x.toFixed(2), y: +tilt.y.toFixed(2) } })); }],
+  ],
   '146': [
     ['drag capsule 1 from the tray onto a socket on the spine', async (page) => { const b = await box(page); const tr = await page.evaluate(() => trayRect(0)); const sk = await page.evaluate(() => sockPos(1, 1.1));
       await page.mouse.move(b.x + tr.x + tr.w / 2, b.y + tr.y + tr.h / 2); await page.mouse.down(); for (let k = 1; k <= 16; k++) { await page.mouse.move(b.x + tr.x + tr.w / 2 + (sk.x - tr.x - tr.w / 2) * k / 16, b.y + tr.y + tr.h / 2 + (sk.y - tr.y - tr.h / 2) * k / 16); await page.waitForTimeout(16); } await page.mouse.up(); await page.waitForTimeout(1200);

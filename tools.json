@@ -7344,5 +7344,285 @@
   "no": "146",
   "slug": "capsule-metabolism",
   "file": "tools/146-capsule-metabolism.html"
+ },
+ {
+  "title": "Memo Scroll",
+  "deep": true,
+  "category": "found-sound production",
+  "date": "2026-12-16",
+  "interaction": "Flicking a scrolling list with momentum (flick to build, catch for the drop): your voice memos and field recordings are a long list of stamped white labels that scroll past a red line. Drag the list or flick it (or use the mouse wheel) and it keeps gliding with momentum: every memo that crosses the line plays its chop. Flick slowly and each memo plays a whole phrase; flick hard and the chops shorten into a stutter, rise in pitch and fill the build meter while a riser swells. Catch the list (press on it while it is still moving) when the meter is full and the drop lands: the memo you caught becomes the hook over a full house or garage groove.",
+  "interaction_family": "Flicking a scrolling list with momentum",
+  "kicker": "FOUND-SOUND PRODUCTION · SKIMMING THE PHONE ARCHIVE: SCROLL, CATCH, DROP",
+  "bpm": 128,
+  "idea": "Many contemporary found-audio dance producers work from the archive in their pocket: years of voice memos, phone videos and field recordings. They skim it at speed, catch a phrase that hits, chop it, pitch it into a melody and lay it over house or garage drums, building to a euphoric drop. Memo Scroll makes the skimming itself the instrument: the list of memos scrolls with momentum past a line, everything that crosses the line plays, the speed of your flick shapes the chops and the build, and catching the list lands the drop with the memo you caught as the hook.",
+  "controls": "8 slots (two voice memos, a field recording, a phone-piano chord, kick, clap, hat and a whoosh); number of memo cards (12, 24 or 36), friction (how long a flick glides), flick strength, chop length, how much speed shortens the chops, melody or natural pitch, pitch spread; build sensitivity, how full the meter must be to catch a drop, drop length in bars, pitch ramp during the build, hook rhythm (skip, four to the floor, garage stab, rolling); groove (house, garage, none), drift while PLAY runs, tempo, key and scale; levels; a full-screen white-label VJ view.",
+  "how": "The middle of the screen is a long list of memo cards, stamped like white-label records, each one a chop of one of your recordings (slots 1 to 3) with a date, a time and a place written on it. A red line runs across the list. Drag the list up or down, or flick it and let go: it keeps gliding and slows with friction (the mouse wheel and the Up and Down arrows flick it too). Every card whose middle crosses the red line plays its chop, pitched to its scale degree. The faster the list moves, the shorter the chops, so a hard flick becomes a stutter; fast scrolling also fills the BUILD meter on the right, ramps the chops up in pitch and swells a riser. Press on the list while it is moving and the list is caught: if the build meter is past the catch mark, the DROP lands, the full groove comes in and the memo you caught becomes the hook for the next bars. Click a card without moving to audition it. PLAY runs the groove and lets the list drift on its own. N writes a new journal (new cards), C catches, M switches between melody and natural pitch. Settings (G) hold the list, build and groove; the deck (D) holds your sounds with the S and E trim handles; F is the full-screen view.",
+  "play": "Flicking a list is the gesture everyone already uses to skim a phone archive, so it fits a method built on skimming your own recordings. Momentum turns it into a performance: the speed of your flick is the speed of the chops, a long hard scroll is a build, and catching the list is the moment of choice, the drop, when one memo out of hundreds becomes the hook.",
+  "fonts": "family=Special+Elite&family=Permanent+Marker",
+  "try": [
+   "Load two voice memos of your own (a friend talking, you humming, a message someone left you) into slots 1 and 2, and a field recording (rain, a station, a kitchen) into slot 3. Trim each with the S and E handles to the best few seconds. Press N for a new journal and flick slowly: each card is a different moment from your own recordings.",
+   "Choose natural pitch (M) and a short chop length, then flick hard and catch: a spoken sentence becomes a stuttering riser and then a hook over the garage groove. Try catching on different cards: every catch gives a different hook.",
+   "Load a short piano or guitar chord you recorded on your phone into slot 4 and your own kick, clap and hat into slots 5 to 7. Set the groove to house, the drift to slow and press PLAY: the list now skims itself while you only flick and catch for the builds and drops."
+  ],
+  "manifesto": {
+   "name": "Found-sound production: skimming the phone archive, catching a phrase, chopping and pitching it, and building to a euphoric drop over house and garage drums",
+   "short": "Skimming the phone archive",
+   "author": "Inspired by the working methods of contemporary found-audio dance producers who sample their own phone recordings",
+   "year": "2010s onwards",
+   "where": "UK and international dance music",
+   "ideas": [
+    "In our words: the phone is a diary and a crate at once. Years of voice memos, videos and field recordings sit in it, dated and placed, waiting to be heard again.",
+    "In our words: finding the sample is a performance in itself. Producers skim, scrub and audition quickly, and the moment of catching the right phrase is a creative choice, not admin.",
+    "In our words: a chop is a tiny slice of a recording, often pitched so that a spoken or sung phrase becomes a melody; shorter chops at speed turn into stutters and rolls.",
+    "In our words: the build raises tension by thinning the drums, rolling the snare, sweeping noise and pitching things up; the drop releases it with the full groove and the hook.",
+    "In our words: the emotional charge comes from real voices and real places, slightly worn and lo-fi, set against the clean, physical push of house and garage drums."
+   ],
+   "quotes": [],
+   "system": "The list holds 12, 24 or 36 cards. Each card points at one of the three memo slots, a start position inside that slot's trimmed region, a length in beats and a scale degree. The list position is measured in pixels; every frame the tool checks which card middles crossed the red line since the last frame and plays them. Speed is measured in pixels per second: the chop length is divided by one plus three times the normalised speed (times SPEED SHORTENS CHOPS), so fast scrolling stutters. Normalised speed above about a third fills the build meter (times BUILD SENSITIVITY); below it the meter drains. During the build the chops rise by up to the PITCH RAMP in semitones, a noise riser swells and the kick thins out with a snare roll. Pressing on a moving list catches it: if the meter is past the CATCH MARK the drop starts for DROP LENGTH bars, the transport starts if it was stopped, and the caught card's chop plays the HOOK RHYTHM over a four-chord loop (degrees one, six, four, five) with the full groove. PLAY also drifts the list slowly, so it skims itself.",
+   "dubious": "Real producers each work differently and do not usually perform by scrolling a list; the list is a playful way to make skimming and catching audible. The built-in sounds are synthesised stand-ins for real voice memos and field recordings."
+  },
+  "design": {
+   "name": "White-label pressing: the promotional or independent dance record sold in a plain white sleeve, with a blank label rubber-stamped with a title and catalogue number, a hand-written marker note and one colour of stamp ink",
+   "short": "White-label pressing",
+   "who": "Independent dance labels, pressing plants, record shops and DJs",
+   "era": "1980s onwards",
+   "hallmarks": [
+    "A blank white or off-white label and sleeve with no artwork; here the background is an off-white sleeve and every memo card is a plain white label.",
+    "Rubber-stamped titles and catalogue numbers in one ink colour, slightly crooked and unevenly inked; here card numbers, the red line and the BUILD and DROP marks are stamps that sit a little off square.",
+    "Hand-written marker notes on the label (a track name, a tempo, a side); here each card carries a hand-written date, time and place, and the big label on the left spins as the list moves."
+   ],
+   "works": [
+    "Search record-shop and collector archives for white-label promotional pressings of house and garage records from the 1990s",
+    "Look up the history of test pressings and promotional white labels in dance music",
+    "Search design archives for rubber-stamp and hand-lettered record labels"
+   ]
+  },
+  "no": "147",
+  "slug": "memo-scroll",
+  "file": "tools/147-memo-scroll.html"
+ },
+ {
+  "title": "Pruned Grammar",
+  "deep": true,
+  "category": "generative systems",
+  "date": "2026-12-16",
+  "interaction": "Pruning a growing plant with shears (snip branches): a plant grows inside a family-crest circle by a rewriting rule, one generation per season, and a walker reads it aloud branch by branch. Swipe across a branch like a pair of shears to cut it: you hear the snip, the cut twigs fall as a falling cascade of their notes, and from then on the music no longer has that phrase. Tap a branch to hear its note, tap the soil to water the plant (grow a generation now). You garden the piece rather than write it.",
+  "interaction_family": "Pruning with shears (snipping branches)",
+  "kicker": "GENERATIVE SYSTEMS · L-SYSTEMS: MUSIC THAT GROWS BY A RULE, GARDENED BY PRUNING",
+  "bpm": 66,
+  "idea": "An L-system is a tiny grammar: start with one symbol and rewrite every symbol at once, generation after generation, by a rule such as 'a stem grows a stem with a branch either side'. A few rules grow whole plants, and since the 1980s people have read these growing structures as music. Pruned Grammar grows a plant by such a rule inside a crest, reads it aloud as a slow ambient walk (each turn left raises the note, each turn right lowers it, each branch end is a breath), and leaves the composing to you as a gardener: you only prune, water and wait.",
+  "controls": "7 slots (branches, trunk and boughs, blossom at the tips, new buds, shears, falling petals and an air bed); the growth rule (fern, forked, weeping, reed, bush), branch angle, branch length, wildness, deepest generation, segment limit, how long a cut point sleeps before it buds again, growth every N bars and whether PLAY grows the plant; readers (one, two or three walkers), note length, rests at branch ends, pitch range, tempo, key and scale; symmetry of the crest (single, mirrored, three-fold); levels; a full-screen crest VJ view.",
+  "how": "A plant grows inside a crest circle. Its shape comes from a rewriting rule (shown at the bottom, such as X becomes F[+X][-X]): every season each tip is rewritten at once into a stem with new tips. Press PLAY and a walker reads the plant aloud the way the rule is written, branch by branch: each segment is one note, turning left raises the note and turning right lowers it, the trunk and boughs play slot 2, the branches slot 1, the blossom at the deepest tips slot 3, and a branch end is a short breath. Every few bars the plant grows a generation. To prune, swipe across a branch like a pair of shears: the snip sounds (slot 5), everything beyond the cut falls away as petals playing its notes (slot 6), and the walk no longer contains that phrase. The cut point sleeps for a few seasons and then buds again. Tap a branch to hear its note; tap the soil below the trunk (or press W) to water the plant and grow a generation now. Number keys 1 to 5 choose the rule, S changes the symmetry, X replants a seedling. Settings (G) hold growth and reading; the deck (D) holds your sounds with the S and E trim handles; F is the full-screen crest.",
+  "play": "Pruning is the gardener's way of composing: you do not place notes, you take away growth so that the shape you want can emerge, and the plant keeps growing whatever you do. A swipe of the shears is quick and physical, and you hear exactly what you removed as it falls. It fits a generative method in which a simple rule makes far more than anyone could write, and the human role is to tend and edit rather than to design every part.",
+  "fonts": "family=Shippori+Mincho:wght@400;600;800",
+  "try": [
+   "Load a soft plucked sound of your own (a guitar harmonic, a kalimba, a plucked rubber band) into slot 1, the branches, and trim it with the S and E handles to a clean attack. Choose the forked rule and three-fold symmetry: the plant now walks through your pluck as a slowly growing melody.",
+   "Load a long hummed or bowed note into slot 2 (trunk and boughs) and a field recording of wind or traffic into slot 7 (the air bed), set readers to two and the tempo low. Let it run for ten minutes and only prune when it gets too busy: the piece rewards both listening and ignoring.",
+   "Record the sound of real secateurs or scissors into slot 5 and a few glass or bell taps into slot 6. Now each cut you make sounds like your own garden, and the falling petals play your bells at the pitches of the branches you removed."
+  ],
+  "manifesto": {
+   "name": "L-systems as a generative music method: a small rewriting grammar grows a branching structure that is read as music and tended rather than composed",
+   "short": "L-systems and pruning",
+   "author": "Inspired by L-systems, introduced by the botanist Aristid Lindenmayer in 1968, and by later work that reads L-systems as musical scores",
+   "year": "1968 (L-systems); 1986 onwards (L-systems read as music)",
+   "where": "Theoretical biology, computer graphics and generative music",
+   "ideas": [
+    "In our words: an L-system starts from one symbol (the axiom) and rewrites every symbol at the same time, generation after generation, using a short set of rules.",
+    "In our words: with symbols that mean 'draw forward', 'turn left', 'turn right', 'remember this point' and 'go back to it', a rule of a few characters grows convincing ferns, weeds and trees.",
+    "In our words: because the growth is parallel and recursive, a tiny change to the rule or to the angle changes the whole plant, which is what makes it a good generative system: small instructions, large unpredictable results.",
+    "In our words: read as music, the turtle's path becomes a melody (turns are pitch steps, forward moves are notes, brackets are phrases and breaths), so the shape of the plant and the shape of the music are the same thing.",
+    "In our words: generative composers often describe their role as gardening rather than architecture: setting up a system, letting it grow, and shaping it by tending, pruning and choosing, instead of designing every note."
+   ],
+   "quotes": [],
+   "system": "The plant is a tree of segments. Each season (every N bars while PLAY runs, or when you water it) every tip that is not asleep and is shallower than the DEEPEST GENERATION is rewritten by the rule: fern (X to F[+X]F[-X]+X), forked (X to F[+X][-X]), weeping (X to F[-X]+X), reed (X to F[+X]X) or bush (X to F[+X][-X][X]). Branch angle and length scale the turns and stems, wildness adds random bends and missing branches, and growth stops at the segment limit. The plant is read depth first, exactly in the order the bracketed rule string is written. Each segment carries a scale degree: a turn to the left adds one or two degrees, a turn to the right takes them away, straight on adds one; degrees fold into the PITCH RANGE. Depth chooses the voice: trunk and boughs (generations 0 and 1) on slot 2, branches on slot 1, the deepest tips on slot 3 as blossom, new buds on slot 4. With two or three readers, the extra walkers start part of the way through the walk an octave higher. A swipe that crosses a segment removes it and everything beyond it: slot 5 plays the snip, slot 6 plays up to ten of the removed notes as falling petals, and the cut point sleeps for the chosen number of seasons. Slot 7 is a long air bed under everything while PLAY runs.",
+   "dubious": "The rules here are simplified to rewrite only the tips, which gives the same plants as the classic bracketed rules for these shapes. The mapping from turns to pitches is one of many possible readings, chosen for this tool."
+  },
+  "design": {
+   "name": "Kamon, Japanese family crests: plants, objects and patterns stylised into flat, symmetrical emblems, usually inside a circle, in one colour on a plain ground, constructed with compass and ruler",
+   "short": "Japanese family crests (kamon)",
+   "who": "Crest designers and craftspeople of Japan, recorded in crest pattern books",
+   "era": "from the 12th century; standardised in the Edo period (1603 to 1868)",
+   "hallmarks": [
+    "A single emblem in flat black (or one colour) on a plain ground, enclosed by a thin or doubled circle; here the plant grows in black inside a doubled ring on pale paper.",
+    "Strict symmetry, often mirrored or turned in three or more equal parts; here the symmetry setting mirrors the plant or repeats it three times around the centre.",
+    "Plants simplified into clean lines and small solid shapes, with one accent such as a red seal; here branches become ink strokes of decreasing weight, blossoms small five-petal marks and the tool number a vermilion seal."
+   ],
+   "works": [
+    "Look up crest pattern books (mon-cho) from the Edo period in museum and library collections",
+    "Search museum collections for formal kimono decorated with family crests",
+    "Look up compass-and-ruler construction drawings for crest designs"
+   ]
+  },
+  "no": "148",
+  "slug": "pruned-grammar",
+  "file": "tools/148-pruned-grammar.html"
+ },
+ {
+  "title": "Organum Beams",
+  "deep": true,
+  "category": "music theory",
+  "date": "2026-12-16",
+  "interaction": "Breaking beams of light (a light harp): shafts of light fall from a row of arched windows in a gold mosaic apse, one beam for each note of the mode. Click once into the light, then sweep your hand (the pointer, no need to keep pressing) through the beams to break them: each broken beam sings the chant note, and a second, coloured beam lights up a fourth or fifth below as the organal voice that moves in parallel with it. Near the bottom of the range the organal beam stops at the boundary note and holds still while the chant moves (oblique motion), and when you return to the final it meets the chant in unison. PLAY brings in a cantor who sings a chant through the beams.",
+  "interaction_family": "Breaking beams of light (light harp)",
+  "kicker": "MUSIC THEORY · PARALLEL ORGANUM (NINTH CENTURY): A CHANT AND ITS SHADOW A FOURTH OR FIFTH BELOW",
+  "bpm": 60,
+  "idea": "Two ninth-century teaching books, Musica enchiriadis and Scolica enchiriadis, give the earliest written instructions for singing in parts: a chant (the principal voice) is doubled by a second voice (the organal voice) a fourth or a fifth below, moving in parallel, and either voice can be doubled at the octave. In the fourth-based kind, the organal voice is not allowed below a boundary note, so it waits there while the chant moves and then meets the chant at the end of the phrase. Organum Beams makes the chant a beam of light that you break with your hand; the organal voice is its parallel beam, and you can see and hear exactly when it runs parallel, when it holds and when it meets the chant.",
+  "controls": "6 slots (principal voice, organal voice, upper octave doubling, lower octave doubling, a held drone on the final, a bell at the end of a phrase); organum type (strict at the fifth, strict at the fourth, fourth with a boundary note, composite with octave doublings), the boundary note, meeting in unison at the final, mode (final on D, E, F or G), B flat, number of beams, note sustain and how fast a sweep must be to sound; the cantor (PLAY sings the chant), note length, length of the phrase-end note, a new chant and writing your own chant by breaking beams; drone on the final; tempo; levels; a full-screen mosaic VJ view.",
+  "how": "Shafts of light fall from a row of arched windows into a gold mosaic apse: each beam is one note of the mode, low on the left and high on the right, and the final (the home note of the mode) is marked. Click once into the light to wake the sound, then move the pointer across the beams (you do not need to keep pressing) and every beam you pass through breaks and sings the chant note (slot 1); at the same moment a coloured parallel beam lights up a fourth or fifth below for the organal voice (slot 2). With the fourth-and-boundary type, the organal beam will not go below the boundary note: when the chant goes low, the organal voice stays on the boundary while the chant moves (oblique motion), and when you come back to the final after holding, the two voices meet on the same note. Composite organum adds the octave doublings (slots 3 and 4). Sweep fast for loud, slow for soft. PLAY brings in the cantor, who sings a chant through the beams with the organum added, and a drone on the final (slot 5) and a bell at each phrase end (slot 6). N writes a new chant; K starts writing your own (every beam you break is added; K again to finish). O cycles the organum type, M the mode. Settings (G) hold the organum, the mode and the cantor; the deck (D) holds your sounds with the S and E trim handles; F is the full-screen mosaic.",
+  "play": "A light harp makes parallel motion visible: you break one beam and a second beam lights at a fixed distance below it, then moves with it as you sweep. Because the organal voice is drawn as light too, the treatise's rules become things you can see: the beams travel together, the lower one stops at the boundary and waits, and both arrive on the same beam at the end. Sweeping a hand through light also suits the building it belongs to: a stone church where light falls through windows and the voices hang in the reverberation.",
+  "fonts": "family=Cinzel:wght@400;700&family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500",
+  "try": [
+   "Record yourself singing one long steady 'ah' on a comfortable low note and load it into slot 1 (principal voice), then sing another 'oh' and load it into slot 2 (organal voice). Trim each with the S and E handles to the steady part. Now every beam you break sings the chant and its organum in your own voice.",
+   "Load a drone of your own (a hummed note, a harmonium, a fridge hum pitched to D) into slot 5 and turn on the drone. Press PLAY and let the cantor sing while you add composite organum: four voices of you over a held final.",
+   "Press K and write your own chant by breaking beams (start and end on the marked final), press K again, choose fourth with a boundary note and listen to where the organal voice holds and where it meets yours. Then load a bell or a glass tap into slot 6 to mark each phrase end."
+  ],
+  "manifesto": {
+   "name": "Parallel organum as taught in the ninth-century treatises Musica enchiriadis and Scolica enchiriadis: a chant doubled by an organal voice a fourth or fifth below, with octave doublings and a boundary note for the organal voice",
+   "short": "Parallel organum",
+   "author": "Inspired by the anonymous ninth-century treatises Musica enchiriadis and Scolica enchiriadis",
+   "year": "c. 850 to 900",
+   "where": "Carolingian Europe (probably northern France or western Germany)",
+   "ideas": [
+    "In our words: organum is the earliest written description of singing a chant in more than one part: a principal voice sings the chant and an organal voice accompanies it.",
+    "In our words: in simple parallel organum the organal voice sings the same melody a fifth or a fourth below, so the two move in parallel like a melody and its shadow; either voice may also be doubled at the octave, giving three or four voices (composite organum).",
+    "In our words: in the fourth-based kind, a boundary note is set below which the organal voice may not go; when the chant dips low, the organal voice stays on the boundary while the chant moves, which is called oblique motion.",
+    "In our words: at the end of a phrase the voices come together on the same note (the meeting, often called the occursus), so the phrase closes on a unison.",
+    "In our words: the treatises used their own system of signs for pitches and their own scale built from repeating groups of four notes; the sound they describe is made for resonant churches, where the parallel voices blend into one rich line."
+   ],
+   "quotes": [],
+   "system": "Beams are the notes of the mode as white notes (with an optional B flat), from three steps below the final to seven steps above it. Breaking a beam plays the principal voice at that pitch. The organal voice is computed from it: STRICT AT THE FIFTH is seven semitones below; STRICT AT THE FOURTH is five semitones below; FOURTH WITH A BOUNDARY is five semitones below but never lower than the BOUNDARY NOTE (it holds the boundary instead), and if MEET AT THE FINAL is on and the organal voice was holding, arriving on the final brings it up to the unison; COMPOSITE is a fifth below plus the principal an octave lower and the organal an octave higher. A beam sounds when the pointer passes through it faster than the SWEEP THRESHOLD; the speed sets the loudness. The cantor walks the chant one note per NOTE LENGTH, holds the last note of each phrase for the PHRASE END length, and rings the bell there. N makes a new chant: a mostly stepwise line that starts on the final, rises to a reciting note and falls back to the final. The drone holds the final while PLAY runs.",
+   "dubious": "The treatises use a scale built from repeating tetrachords (groups of four notes) that differs from the modern white-note scale, so some of their intervals and boundary notes are not the same as here. The chants the cantor sings are made up for this tool and are not historical chants."
+  },
+  "design": {
+   "name": "Byzantine gold-ground mosaic: walls and apses covered in small glass and gold tesserae set at slight angles so they glitter, with flat frontal compositions, deep blue and gold, jewelled border bands and arched frames",
+   "short": "Byzantine gold-ground mosaic",
+   "who": "Mosaicists of the Byzantine world and of churches in Italy decorated in the same tradition",
+   "era": "6th to 12th centuries",
+   "hallmarks": [
+    "A shimmering gold ground made of thousands of small tesserae, each set at a slightly different angle so the light catches unevenly; here the wall is drawn tile by tile in uneven golds and glitters with the sound in the VJ view.",
+    "Deep blue bands and round-arched frames; here the windows the beams fall from sit in a blue band of round arches at the top of the apse.",
+    "Jewelled border bands and flat, frontal, symmetrical layout with little depth; here a border of red and green jewels runs along the floor, and the beams stand in a strict, evenly spaced row."
+   ],
+   "works": [
+    "Look up the sixth-century apse and wall mosaics of churches in Ravenna, Italy",
+    "Look up gold-ground mosaics in Byzantine churches of Constantinople (Istanbul) and Thessaloniki",
+    "Search for how smalti and gold-leaf tesserae are made and set at angles"
+   ]
+  },
+  "no": "149",
+  "slug": "organum-beams",
+  "file": "tools/149-organum-beams.html"
+ },
+ {
+  "title": "Cave Shadows",
+  "deep": true,
+  "category": "nature/philosophy",
+  "date": "2026-12-16",
+  "interaction": "Moving a lamp to cast shadows (shadow play), with an optional webcam silhouette: six objects stand on a low wall behind you and a fire burns further back; their shadows fall on the cave wall in front of you, and only the shadows make sound. Drag the fire left and right and the shadows slide and spread, which changes the rhythm; drag it nearer or further and they grow, shrink and climb the wall, which changes their pitch and loudness. The flicker of the fire sweeps the wall and plays each shadow as it passes. Turn round (T) to hear the objects themselves, clear and true, instead of their muffled, echoing shadows. If you allow the camera, your own silhouette joins the shadows on the wall; it is read in the browser and never recorded or sent anywhere.",
+  "interaction_family": "Moving a lamp to cast shadows",
+  "kicker": "NATURE AND PHILOSOPHY · THE ALLEGORY OF THE CAVE: HEARING ONLY THE SHADOWS",
+  "bpm": 84,
+  "idea": "In the allegory of the cave, from the Republic (about 375 BCE), prisoners chained since birth face a cave wall. Behind them a fire burns, and between the fire and their backs people carry objects along a low wall. The prisoners see only the shadows on the wall and hear only echoes, and they take these for reality. One prisoner is freed, turns round, sees the fire and the objects, and later climbs out into the sunlight. Cave Shadows turns this into an instrument: the objects are your sounds, the fire is a lamp you move, and what you hear is their shadows on the wall, muffled and echoing, until you turn round and hear the objects themselves.",
+  "controls": "8 slots (six objects: a jug, a bird, a horse, a tree, a figure and a wheel; your camera shadow; the fire); scan length (how often the flicker sweeps the wall), wall rows (how many scale degrees the wall holds), shadow spread, notes while the lamp moves, shadow muffling and cave echo, turning round; camera sensitivity and a fresh background; tempo, key and scale; levels; a full-screen black-figure VJ view.",
+  "how": "The top of the screen is the cave wall; below the meander border, behind you, six objects stand on a low wall and a fire burns further back. Each object is one sample slot. Drag the fire: left and right moves and spreads the shadows along the wall, nearer to the objects makes the shadows bigger and further away makes them smaller, and higher or lower moves them up and down the wall. Only the shadows sound: the higher a shadow's top reaches on the wall, the higher its note, and the bigger it is, the louder. While you drag the fire, every shadow that changes row on the wall plays its new note. PLAY lets the fire flicker: a bright sweep crosses the wall and plays each shadow as it passes, so the shadows' positions are the rhythm. Drag an object along the low wall to move its shadow, and click a shadow on the wall to hear it. Press T (or click TURN ROUND) to hear the objects themselves: clear, dry, at their own pitches. USE CAMERA (optional) adds your own silhouette as shadows on the wall, read only in this browser. Arrow keys move the fire, Enter sounds every shadow at once, B takes a fresh camera background. Settings (G) hold the wall, the fire and the camera; the deck (D) holds your sounds with the S and E trim handles; F is the full-screen view.",
+  "play": "Moving a light to cast shadows is exactly the situation in the allegory: what you hear is never the thing itself but its projection, and you control the projection, not the things. The gesture is simple and physical (anyone who has made shadow animals with a torch knows it), and it shows how one cause, the position of the fire, changes everything on the wall at once: size, height, spacing, and so pitch, loudness and rhythm. Turning round is the turn the freed prisoner makes, from shadows to things.",
+  "fonts": "family=Marcellus+SC&family=Alegreya:ital,wght@0,400;0,700;1,400",
+  "try": [
+   "Load six short sounds of your own, one per object (a cup tapped with a spoon for the jug, a whistle for the bird, a knock for the horse, a rustle for the tree, your voice for the figure, a bike bell for the wheel), and trim each with the S and E handles. Press PLAY and move the fire slowly: the same six sounds become a different melody and rhythm every time the shadows move.",
+   "Load a single sustained note (a sung 'ah', a bowed string) into all six objects and turn shadow muffling up: the wall becomes a choir of muffled echoes. Press T to turn round and hear the clear, unfiltered note, then turn back.",
+   "Allow the camera, stand back and move slowly: your silhouette is read as up to eight extra shadows playing slot 7. Load a sound of your own voice into slot 7, so that your own shadow sings with your own voice."
+  ],
+  "manifesto": {
+   "name": "The allegory of the cave (Republic, Book VII): prisoners who see only shadows of objects on a cave wall take them for reality, until one is freed, turns round and climbs out into the light",
+   "short": "The allegory of the cave",
+   "author": "Inspired by the allegory of the cave in Plato's Republic, Book VII",
+   "year": "about 375 BCE",
+   "where": "Athens",
+   "ideas": [
+    "In our words: the prisoners have faced the wall all their lives. A fire burns behind them, and between the fire and the prisoners, objects are carried along a low wall, so their shadows fall on the cave wall in front.",
+    "In our words: the prisoners see only shadows and hear only echoes bouncing off the wall, and they give names to the shadows as if they were the real things.",
+    "In our words: a prisoner who is freed and turns round is first dazzled and confused by the fire and the objects; seeing the source is painful before it is clarifying.",
+    "In our words: climbing out into daylight, the freed prisoner learns to see real things, and at last the sun itself, which the allegory uses as an image of the source of understanding.",
+    "In our words: the allegory asks how much of what we take as real is a projection shaped by a light we cannot see, and whether we would want to turn round if we could."
+   ],
+   "quotes": [],
+   "system": "Each object stands at a position along the low wall. Its shadow on the cave wall is a central projection from the fire: the horizontal distance from the fire to the object is stretched by a factor that grows as the fire comes nearer the objects (times SHADOW SPREAD), and the shadow's size grows with the same factor. The fire's depth behind the low wall sets how high the shadows fall on the cave wall. The wall is divided into WALL ROWS scale degrees from bottom to top; a shadow plays the degree of the row its top reaches, louder the bigger it is. In shadow mode the sound is low-pass filtered (SHADOW MUFFLING), given extra reverb (CAVE ECHO) and a little flicker in pitch; turned round, each object plays dry at its own fixed degree. While the fire is dragged, a shadow that changes row plays at once. While PLAY runs, the flicker sweeps the wall once every SCAN LENGTH beats and each shadow plays when the sweep reaches its centre. With the camera on, a small grey picture (64 by 48 pixels) is compared with a stored background in the browser; the changed pixels are your silhouette, divided into eight bands that the sweep plays on slot 7.",
+   "dubious": "The allegory is a philosophical image, not a description of real caves or of how shadows sound. The pitches, loudness and rhythms here are this tool's own mapping. Plato's text is ancient and public domain, but no translation is quoted here; every summary is in our own words."
+  },
+  "design": {
+   "name": "Black-figure pottery: Greek vase painting in which figures are painted in black slip on the orange clay, with details scratched through the black so the clay shows, added red and white, and bands of meander and palmette ornament",
+   "short": "Black-figure vase painting",
+   "who": "Potters and vase painters of Corinth and Athens",
+   "era": "7th to 5th centuries BCE",
+   "hallmarks": [
+    "Flat black silhouettes on warm orange clay, read by their outline; here the shadows on the cave wall are black figures on a terracotta ground.",
+    "Details incised through the black so thin lines of clay show; here each shadow carries fine scratched orange lines (an eye, a mane, spokes, leaves).",
+    "Bands of meander (Greek key) and palmette ornament dividing the surface into friezes, with touches of added red and white; here a meander band divides the wall from the space behind you, where the objects stand in reverse, orange on black, and the fire is added red and white."
+   ],
+   "works": [
+    "Look up Athenian black-figure amphorae of the sixth century BCE in museum collections",
+    "Search for Corinthian black-figure pottery and its animal friezes",
+    "Look up how incision and added colour were used in black-figure technique, and how the later red-figure technique reversed it"
+   ]
+  },
+  "no": "150",
+  "slug": "cave-shadows",
+  "file": "tools/150-cave-shadows.html"
+ },
+ {
+  "title": "Participation Labyrinth",
+  "deep": true,
+  "category": "art manifesto",
+  "date": "2026-12-16",
+  "interaction": "Tilting a marble labyrinth (lean the board, roll the balls), with optional device tilt: a labyrinth of four coloured rooms fills a teletext page, and marbles roll through it as you tilt the board. Press anywhere on the board and lean towards where you press (or use the arrow keys, or allow the tilt sensor on a phone or tablet): the marbles roll that way, and every wall they hit plays that room's sound, pitched by where it hits and loud as the impact. Light boxes play as the marbles roll over them, doorways between rooms change the chord, and with PLAY each marble also sings on the beat while the board slowly turns by itself, like a visitor walking round the work.",
+  "interaction_family": "Tilting a marble labyrinth",
+  "kicker": "ART MANIFESTO · GROUPE DE RECHERCHE D'ART VISUEL (GRAV), PARIS, 1960 TO 1968: THE VIEWER PLAYS THE WORK",
+  "bpm": 112,
+  "idea": "The Groupe de Recherche d'Art Visuel (GRAV) was a Paris collective of artists who, from 1960, signed their work together and published tracts such as 'Enough mystifications' (1961) and 'Stop art' (1965). They argued against the cult of the unique artist and the precious, untouchable art object, and for works that move, change and need the active participation of the viewer. Their Labyrinth (1963) led visitors through a sequence of rooms with moving light, unstable floors and things to push and walk through. Participation Labyrinth turns the visitor into the player: a labyrinth of rooms that you tilt, where the marbles do the walking and every collision is a sound.",
+  "controls": "8 slots (the marbles' pulse, the four rooms' walls, the light boxes, the doorway chord and the rolling hum); number of marbles (1 to 4), gravity (how strongly a tilt pulls), bounce, friction, whether the board levels itself when you let go, how open the labyrinth is (more or fewer walls), number of light boxes and how long they take to relight; PLAY: the board turning by itself and the marbles' pulse on the beat; tempo, key and scale; tilt sensor sensitivity; levels; a full-screen teletext VJ view.",
+  "how": "A labyrinth fills a teletext page: four rooms in red, green, yellow and cyan, with flashing yellow light boxes scattered through them, and white marbles. Press anywhere on the board and the board leans towards where you are pressing, so the marbles roll that way; let go and it slowly levels (or stays tilted, if you choose). The arrow keys tilt it too, and on a phone or tablet USE TILT (optional) lets you tilt the device itself. Every time a marble hits a wall it plays that room's slot (slots 2 to 5): the pitch comes from where along the wall it hits, the loudness from how hard. Rolling over a light box plays slot 6 and switches the box off until it relights. Rolling through a doorway into another room plays the doorway chord (slot 7) and changes the harmony for all the rooms. PLAY turns the board slowly by itself, as if a visitor were walking round it, and every marble sings on the beat (slot 1) at the pitch of the row it is in. The coloured bar at the bottom works like teletext Fastext buttons: red makes a new labyrinth, green adds a marble, yellow relights every light box, cyan levels the board (keys N, M, Y and L). Settings (G) hold the physics, the labyrinth and the transport; the deck (D) holds your sounds with the S and E trim handles; F is the full-screen view.",
+  "play": "Tilting a marble maze is participation in its plainest form: nothing happens until you act, but you do not control every detail, because the marbles have their own momentum and the walls decide where they go. That matches the group's idea of art as a situation that the visitor completes, with movement and instability built in, rather than a fixed object made by one author. Several marbles at once make the labyrinth a shared, unpredictable piece, and a phone's tilt sensor makes the whole body part of the gesture.",
+  "fonts": "family=VT323",
+  "try": [
+   "Load four short percussive sounds of your own into slots 2 to 5, one per room (a knock on a table, a pan lid, a glass, a key on a radiator), and trim each with the S and E handles. Tilt hard into a corner and back: each room now rattles with your own objects, pitched by where the marbles strike.",
+   "Load a sung or played note into slot 1 (the pulse) and a sustained chord into slot 7 (the doorway chord), add three marbles with the green button, set gravity low and press PLAY: the marbles drift through the rooms singing, and every doorway they pass changes the harmony.",
+   "Open the page on a phone or tablet, allow USE TILT and pass it round: everyone who holds it plays the work differently, which is the point. Record the result with REC and load it back into slot 7 as a new doorway chord."
+  ],
+  "manifesto": {
+   "name": "Groupe de Recherche d'Art Visuel (GRAV), Paris: 'Enough mystifications' (1961), the Labyrinth (1963), 'Stop art' (1965) and a day of participation in the street (1966)",
+   "short": "GRAV: the viewer plays the work",
+   "author": "Inspired by the Groupe de Recherche d'Art Visuel (GRAV), a Paris artists' collective active from 1960 to 1968",
+   "year": "1960 to 1968",
+   "where": "Paris",
+   "ideas": [
+    "In our words: the group wanted to end the myth of the unique artist of genius; members researched together, as a team, and often signed collectively.",
+    "In our words: they rejected the art object as a precious, untouchable thing for collectors, and wanted works that are unstable, moving and changing, made with light, motion and simple industrial materials.",
+    "In our words: the viewer should stop being a passive spectator and become a participant, who moves, touches, pushes and walks through the work, and so completes it.",
+    "In our words: their Labyrinth was a route through rooms, each a different situation of moving light, changing images and unstable surfaces, which visitors experienced with their bodies rather than only their eyes.",
+    "In our words: they took participation out of the gallery and into the street, offering passers-by objects and situations to play with for a day."
+   ],
+   "quotes": [],
+   "system": "The labyrinth is a grid of 19 by 9 cells generated by a random depth-first walk (so every cell can be reached) with extra walls removed according to HOW OPEN; the four quadrants are the four rooms. Each marble has a position, a velocity and a radius; every frame the tilt (from the pointer, the arrow keys, the device sensor or, with PLAY, a slow circular turn) accelerates it by GRAVITY, friction slows it, and movement is checked cell by cell in small sub-steps. A wall between the marble's cell and the next stops it and bounces it back (BOUNCE); the hit plays the room's slot at a scale degree taken from the row (for walls across the board) or the column (for walls along it), plus the current harmony, with loudness from the impact speed. Light boxes play slot 6 at their column's degree and relight after RELIGHT seconds. Crossing from one room into another plays the doorway chord and moves the harmony to that room's degree (one, four, five or six). With PLAY, every marble plays slot 1 on each beat (or half beat) at its row's degree. A rolling hum follows the marbles' total speed.",
+   "dubious": "The group made many kinds of work, and its tracts were written in French; everything here is our own summary, not a translation. Their Labyrinth did not contain a marble maze; the tilting board is this tool's way of making the visitor the player."
+  },
+  "design": {
+   "name": "Teletext (broadcast text pages, such as Ceefax and ORACLE in the UK): a 40 by 25 character page in eight colours on black, with block mosaic graphics, double-height headings, flashing text and the four coloured Fastext links along the bottom",
+   "short": "Teletext pages",
+   "who": "Broadcast engineers and teletext page editors and artists",
+   "era": "1974 to 2012 in the UK; a revival of teletext art since the 2010s",
+   "hallmarks": [
+    "A strict 40 by 25 character grid in eight colours (black, red, green, yellow, blue, magenta, cyan, white); here the whole page, including the labyrinth, is laid out on that grid with those colours only.",
+    "Chunky mosaic graphics built from two by three blocks per character, and flashing text; here the labyrinth walls are drawn in mosaic blocks and the light boxes flash.",
+    "A page header with the page number and a live clock, double-height headings on coloured bands and four coloured Fastext labels along the bottom; here they are all present, and the Fastext labels are working buttons."
+   ],
+   "works": [
+    "Look up archived Ceefax and ORACLE teletext pages from the 1980s and 1990s",
+    "Search for the history of the Fastext coloured-button system on teletext",
+    "Look up contemporary teletext art projects and festivals that make new pages on real teletext systems"
+   ]
+  },
+  "no": "151",
+  "slug": "participation-labyrinth",
+  "file": "tools/151-participation-labyrinth.html"
  }
 ]

@@ -1,0 +1,39 @@
+Manifesto Machines 147 to 151 tests, 16 December 2026, headless Chrome 1280x760
+
+== surface.js
+PASS {"file":"147-memo-scroll.html","playingBefore":false,"quiet":0,"gestures":[{"name":"drag the memo list up and flick it (release while moving)","rms":0.3317,"events":11,"extra":{"crossed":10,"build":0.14,"vel":284,"phase":"flow"}},{"name":"scroll hard with the mouse wheel to fill the build meter, then catch the moving list (catch mark set to 25%)","rms":0.2692,"events":321,"extra":{"buildBeforeCatch":1,"catches":1,"drops":1,"phase":"drop","hook":"the lift","playing":true}}],"hint":true,"wavBytes":294956,"errors":[]}
+PASS {"file":"148-pruned-grammar.html","playingBefore":false,"quiet":0,"gestures":[{"name":"swipe across a branch like shears to prune it","rms":0.1316,"events":8,"extra":{"snips":1,"cuts":7,"segments":22}},{"name":"tap a branch to hear it, then tap the soil to water the plant","rms":0.2701,"events":8,"extra":{"taps":1,"waters":1,"genBefore":4,"genAfter":5,"segments":40}}],"hint":true,"wavBytes":294956,"errors":[]}
+PASS {"file":"149-organum-beams.html","playingBefore":false,"quiet":0,"gestures":[{"name":"click into the light, then sweep the pointer across all the beams (no button held)","rms":0.3009,"events":50,"extra":{"breaks":25,"holds":11,"meets":2,"type":"boundary"}},{"name":"press K, write a chant by clicking beams, press K, then O for composite organum and the arrow keys","rms":0.2905,"events":24,"extra":{"chant":[3,3,4,5,5,4,4,3],"type":"composite","breaks":35}}],"hint":true,"wavBytes":278572,"errors":[]}
+PASS {"file":"150-cave-shadows.html","playingBefore":false,"quiet":0,"gestures":[{"name":"drag the fire left, right and nearer (pointer fallback; the camera cannot be granted headless)","rms":0.254,"events":25,"extra":{"dragPlays":18,"plays":18,"lamp":{"x":0.81,"y":0.16},"rows":[3,2,3,4,5,4]}},{"name":"press T to turn round, then click a shadow on the wall","rms":0.2677,"events":13,"extra":{"turns":2,"plays":31,"turned":false,"camera":false}}],"hint":true,"wavBytes":278572,"errors":[]}
+PASS {"file":"151-participation-labyrinth.html","playingBefore":false,"quiet":0,"gestures":[{"name":"press and hold on the board to the right, then low down (pointer fallback for the tilt sensor)","rms":0.2135,"events":8,"extra":{"hits":8,"lampHits":0,"doors":0,"tilt":{"x":-0.49,"y":0}}},{"name":"green Fastext button adds a marble, then the arrow keys tilt the board","rms":0.164,"events":8,"extra":{"marbles":3,"hits":14,"tilt":{"x":0.2,"y":0.3}}}],"hint":true,"wavBytes":294956,"errors":[]}
+
+== deep.js
+PASS {"file":"147-memo-scroll.html","deckOpen":true,"slots":8,"aifSlot":true,"wavSlot":true,"reverse":true,"presetLoad":true,"factoryPresets":6,"exportOk":true,"importOk":true,"keySheet":true,"midiStatus":"MIDI was blocked: Permission to use Web MIDI API was not granted.","soakRms":0.3,"soakPeak":0.547,"quietFrames":3,"errors":[]}
+PASS {"file":"148-pruned-grammar.html","deckOpen":true,"slots":7,"aifSlot":true,"wavSlot":true,"reverse":true,"presetLoad":true,"factoryPresets":6,"exportOk":true,"importOk":true,"keySheet":true,"midiStatus":"MIDI was blocked: Permission to use Web MIDI API was not granted.","soakRms":0.295,"soakPeak":0.583,"quietFrames":0,"errors":[]}
+PASS {"file":"149-organum-beams.html","deckOpen":true,"slots":6,"aifSlot":true,"wavSlot":true,"reverse":true,"presetLoad":true,"factoryPresets":6,"exportOk":true,"importOk":true,"keySheet":true,"midiStatus":"MIDI was blocked: Permission to use Web MIDI API was not granted.","soakRms":0.299,"soakPeak":0.607,"quietFrames":0,"errors":[]}
+PASS {"file":"150-cave-shadows.html","deckOpen":true,"slots":8,"aifSlot":true,"wavSlot":true,"reverse":true,"presetLoad":true,"factoryPresets":6,"exportOk":true,"importOk":true,"keySheet":true,"midiStatus":"MIDI was blocked: Permission to use Web MIDI API was not granted.","soakRms":0.256,"soakPeak":0.608,"quietFrames":0,"errors":[]}
+PASS {"file":"151-participation-labyrinth.html","deckOpen":true,"slots":7,"aifSlot":true,"wavSlot":true,"reverse":true,"presetLoad":true,"factoryPresets":6,"exportOk":true,"importOk":true,"keySheet":true,"midiStatus":"MIDI was blocked: Permission to use Web MIDI API was not granted.","soakRms":0.257,"soakPeak":0.519,"quietFrames":0,"errors":[]}
+
+== handles.js
+PASS {"file":"147-memo-scroll.html","before":[0,1],"after":[0.25,0.7],"vj":true,"errs":[]}
+PASS {"file":"148-pruned-grammar.html","before":[0,1],"after":[0.25,0.7],"vj":true,"errs":[]}
+PASS {"file":"149-organum-beams.html","before":[0,1],"after":[0.25,0.7],"vj":true,"errs":[]}
+PASS {"file":"150-cave-shadows.html","before":[0,1],"after":[0.25,0.7],"vj":true,"errs":[]}
+PASS {"file":"151-participation-labyrinth.html","before":[0,1],"after":[0.25,0.7],"vj":true,"errs":[]}
+
+== run.js
+PASS {"file":"147-memo-scroll.html","rms":0.2309,"peak":0.489,"state":"running","afterRms":0.2447,"learn":true,"wavLoaded":true,"wavUsed":true,"wavRms":0.2848,"aifLoaded":true,"aifUsed":true,"aifRms":0.3111,"wav":229420,"errors":[]}
+PASS {"file":"148-pruned-grammar.html","rms":0.2993,"peak":0.585,"state":"running","afterRms":0.2627,"learn":true,"wavLoaded":true,"wavUsed":true,"wavRms":0.2675,"aifLoaded":true,"aifUsed":true,"aifRms":0.2791,"wav":229420,"errors":[]}
+PASS {"file":"149-organum-beams.html","rms":0.2708,"peak":0.601,"state":"running","afterRms":0.2532,"learn":true,"wavLoaded":true,"wavUsed":true,"wavRms":0.261,"aifLoaded":true,"aifUsed":true,"aifRms":0.2643,"wav":229420,"errors":[]}
+PASS {"file":"150-cave-shadows.html","rms":0.2535,"peak":0.593,"state":"running","afterRms":0.233,"learn":true,"wavLoaded":true,"wavUsed":true,"wavRms":0.2573,"aifLoaded":true,"aifUsed":true,"aifRms":0.2621,"wav":229420,"errors":[]}
+PASS {"file":"151-participation-labyrinth.html","rms":0.2098,"peak":0.474,"state":"running","afterRms":0.185,"learn":true,"wavLoaded":true,"wavUsed":true,"wavRms":0.2358,"aifLoaded":true,"aifUsed":true,"aifRms":0.2389,"wav":229420,"errors":[]}
+5/5 passed
+
+== folder loading (folder of a.wav, b.aif, c.wav and notes.txt; the text file is skipped)
+PASS 147-memo-scroll {"userSamples":3,"slotsWithUser":3,"names":["c.wav","a.wav","b.aif","","","","",""]} errors []
+PASS 148-pruned-grammar {"userSamples":3,"slotsWithUser":3,"names":["c.wav","a.wav","b.aif","","","",""]} errors []
+PASS 149-organum-beams {"userSamples":3,"slotsWithUser":3,"names":["c.wav","a.wav","b.aif","","",""]} errors []
+PASS 150-cave-shadows {"userSamples":3,"slotsWithUser":3,"names":["c.wav","a.wav","b.aif","","","","",""]} errors []
+PASS 151-participation-labyrinth {"userSamples":3,"slotsWithUser":3,"names":["c.wav","a.wav","b.aif","","","",""]} errors []
+
+Sensors: 150 camera silhouette and 151 device tilt were tested only through their pointer and keyboard fallbacks (no camera or motion sensor in headless Chrome). Web MIDI is blocked headless, as on earlier days.

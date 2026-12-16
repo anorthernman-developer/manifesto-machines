@@ -1,5 +1,38 @@
 # Devlog
 
+## 16 December 2026 · 147 to 151, five more instruments with their own ways to play: memo scroll, pruned grammar, organum beams, cave shadows, participation labyrinth
+
+**Feedback:** no comments on any GitHub feedback issue (#1 to #21) and no new notes in chat since the 11 December batch, so no feedback was received and no issue replies were needed. Direction still comes from the 27 October notes (joy, five a day, deeper, your own sounds), the 1 November note on 77 (keep the START and END trim handles) and the 30 November rule that every tool invents its own way to play.
+
+| # | Tool | Category | Source idea | Design homage | New way to play |
+|---|---|---|---|---|---|
+| 147 | Memo Scroll | found-sound production | Skimming the phone archive: catching a phrase from years of voice memos, chopping and pitching it and building to a drop over house and garage drums (2010s onwards) | White-label pressing (plain white sleeve, rubber-stamped label, marker handwriting, one stamp ink) | Flicking a scrolling list with momentum: flick the list of memo cards past the red line and every card that crosses plays a chop; faster flicks give shorter chops and fill the build meter; catch the list while it is moving and the drop lands with the caught memo as the hook |
+| 148 | Pruned Grammar | generative systems | L-systems (1968) read as music: a small rewriting grammar grows a plant that plays itself as a slow ambient walk | Japanese family crests (kamon): flat, symmetrical emblems in a circle, one colour on a plain ground | Pruning with shears: swipe across a branch to snip it (a snip and a fall of petals), tap a branch to hear it, tap the soil or press W to water and grow the next generation; the composing is gardening |
+| 149 | Organum Beams | music theory | Parallel organum in Musica enchiriadis and Scolica enchiriadis (c. 850 to 900): an organal voice a fourth or fifth below the chant, with octave doublings and a boundary note | Byzantine gold-ground mosaic (glittering tesserae, deep blue and gold, jewelled bands, arched frames) | Breaking beams of light like a light harp: click once into the light, then sweep the pointer through the beams; each chant note lights its organal beam below, which holds at the boundary and meets the chant at the end of the phrase; K lets you write a chant, PLAY lets a cantor sing it |
+| 150 | Cave Shadows | nature/philosophy | The allegory of the cave, Republic Book VII (about 375 BCE), paraphrased | Black-figure vase painting (black slip on orange clay, incised detail, meander bands) | Moving a lamp to cast shadows: drag the fire and the shadows of the objects grow, shrink and slide, and each shadow that moves plays its sound muffled and echoing; T turns round to hear the objects dry and true; an optional camera adds your own silhouette (local 64 by 48 difference, never recorded or uploaded) |
+| 151 | Participation Labyrinth | art manifesto | The Groupe de Recherche d'Art Visuel, Paris 1960 to 1968: the viewer takes part in the work (tracts of 1961 and 1965, the Labyrinth of 1963, a day in the street in 1966), paraphrased | Teletext pages (40 by 25 characters, eight colours, block graphics, double height, Fastext links) | Tilting a marble labyrinth: press and hold on the board to lean it that way (or use the arrow keys, or optional device tilt) and the marbles roll through red, green, yellow and cyan rooms; every wall hit is a note of that room's chord, lamps and doors add sounds; the Fastext buttons make a new maze, add a marble, switch the lights and level the board |
+
+All five keep the deck (D) with sample slots, pitch, gain, reverse, filter, pan, reverb and delay sends and the draggable **S and E trim handles** on each waveform, presets (localStorage plus JSON export and import, six factory presets in each tool), Web MIDI in, WAV recording, the limiter, keyboard shortcuts, a SETTINGS drawer (G) for the musical parameters, a VJ / big-screen view (F) and a LEARN panel with the source idea, the design homage, "How you play it" and three "try this" ideas for your own sounds. Each shows a one-line hint so a first-timer makes sound within ten seconds.
+
+**Sensors:** 150 has an optional camera silhouette and 151 has optional device tilt (with the iOS permission prompt). Both ask first, process locally and never record or upload. Neither can be granted in headless Chrome, so they were tested only through their fallbacks: dragging the fire in 150, and press-and-hold plus arrow keys in 151.
+
+**Tests (headless Chrome 1280x760, results in `test/results-147_148_149_150_151.txt`)**
+
+- `surface.js`: all five PASS with the transport stopped: 147 flick the list (10 crossings) and wheel-scroll then catch (drop lands); 148 swipe to prune (snips and cuts) and tap plus water (generation 4 to 5); 149 sweep through the beams (25 breaks, 11 holds at the boundary, 2 meetings) and write a chant with K; 150 drag the fire (18 shadow plays) and turn round with T; 151 press and hold to tilt (8 hits) and Fastext plus arrows. Each gesture made sound; REC saved a WAV; hints present; no console errors.
+- `deep.js`: all five PASS (WAV and AIFF into slots, reverse, presets save, load, export and import, key sheet, 10 s soak with peaks 0.52 to 0.61 and no clipping). Web MIDI is blocked by permission in headless Chrome, as on earlier days. `handles.js`: all five PASS (S and E dragged to 0.25 and 0.70; VJ toggles). `run.js`: 5/5 PASS (audio starts, LEARN opens, WAV and AIFF load and are played, WAV recording). New `folder.js`: a folder of two WAVs, an AIFF and a text file filled slots 1 to 3 in all five and skipped the text file.
+
+**Fixes found in testing and visual review**
+
+- 147: crossings of the red line were detected by rounding, so some cards were missed or doubled; they now use whole-card boundaries.
+- 148: the first plant was small and sparse; the root is longer and planting now grows four generations.
+- 149: the organal voice could never meet the chant at the boundary; the hold and meet rule is fixed. Hovering does not unlock audio in Chrome, so the hint asks for one click into the light first. The beams were hard to see on bright gold; the gold is darker and the beams and labels stronger.
+- 150: the MIDI help listed a control that did not exist; it now says CC 3 sets the tempo. The wall label overlapped SETTINGS and moved right.
+- 151: the header and Fastext labels overflowed the 40-column page; labels are shorter and characters are scaled to the teletext cell. The tilt and settings buttons were moved clear of the header.
+
+**Hub:** digitalplay-work reads this catalogue directly and was not touched.
+
+**Compliance:** tools are named after techniques and ideas; people and groups appear only in short "Inspired by" credits in LEARN and the ledger's author column (the GRAV credit names the group, no members); no quotes (everything is paraphrased); no copied scores, mosaics, vases, crests or teletext pages (all generated); open-licence fonts; no third-party images or audio; no trackers or cookies; no em dashes in the new files.
+
 ## 11 December 2026 · 142 to 146, five more instruments with their own ways to play: echo throw, aeolian harp, passacaglia dominoes, chambered spiral, capsule metabolism
 
 **Feedback:** no comments on any GitHub feedback issue (#1 to #20) and no new notes in chat since the 9 December batch, so no feedback was received and no issue replies were needed. Direction still comes from the 27 October notes (joy, five a day, deeper, your own sounds), the 1 November note on 77 (keep the START and END trim handles) and the 30 November rule that every tool invents its own way to play.
