@@ -1,5 +1,36 @@
 # Devlog
 
+## 18 December 2026 · 152 to 156, five more instruments with their own ways to play: rotary voicemail, candle pins, gear shift, fault slip, postal circuit
+
+**Feedback:** no new comments on any GitHub feedback issue (#1 to #22) and no new notes in chat since the 16 December batch, so no feedback was received and no issue replies were needed. Direction still comes from the 27 October notes (joy, five a day, deeper, your own sounds), the 1 November note on 77 (keep the START and END trim handles) and the 30 November rule that every tool invents its own way to play.
+
+| # | Tool | Category | Source idea | Design homage | New way to play |
+|---|---|---|---|---|---|
+| 152 | Rotary Voicemail | found-sound production | Telephone-line sampling, mechanical stutter chops and the filter-to-wide-stereo club drop (UK garage, house and found-audio production, 1990s onwards) | Mid-century Post Office and Yellow Pages telephone directory (warm newsprint buff, ink black, Post Office red, directory yellow, condensed grotesque headings, hairline column rules and boxed exchange codes) | Dialling a rotary telephone dial: drag any finger hole clockwise to the chrome stop and let go (or press 1 to 0) so the spring return fires pitched voice-memo chops and fills the build meter; click the bakelite handset (or press H) to lift it off the hook and snap from the 300 to 3400 Hz telephone band into a wide-stereo drop |
+| 153 | Candle Pins | generative systems | Ancient Chinese and medieval candle clocks paired with ambient studio-as-garden unequal polylooping and oblique prompt cards (6th century onwards and 1970s ambient practice) | Renaissance alchemical woodcut and engraved broadsheet (warm rag parchment, iron-gall ink, vermilion rubrication, burnished gold, cross-hatched shading, double-line borders and Roman numerals I to VI) | Lighting candles and pushing pins into wax: click or drag across wicks to light or snuff six beeswax tapers of unequal burn rates, click wax to push brass pins that drop into brass saucers as the flame melts past, sweep across flames to fan them (or use optional microphone blow) and click oblique prompt cards along the lower margin |
+| 154 | Gear Shift | music theory | Metric modulation and polyrhythmic gear ratios: shifting tempo seamlessly by reinterpreting a subdivision as the new main beat (20th-century rhythmic theory, 1940s onwards) | Slide-rule manual (ivory enamel surfaces, hairline logarithmic graduations, crimson cursor hairlines, brass ochre rules and slate blue callouts) | Meshing and cranking clockwork gears: drag or toggle toothed gears onto a central brass drive wheel so each tooth click plays its voice in polyrhythm, crank the wheel directly or click any meshed gear to shift into its ratio as the new pulse and modulate the tempo seamlessly |
+| 155 | Fault Slip | nature/philosophy | Elastic rebound theory (1910) and Omori's aftershock decay law (1894): tectonic strain, locked-fault rupture and power-law aftershock cascades | Bathymetric relief chart (mid-century ocean-floor physiographic map with deep abyssal indigo, continental shelf teal, mid-ocean ridge ochre, fault-line vermilion, contour cream, depth soundings and compass rose) | Shoving tectonic plates until faults slip: drag ocean-floor plates across the chart to build elastic strain against locked or creeping fault boundaries until the rock snaps, firing a mainshock rupture and a decaying power-law cascade of aftershocks |
+| 156 | Postal Circuit | art manifesto | Mail Art and the Eternal Network (1960s to 1970s): decentralised postal art, rubber stamps, artistamps and 'add and pass on' correspondence, paraphrased | Customs declaration waybill (international parcel-post DOUANE / CUSTOMS C 1 card: manila kraft card, customs green boxed tariff grid, perforated tear lines, rubber-stamp violet, vermilion franking and black wavy cancellation ink) | Inking and stamping rubber stamps onto a card: dip and press rubber stamps onto the waybill grid, sweep the wavy postmark cancellation bar across the card (or press PLAY) to read every stamp as music, and forward the card to the next city in the network so remote correspondents add their own marks |
+
+All five keep the deck (D) with sample slots, pitch, gain, reverse, filter, pan, reverb and delay sends and the draggable **S and E trim handles** on each waveform, presets (localStorage plus JSON export and import, six factory presets in each tool), Web MIDI in, WAV recording, the limiter, keyboard shortcuts, a SETTINGS drawer (G) for the musical parameters, a VJ / big-screen view (F) and a LEARN panel with the source idea, the design homage, "How you play it" and three "try this" ideas for your own sounds. Each shows a one-line hint so a first-timer makes sound within ten seconds.
+
+**Sensors:** 153 has an optional microphone-blow feature to fan the candle flames. It asks first, reads only local loudness in the browser and never records or uploads audio. Because microphone permission cannot be granted in headless Chrome, 153's blowing interaction was tested via its pointer-fanning fallback.
+
+**Tests (headless Chrome)**
+
+- All five instruments (152 to 156) passed `run.js`, `deep.js`, `handles.js`, `folder.js` and `surface.js` (25/25 passes, zero console errors, soak peaks 0.45 to 0.61 with no clipping; Web MIDI blocked by permission in headless Chrome as on earlier days).
+- After the visual spacing fixes below, 152 and 153 were rebuilt and re-verified on `run.js` and `surface.js` (2/2 passes on each, zero console errors, freshly captured thumbnails).
+
+**Fixes found in testing and visual review**
+
+- 153: added an opening PLAY chime and immediate pin-detach trigger so pressing PLAY produces deterministic audio right away rather than waiting for the first slow wax melt.
+- 152: moved `#hint` cleanly below the top masthead rule inside the middle column and nudged the dial slightly lower so `#hint` never overlaps the `POST OFFICE TELEPHONES` header or the column titles.
+- 153: shifted the top margin and `HOROLOGIUM CEREUM · SIX CANDLES OF UNEQUAL BURN` banner down by 20 px so `#hint` sits cleanly above it with clear parchment breathing room.
+
+**Hub:** digitalplay-work reads this catalogue directly and was not touched.
+
+**Compliance:** tools are named after techniques and ideas; people and movements appear only in short factual "Inspired by" credits in LEARN and the ledger's author column; no copyrighted quotes (everything is paraphrased); no copied directories, engravings, slide-rule manuals, bathymetric charts or customs forms (all generated); open-licence fonts; no third-party images or audio; no trackers or cookies; no em dashes or en dashes in the new files.
+
 ## 16 December 2026 · 147 to 151, five more instruments with their own ways to play: memo scroll, pruned grammar, organum beams, cave shadows, participation labyrinth
 
 **Feedback:** no comments on any GitHub feedback issue (#1 to #21) and no new notes in chat since the 11 December batch, so no feedback was received and no issue replies were needed. Direction still comes from the 27 October notes (joy, five a day, deeper, your own sounds), the 1 November note on 77 (keep the START and END trim handles) and the 30 November rule that every tool invents its own way to play.

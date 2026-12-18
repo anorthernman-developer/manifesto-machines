@@ -7624,5 +7624,287 @@
   "no": "151",
   "slug": "participation-labyrinth",
   "file": "tools/151-participation-labyrinth.html"
+ },
+ {
+  "title": "Rotary Voicemail",
+  "deep": true,
+  "category": "found-sound production",
+  "date": "2026-12-18",
+  "interaction": "Dialling a rotary telephone dial: drag any finger hole clockwise to the chrome finger stop and let go (or press keys 1 to 9 and 0). As the brass-rimmed wheel springs back mechanically, every return click fires a pitched vocal-chop stutter from your voice memos in time with the groove. Higher digits (6 to 0) spin longer runs, rise in pitch, swell a UK ringback riser and fill the LINE / BUILD gauge. Click the bakelite handset on its cradle (or press H) to lift it off the hook: ON HOOK filters the mix through a warm 300 to 3400 Hz telephone bandpass for tense build-ups; lifting to OFF HOOK snaps open to full wide-stereo euphoria with house or UK garage drums and minor-9th chords.",
+  "interaction_family": "Dialling a rotary telephone dial",
+  "kicker": "FOUND-SOUND PRODUCTION · VOICEMAIL & TELEPHONE-LINE SAMPLING: DIAL, BUILD, LIFT FOR THE DROP",
+  "bpm": 128,
+  "idea": "Voicemail messages and telephone recordings carry a fragile, intimate grain: band-limited between 300 and 3400 Hz, slightly saturated, and charged with the pause before someone speaks. In club music, producers slice those lo-fi phrases into stuttering hooks and hold them inside a narrow telephone filter until the drop snaps open into full wide-stereo drums and warm chords. Rotary Voicemail turns the rotary dial itself into the chopper and build-up machine: winding a digit sets the stutter length and tension, the spring return plays the chops, and lifting the handset off the cradle releases the drop.",
+  "controls": "8 slots (two voice memos, phone ambience, euphoric chord pad, kick, clap/snare, hi-hat and UK ringback/riser); spring return speed, chop length, pitch spread, phone-band warmth; build sensitivity, drop length in bars, auto-dial density while PLAY runs; groove (UK garage, house, two-step, none), tempo, key and scale; levels; a full-screen directory VJ view.",
+  "how": "The centre of the printed telephone directory holds a vintage rotary dial with ten numbered finger holes (1 to 9 and 0) and a chrome finger stop at four o'clock. Drag any finger hole clockwise to the stop and let go (or press keys 1 to 9 and 0, or click an exchange entry in the directory on the right). The dial springs back mechanically, and each return click fires a pitched vocal chop from slots 1 to 3. Higher digits create longer stutter runs, climb in pitch, swell a dual-tone ringback riser and fill the LINE / BUILD gauge on the left. Click the bakelite handset on the left (or press H) to switch between ON HOOK (warm 300 to 3400 Hz telephone band) and OFF HOOK (wide-stereo euphoria). Lifting the handset when the build gauge is past the mark triggers a full drop for several bars with the groove and chords. PLAY runs the house or garage groove and optionally dials periodic numbers on its own. Settings (G) hold the dial, build and groove; the deck (D) holds your sounds with the S and E trim handles; F is the full-screen view.",
+  "play": "A rotary dial already has tension and release built into its mechanism: you wind it clockwise against a spring, hold it against the metal stop, and let go so the governor clicks off a rhythm on the way back. Pairing that mechanical stutter with a handset hook switch turns the classic club filter-sweep and drop into two unmistakable physical gestures.",
+  "fonts": "family=Oswald:wght@500;700&family=IBM+Plex+Mono:wght@400;600",
+  "try": [
+   "Load two real voice memos or answerphone messages into slots 1 and 2, and a noisy street or train recording into slot 3. Trim each with the S and E handles to the most expressive phrases, keep the handset ON HOOK, and dial 8 or 0 to hear your voices stutter through the telephone band.",
+   "Lift the handset OFF HOOK (H) right as a long dial return finishes and the LINE / BUILD gauge crosses the red mark: the filter snaps wide open and your last dialled voice chop becomes the euphoric hook over the UK garage groove.",
+   "Load your own chord stab into slot 4 and favourite drum one-shots into slots 5 to 7. Switch the groove to house, raise auto-dial density slightly and press PLAY so the exchange dials itself while you work the handset hook."
+  ],
+  "manifesto": {
+   "name": "Found-sound production: telephone-line sampling, mechanical stutter chops and the filter-to-wide-stereo club drop",
+   "short": "Telephone-line sampling & the wide drop",
+   "author": "Inspired by UK garage, house and found-audio producers who sample voicemails and phone recordings",
+   "year": "1990s onwards",
+   "where": "UK and international club music",
+   "ideas": [
+    "In our words: a telephone line narrows every voice to roughly 300 to 3400 Hz, stripping away sub-bass and air so the emotional midrange sits right in front of the listener.",
+    "In our words: mechanical rotary dialling turns a single gesture into a metered burst of pulses, where larger numbers naturally produce longer rhythmic runs and greater anticipation.",
+    "In our words: holding a track inside a narrow band-limited filter builds physical longing for full-range bass and stereo width; snapping the filter open makes the drop feel twice as wide.",
+    "In our words: real spoken phrases, ringback tones and line crackle bring human vulnerability into the precision of house and UK garage drums.",
+    "In our words: switching between ON HOOK and OFF HOOK lets the performer move smoothly between intimate monologue and collective dancefloor release."
+   ],
+   "quotes": [],
+   "system": "The dial models ten finger holes arranged around a bakelite wheel with a mechanical finger stop at four o'clock. Winding a hole clockwise stores angular travel proportional to the digit (1 through 9, with 0 equal to 10 pulses). On release, a governed return spring unwinds the wheel at SPRING RETURN SPEED; each notch crossed fires a vocal chop from slots 1 to 3, stepping up in scale degree and raising the LINE / BUILD meter while swelling a UK dual-tone ringback riser (400 and 450 Hz). Audio routes through parallel telephone-band (320 to 3200 Hz bandpass plus soft saturation) and wide-stereo buses crossfaded by the handset hook state. Lifting the handset OFF HOOK when the build meter passes the threshold launches a timed drop in bars with the selected house, UK garage or two-step groove and a four-chord minor-9th progression.",
+   "dubious": "Real rotary exchanges used fixed ten-pulse-per-second relays rather than tempo-aware musical stutters, and the built-in voices are synthesised formant stand-ins until you load your own recordings."
+  },
+  "design": {
+   "name": "Mid-century Post Office and Yellow Pages telephone directory: warm newsprint buff, ink black, Post Office red, directory yellow, condensed grotesque headings, hairline column rules and boxed exchange codes",
+   "short": "Telephone directory",
+   "who": "Mid-century telephone directory printers and Post Office graphic designers",
+   "era": "1950s to 1970s",
+   "hallmarks": [
+    "Warm newsprint buff stock with hairline vertical column rules and boxed exchange codes; here the playing surface is laid out as a three-column Post Office exchange sheet.",
+    "Condensed grotesque headings paired with monospaced telephone numbers; here Oswald titles and IBM Plex Mono exchange listings frame the rotary dial.",
+    "Post Office red and directory yellow used sparingly for warnings, exchange badges and active call indicators against ink black."
+   ],
+   "works": [
+    "Search British Postal Museum and design archives for mid-century GPO and Post Office telephone directories",
+    "Look up classic rotary telephone dial typography and bakelite handset industrial design",
+    "Search typographic archives for mid-century Yellow Pages and European exchange directories"
+   ]
+  },
+  "no": "152",
+  "slug": "rotary-voicemail",
+  "file": "tools/152-rotary-voicemail.html"
+ },
+ {
+  "title": "Candle Pins",
+  "deep": true,
+  "category": "generative systems",
+  "date": "2026-12-18",
+  "interaction": "Lighting candles and pushing pins into wax: six tall beeswax candles of unequal widths and burn rates stand in engraved brass saucers beneath Roman numerals I to VI. Click any wick (or drag across wicks like lighting a match) to light or snuff a flame. Click anywhere on a candle's wax body to push a brass pin into the wax, or drag an existing pin up and down to choose when it will fall; right-click or drag off to remove it. As a lit candle melts past a pin, the pin detaches, falls under gravity and clinks into the brass saucer below, triggering that candle's ambient voice with long reverb and delay tails. Sweep quickly across the flames to fan them brighter and faster, click a saucer (or press R) to redip its wax, and click the three oblique prompt cards along the bottom margin (C to deal new ones) to gently reshape the garden.",
+  "interaction_family": "Lighting candles and pushing pins into wax",
+  "kicker": "GENERATIVE SYSTEMS · CANDLE CLOCKS & UNEQUAL BURN-RATE POLYLOOPING",
+  "bpm": 72,
+  "idea": "Ancient Chinese and medieval candle clocks measured time by embedding weighted pins or metal balls into tall wax tapers: as the flame melted past each pin, it dropped into a brass tray with a clear chime. Combined with the ambient idea of the studio as a self-tending garden of unequal loops and oblique prompt cards, six candles of different widths become six independent timekeepers. Pushing pins into the wax writes a slow, drifting polyrhythm that unfolds by gravity and heat.",
+  "controls": "8 slots (six ambient candle voices: glass bell, bowed fifth, tape drone, plucked harp, wooden chime and soft pad, plus match/fan whisper and brass saucer resonance); burn speed, unequal burn spread, auto-dip melted candles, keep pins when redipped, pin gravity; pointer fan sensitivity, optional microphone blow to fan flames, voice sustain; tempo, key and scale; levels; a full-screen alchemical engraving VJ view.",
+  "how": "Six beeswax candles (I to VI) stand in engraved brass saucers. Click a wick, or drag across several wicks like striking a match, to light or snuff them. Click anywhere on a candle's wax column to push a brass pin into it (you hear a pitched pin-tap straight away), or drag any pin up and down to change when it will drop and what pitch it will sing. Right-click a pin or drag it away from the candle to remove it. When PLAY runs, lit candles melt down at unequal rates: each pin the flame passes falls under gravity into the saucer below, sounding that candle's voice (slots 1 to 6) and a brass clink (slot 8). Sweep the pointer rapidly across lit flames to fan them brighter and faster (or enable microphone blow in Settings). Click any saucer (or press R) to dip fresh wax back to full height. Click any of the three oblique studio prompt cards at the bottom to transform the garden, or press C to deal three new cards. Settings (G) hold wax, flame and tuning; the deck (D) holds your sounds with the S and E trim handles; F is the full-screen view.",
+  "play": "Pushing pins into melting wax makes time tangible and unhurried: you do not programme a strict grid, you set small traps for gravity and watch six unequal flames drift in and out of phase. Lighting, snuffing, fanning and redipping turn generative ambient music into quiet physical tending.",
+  "fonts": "family=Cinzel:wght@500;700&family=EB+Garamond:ital,wght@0,400;0,600;1,400",
+  "try": [
+   "Load six contrasting sustained sounds of your own into slots 1 to 6 (a bowed glass, a hummed vowel, a distant bell, a guitar harmonic, a soft chime, a synth pad) and trim each with the S and E handles. Light all six candles, stagger three pins in each, and press PLAY to hear your samples bloom as unequal loops.",
+   "Load a striking match or soft breath into slot 7 and a real metal bowl or coin tap into slot 8. Sweep across the flames to fan them into a faster flurry of falling pins, then snuff half the candles to let the garden settle.",
+   "Keep AUTO-DIP on and click one of the oblique prompt cards at the bottom every couple of minutes (press C for fresh cards) to steer the piece without touching a single slider."
+  ],
+  "manifesto": {
+   "name": "Candle clocks and studio-as-garden generative systems: unequal burn rates, gravity-triggered chimes and oblique prompt cards",
+   "short": "Candle clocks & studio-as-garden polylooping",
+   "author": "Inspired by ancient Chinese and medieval candle clocks, ambient generative tape systems and oblique studio prompt traditions",
+   "year": "6th century onwards & 1970s ambient practice",
+   "where": "East Asia, medieval Europe and contemporary ambient studios",
+   "ideas": [
+    "In our words: a candle clock turns quiet material change into sound, marking time only when a weighted pin breaks free of the wax and strikes a resonant tray.",
+    "In our words: six candles of unequal widths burn at unequal speeds, so even simple pin placements drift continuously into new polymetric combinations without repeating.",
+    "In our words: tending a generative piece is closer to gardening than conducting; you light, snuff, fan, plant pins and step back to listen.",
+    "In our words: oblique prompt cards break habit by suggesting one small, unexpected shift rather than a complete redesign.",
+    "In our words: long reverb and delay tails let sparse acoustic drops overlap into shifting harmonic clouds."
+   ],
+   "quotes": [],
+   "system": "Six candles (I to VI) each have a wax height (0 to 1), an unequal burn-rate multiplier controlled by UNEQUAL BURN SPREAD, a lit state, a flame-fan energy value and an array of pins at normalised heights. While PLAY runs (or when fanned), each lit candle's wax melts down smoothly; whenever wax height crosses a pin's height, the pin detaches into a gravity simulation and falls to the brass saucer below. Impact triggers that candle's slot (slots 1 to 6) pitched to a scale degree mapped from the pin's original height, plus a soft brass saucer resonance (slot 8) and generous reverb/delay sends. When a candle reaches the stub and AUTO-DIP is enabled, its wax rebuilds smoothly to full height and re-arms its pins so the garden cycles indefinitely.",
+   "dubious": "Real beeswax candles melt over hours rather than seconds; here time is compressed so a full candle cycle unfolds over half a minute to two minutes of listening."
+  },
+  "design": {
+   "name": "Renaissance alchemical woodcut and engraved broadsheet: warm rag parchment, iron-gall ink, vermilion rubrication, burnished gold, cross-hatched shading, double-line woodcut borders and Roman numerals I to VI",
+   "short": "Alchemical woodcut",
+   "who": "Renaissance woodcut printers, engravers and natural-philosophy broadsheet makers",
+   "era": "16th and 17th centuries",
+   "hallmarks": [
+    "Warm rag parchment ground framed by a double-line woodcut border and corner rosettes; here the full canvas is engraved as an alchemical broadsheet plate.",
+    "Iron-gall ink linework with parallel cross-hatching for wax shadows and brass saucers, accented sparingly with vermilion rubrication and burnished gold.",
+    "Roman numerals I to VI in engraved serif capitals paired with italic garamond broadsheet cards along the lower margin."
+   ],
+   "works": [
+    "Search museum print collections for 16th-century alchemical woodcut emblems and horological broadsheets",
+    "Look up historical illustrations of medieval and Song-dynasty candle clocks with weighted pins",
+    "Search rare-book archives for Renaissance engraved borders and vermilion rubricated title pages"
+   ]
+  },
+  "no": "153",
+  "slug": "candle-pins",
+  "file": "tools/153-candle-pins.html"
+ },
+ {
+  "title": "Gear Shift",
+  "deep": true,
+  "category": "music theory",
+  "date": "2026-12-18",
+  "interaction": "Meshing and cranking clockwork gears: a precision horological gear-train plate sits on an engineering slide-rule page. Drag the brass crank handle on the central drive wheel in a circle (or press the Left and Right arrow keys) to hand-crank the train at any speed, even with PLAY stopped: every tooth passing a crimson escapement pallet fires that gear's voice. Drag any of the five outer gears inward along its machined slot to mesh it into the polyrhythm, or pull it outward to unmesh it. Click the crimson SHIFT clutch jewel on any meshed gear (or press keys 1 to 5) to perform a live metric modulation: that gear's subdivision becomes the new 1:1 master pulse, shifting the tempo by the exact tooth ratio while keeping the rhythm continuous.",
+  "interaction_family": "Meshing and cranking clockwork gears",
+  "kicker": "MUSIC THEORY · METRIC MODULATION: REINTERPRETING A SUBDIVISION AS THE NEW PULSE",
+  "bpm": 120,
+  "idea": "Metric modulation changes tempo seamlessly by reinterpreting a polyrhythmic subdivision, such as a triplet or a 3:2 cross-rhythm, as the new main beat. Gear Shift turns that mathematical pivot into a tactile horological machine: five toothed gears with distinct tooth counts mesh with a central brass drive wheel, turning polyrhythms into interlocking clockwork and tempo changes into physical gear shifts.",
+  "controls": "8 slots (drive pulse, five gear voices for marimba, brass ping, plucked bass, crisp rim and shimmer bell, a clutch shift chime and a mainspring tick); ratio set (classic 6/8/9/12/15, prime 5/7/8/11/12, dotted 4/6/8/12/16), swing, escapement accent, modulation clamp (minimum and maximum BPM); tempo, key and scale; levels; a full-screen slide-rule VJ view.",
+  "how": "The canvas is an ivory enamel slide-rule manual plate with a central brass drive wheel and five outer toothed gears on radial slots. Grab the brass crank handle and turn it in a circle (or press Left and Right arrows) to drive the train by hand: every quarter-turn of the drive wheel plays the drive pulse (slot 1), and every tooth of a meshed outer gear that passes its crimson escapement pallet plays that gear's slot (slots 2 to 6) pitched to the chosen key and scale. Drag an outer gear inward along its slot to mesh it with a mechanical click (slot 8), or drag it outward to park it. Click the crimson SHIFT clutch jewel on any meshed gear (or press 1 to 5) to modulate the tempo by the exact tooth ratio between the active reference gear and the chosen gear: the crimson slide-rule cursor at the top glides to the new BPM and the clutch chime (slot 7) rings. Press PLAY to wind the mainspring so the train turns automatically at the current modulated tempo. Press R to reset the tempo to 120 BPM, G for Settings, D for the Deck (with S and E trim handles) and F for the full-screen VJ view.",
+  "play": "Cranking a gear wheel makes tempo physical: you feel the density of a 3:2 or 5:4 ratio under your hand as teeth click past the escapement pallets. Sliding gears in and out of mesh lets you build polyrhythms by touch, and pressing a gear's clutch jewel turns an abstract rhythmic theory concept into a single decisive mechanical shift.",
+  "fonts": "family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@400;600",
+  "try": [
+   "Load a short drum hit or woodblock of your own into slot 1 (Drive Pulse) and five contrasting percussive or melodic one-shots into slots 2 to 6. Trim each tightly with the S and E handles, then crank the brass wheel by hand to feel how your own sounds interlock across 6, 8, 9, 12 and 15 teeth.",
+   "Switch the ratio set in Settings (G) to prime (5/7/8/11/12), press PLAY and mesh three gears at once. Click the crimson SHIFT jewel on the 7-tooth gear, then the 11-tooth gear, then back to 8: listen to the slide-rule cursor lock onto unfamiliar but mathematically connected tempos.",
+   "Load a resonant bell or chord stab into slot 7 (Clutch Shift Chime) and a mechanical switch or vinyl crackle into slot 8 (Mainspring Tick). Perform a live sequence of metric modulations with keys 1 to 5 while recording to WAV with REC."
+  ],
+  "manifesto": {
+   "name": "Metric modulation and polyrhythmic gear ratios: shifting tempo seamlessly by equating a subdivision with the new pulse",
+   "short": "Metric modulation",
+   "author": "Inspired by 20th-century rhythmic theory, metric modulation practice and polyrhythmic gear-train models",
+   "year": "1940s onwards",
+   "where": "International contemporary composition and rhythm theory",
+   "ideas": [
+    "In our words: tempo does not have to jump arbitrarily; any steady subdivision inside a bar can be reinterpreted as the new beat, creating an exact ratio shift such as 3:2, 4:3 or 5:4.",
+    "In our words: because the underlying subdivision stays continuous across the pivot, the ear hears the tempo change as a smooth change of perspective rather than a lurch.",
+    "In our words: polyrhythms behave like interlocked toothed wheels; a 6-tooth wheel and an 8-tooth wheel running on the same bar naturally trace a 3:4 cross-rhythm.",
+    "In our words: chaining modulations (for instance shifting 3:2 up, then 4:5 down, then 3:4 down) walks through a lattice of related tempos that can always return home by exact ratios.",
+    "In our words: accenting the index tooth of each wheel anchors the cycle so complex prime ratios like 5:7 or 7:11 remain groove-oriented and playable."
+   ],
+   "quotes": [],
+   "system": "The central drive wheel completes one revolution per 4-beat bar (driven by the mainspring when PLAY is on, or directly by dragging the crank handle and its flywheel momentum when hand-cranking). Each of the five outer gears carries a tooth count from the chosen ratio set (classic 6/8/9/12/15, prime 5/7/8/11/12 or dotted 4/6/8/12/16) and sits on a radial slide slot with a meshed and parked stop. While meshed, an outer gear turns counter to the drive wheel at one revolution per bar, firing its slot every time one of its teeth crosses its crimson escapement pallet (with optional swing offset on odd teeth and an escapement accent on tooth zero). Triggering a metric modulation on a gear multiplies the master BPM by that gear's tooth count divided by the previous reference tooth count, octave-halving or doubling if needed to stay within the modulation clamp, and sets that gear as the new reference pulse.",
+   "dubious": "In real mechanical clockwork, two directly meshing gears with identical tooth pitch always pass teeth at the same rate; here each outer wheel represents a ratio-coupled subdivision pinion so that tooth counts map directly to subdivisions per bar. The built-in voices are synthesised stand-ins for acoustic percussion and horological chimes."
+  },
+  "design": {
+   "name": "Slide-rule manual: mid-century engineering slide-rule scales and technical handbooks with ivory enamel surfaces, hairline logarithmic graduations, crimson cursor hairlines, brass ochre rules and slate blue callouts",
+   "short": "Slide-rule manual",
+   "who": "Mid-century instrument makers, engineering draughtsmen and technical handbook illustrators",
+   "era": "1940s to 1970s",
+   "hallmarks": [
+    "Ivory enamel ground with hairline black logarithmic tick marks and precision numbered graduations along the top rule.",
+    "A movable crimson cursor hairline with a framed glass readout that slides to the active tempo and ratio on every metric modulation.",
+    "Engraved brass ochre drive wheel, slate blue and enamel outer gears, machined radial slots and boxed technical ratio callouts."
+   ],
+   "works": [
+    "Search museum collections for mid-century duplex slide rules and their printed instruction manuals",
+    "Look up technical horology plates showing escapement pallets and clockwork gear trains",
+    "Search engineering graphic design archives for logarithmic nomograms and calibration scales"
+   ]
+  },
+  "no": "154",
+  "slug": "gear-shift",
+  "file": "tools/154-gear-shift.html"
+ },
+ {
+  "title": "Fault Slip",
+  "deep": true,
+  "category": "nature/philosophy",
+  "date": "2026-12-18",
+  "interaction": "Shoving tectonic plates until faults slip: four interlocking jagged tectonic plates float across an abyssal bathymetric relief chart with a live seismograph trace along the bottom edge. Grab any plate and shove or shear it into a neighbour (or press 1 to 4 or the arrow keys): friction holds the fault while elastic strain rises with vermilion tension lines, resonant sub-bass tremor and harmonic rock creaks. Once strain crosses the slip threshold, or when you release a hard shove, the fault slips in an earthquake: fast P-wave and shear S-wave rings expand across the ocean floor, sounding a deep sub-quake and slip chord followed by a decaying Omori-law cascade of aftershocks whose pitches follow fault depth and magnitude. Click any fault seam badge to toggle it between Locked (big slow quakes) and Creeping (gentle frequent micro-tremors).",
+  "interaction_family": "Shoving tectonic plates until faults slip",
+  "kicker": "NATURE & PHILOSOPHY · ELASTIC REBOUND & OMORI'S LAW: STRAIN, RUPTURE, AFTERSHOCK",
+  "bpm": 92,
+  "idea": "In 1910 Harry Fielding Reid proposed elastic rebound theory: tectonic plates grind past one another while friction locks the boundary, silently storing elastic strain until the rock suddenly snaps and rebounds. In 1894 Fusakichi Omori observed that the aftershocks following a major rupture decay by a clean power law, 1/(t + c)^p. Fault Slip turns geology into a tactile instrument: you shove ocean-floor plates, feel strain accumulate against locked or creeping faults, and play the resulting earthquakes and power-law aftershock cascades.",
+  "controls": "8 slots (deep sub-quake, mantle tremor, fault creak, primary slip chord, aftershock high, aftershock mid, trench bell and oceanic wash); convection speed, fault friction threshold, Omori decay exponent p, aftershock count, seismic resonance, depth-to-pitch range; tempo, key and scale; levels; a full-screen bathymetric VJ view.",
+  "how": "Four jagged tectonic plates (Abyssal NW, Ridge NE, Trench SW and Basin SE) meet along four glowing fault seams on a bathymetric ocean-floor chart. Grab any plate and drag it against a neighbour (or press keys 1 to 4 to shove a plate, or the arrow keys to shear the active plate): friction holds the seam while elastic strain builds, sounding a sub-bass mantle tremor (slot 2) and stress creaks (slot 3). When strain crosses the friction threshold, or when you release a hard shove, the fault ruptures: a deep sub-quake (slot 1), primary slip chord (slot 4) and oceanic wash (slot 8) erupt as P-wave and S-wave rings expand across the chart, followed by an Omori-law cascade of aftershocks (slots 5, 6 and 7) whose spacing stretches by 1/(t + c)^p and whose pitches map to fault depth and magnitude. Click any fault seam badge (or press L) to toggle between Locked (builds huge slow quakes) and Creeping (releases gentle frequent micro-tremors). Press R to rupture the highest-strain fault at once. Press PLAY to start slow mantle convection so plates drift and slip organically while you shove or lock seams live. Settings (G) hold geology, Omori decay, tempo and key; the deck (D) holds your eight slots with S and E trim handles; F is the full-screen VJ view.",
+  "play": "Shoving a heavy tectonic plate against a locked seam makes tension physical: nothing breaks at first, only a low tremor and creeping vermilion contour lines, until the friction threshold snaps and releases a whole cascade of aftershocks. Toggling seams between Locked and Creeping lets you sculpt the balance between rare monumental chords and steady micro-tremor textures.",
+  "fonts": "family=Libre+Baskerville:ital,wght@0,400;0,700&family=JetBrains+Mono:wght@400;600",
+  "try": [
+   "Load a deep drum impact or thunder recording into slot 1 (Deep Sub-Quake) and a sustained orchestral or synth chord into slot 4 (Primary Slip Chord). Trim both with S and E, lock all four seams and shove the Trench SW plate hard until it ruptures.",
+   "Load three contrasting short percussive or melodic pings (kalimba, glass, muted guitar) into slots 5, 6 and 7 (Aftershock High, Aftershock Mid, Trench Bell). Experiment with the Omori exponent p in Settings (G): low p produces long lingering aftershock storms, while high p snaps back into silence quickly.",
+   "Load an ocean recording or room tone into slot 8 (Oceanic Wash) and a creaking floorboard or bowed string into slot 3 (Fault Creak). Toggle two seams to Creeping and two to Locked, press PLAY and let mantle convection compose an evolving bathymetric soundscape."
+  ],
+  "manifesto": {
+   "name": "Plate tectonics, elastic rebound theory (1910) and Omori's aftershock decay law (1894)",
+   "short": "Elastic rebound & Omori's law",
+   "author": "Inspired by Harry Fielding Reid's elastic rebound theory (1910) and Fusakichi Omori's aftershock decay law (1894)",
+   "year": "1894 and 1910",
+   "where": "Tokyo and Baltimore",
+   "ideas": [
+    "In our words: earthquakes are not sudden bolts from nowhere; they are the rapid release of elastic strain slowly stored in bent rock on either side of a locked fault.",
+    "In our words: friction determines character: a locked fault stays quiet until a large rupture breaks loose, whereas a creeping fault slips frequently in small, gentle tremors.",
+    "In our words: when a fault slips, two families of seismic waves race outward: fast compressional P-waves arrive first, followed by slower, larger-amplitude shear S-waves.",
+    "In our words: aftershocks do not stop at once; by Omori's law their frequency decays smoothly as 1/(t + c)^p, creating a natural rhythmic decelerando after every rupture.",
+    "In our words: depth and magnitude shape the voice of a slip, from shallow high-frequency crust fractures to deep abyssal trench reverberations."
+   ],
+   "quotes": [],
+   "system": "Four tectonic plates occupy quadrants around a central bathymetric junction, joined by four jagged fault seams (North, East, South and West) at distinct ocean depths (-2,900m to -6,400m). Shoving a plate with the pointer, keys 1 to 4, arrow keys or PLAY's mantle convection adds shear and compressional strain to its two bordering faults. Rising strain modulates a filtered sub-bass tremor bus and triggers periodic fault creaks. When a seam's strain exceeds its slip threshold (full friction when Locked, or 28% of friction when Creeping), it slips: strain rebounds, P-wave and S-wave rings expand across the chart, the seismograph spikes, and an Omori-law scheduler queues N aftershocks whose arrival times follow the integral of 1/(t + c)^p scaled to the current tempo, pitching slots 5 to 7 by depth and magnitude in the selected key and scale.",
+   "dubious": "Real tectonic plates move centimetres per year and store strain across complex three-dimensional fault networks; here four plates are compressed into a playable tabletop basin so elastic rebound and Omori decay happen on musical timescales. The built-in sounds are synthesised stand-ins for seismic impacts, rock creaks and ocean washes."
+  },
+  "design": {
+   "name": "Bathymetric relief chart: mid-century ocean-floor physiographic map with deep abyssal indigo, continental shelf teal, mid-ocean ridge ochre, fault-line vermilion, contour cream, depth soundings and compass rose",
+   "short": "Bathymetric relief chart",
+   "who": "Oceanographic cartographers and hydrographic survey offices",
+   "era": "1950s to 1970s",
+   "hallmarks": [
+    "Deep abyssal indigo ocean basin layered with continental shelf teal plateaus, mid-ocean ridge ochre crests and fine contour cream isobaths.",
+    "Depth soundings in metres, latitude-longitude graticules and an engraved compass rose anchored in the upper right margin.",
+    "Glowing vermilion fault seams with stress-contour rings, expanding P/S seismic wavefronts and a live scrolling seismograph drum along the bottom border."
+   ],
+   "works": [
+    "Search oceanographic museum archives for mid-century physiographic diagrams of the Atlantic and Pacific ocean floors",
+    "Look up historical hydrographic bathymetric relief charts and isobath contour engraving",
+    "Search seismology archives for smoked-paper and ink-stylus seismograph drum recordings"
+   ]
+  },
+  "no": "155",
+  "slug": "fault-slip",
+  "file": "tools/155-fault-slip.html"
+ },
+ {
+  "title": "Postal Circuit",
+  "deep": true,
+  "category": "art manifesto",
+  "date": "2026-12-18",
+  "interaction": "Inking and stamping rubber stamps onto a card: pick one of six carved wooden rubber stamps from the rack above a manila customs declaration waybill, tap the violet or vermilion ink pad to charge it with ink, and press anywhere on the card to stamp it down. Every press stamps an immediate musical impression; drag slightly while pressing to tilt the stamp angle for stereo pan. Wet ink rings louder, brighter and longer, then dries across repeated stamps until you re-ink. A wavy postmark cancellation bar sweeps across the card left to right, playing every stamped impression in sequence (horizontal position sets the beat, height sets the scale pitch, wetness sets filter and level, angle sets pan). Press FORWARD to post the card to the next city in the Eternal Network, adding a city postmark, collaborator stamps, gentle ink ageing and a key shift.",
+  "interaction_family": "Inking and stamping rubber stamps onto a card",
+  "kicker": "ART MANIFESTO · MAIL ART AND THE ETERNAL NETWORK, 1960S TO 1970S: ADD AND PASS ON",
+  "bpm": 108,
+  "idea": "Mail Art and the Eternal Network grew across the 1960s and 1970s as a decentralised international movement that bypassed commercial galleries by sending artworks through the public postal system. Artists exchanged postcards, rubber-stamped envelopes, artistamps and collaborative 'add and pass on' sheets that gathered cancellations and marks as they travelled from city to city. Postal Circuit turns a customs declaration waybill into a shared musical score: you ink and stamp sounds onto the card, sweep a wavy postmark bar across it to read the stamps as music, and forward the card to the next city in the network so distant collaborators add their own marks.",
+  "controls": "8 slots (six stamp voices: marimba wood stamp, warm brass chord, dusty vinyl pluck, crisp parcel snare, glassy franking ping and deep bass stamp; plus postmark cancellation sweep and paper/ink pad tactile sound); bar length (1, 2 or 4 bars), ink drying rate, collaborator stamps on Forward, cancellation wave speed, swing, tempo, key and scale; levels; a full-screen customs waybill VJ view.",
+  "how": "Six carved wooden rubber stamps sit in a rack along the top of the sorting desk (slots 1 to 6, keys 1 to 6): Star, Air Wing, Customs Seal, Fragile, Paid and Return. Beside the manila DOUANE / CUSTOMS card sit two tin ink pads, Violet (warmer, with reverb) and Vermilion (brighter, with delay). Click an ink pad (or press I) to re-ink the active stamp; the INK LOAD gauge fills up and gradually dries with each stamp you press. Press anywhere on the customs tariff grid to stamp your mark and hear it immediately; drag slightly left or right while pressing to tilt the stamp angle and set its stereo pan. Press PLAY (or Space) or click CANCEL (key C) to sweep the wavy postmark cancellation bar from left to right across the card: horizontal position is the beat, vertical row is the scale note, ink wetness opens the filter and gain, and stamp angle pans the sound. Click FORWARD (key P) to post the card to the next city (London, Zurich, Tokyo, Buenos Aires, Montreal, Warsaw), stamping a city postmark, adding collaborator stamps, softly ageing the oldest ink and shifting the harmonic key. Click NEW CARD (key N) for a fresh blank waybill; Z undoes the last stamp. Settings (G) hold bar length, ink drying, collaborator density, wave speed, swing, tempo, key and scale; the deck (D) holds your sounds with the S and E trim handles; F is the full-screen view.",
+  "play": "Inking and stamping a physical card makes the Mail Art idea tangible: you feel the ink load, the pressure of the wooden handle and the gradual drying across repeated impressions. Forwarding the card round the Eternal Network turns a solo pattern into a living correspondence where each city leaves a postmark, adds a voice and shifts the harmony.",
+  "fonts": "family=Archivo+Black&family=Courier+Prime:wght@400;700",
+  "try": [
+   "Load six short sounds of your own into slots 1 to 6 (a wood knock, a vocal chord, a plucked guitar string, a brushed snare, a glass ping and a low drum), trim each with the S and E handles, then re-ink on Violet and stamp a sparse rhythm across the customs grid.",
+   "Stamp a full 2-bar phrase, then press FORWARD (P) three or four times while PLAY runs: watch the card travel from London through Zurich, Tokyo and Buenos Aires as each city adds collaborator stamps, ages the oldest ink and shifts the key.",
+   "Load a spoken greeting or field recording into slot 7 (Postmark cancellation sweep) and a crisp paper rustle into slot 8 (Paper and ink pad) so every pass of the cancellation bar and every re-inking press weaves your own postal texture into the music."
+  ],
+  "manifesto": {
+   "name": "Mail Art and the Eternal Network (1960s to 1970s): decentralised postal art, rubber stamps, artistamps and 'add and pass on' correspondence",
+   "short": "Mail Art: add and pass on",
+   "author": "Inspired by the international Mail Art movement and the Eternal Network of the 1960s and 1970s",
+   "year": "1960s to 1970s",
+   "where": "International postal network",
+   "summary": "An open, non-commercial correspondence network that used the public post, rubber stamps, artistamps and collaborative 'add and pass on' sheets to bypass galleries and link artists across borders.",
+   "ideas": [
+    "In our words: art does not need a gallery, a jury or a price tag; anyone with a stamp and an envelope can join the network.",
+    "In our words: the postal system itself is the medium, and every postmark, cancellation wave, customs label and crease picked up in transit becomes part of the work.",
+    "In our words: 'add and pass on' sheets invite each recipient to add their own rubber stamps, drawings or words before mailing the card on to the next city.",
+    "In our words: rubber stamps and artistamps turn everyday bureaucratic markings (PAID, FRAGILE, CUSTOMS, AIR MAIL) into playful, repeatable graphic instruments.",
+    "In our words: the Eternal Network is never finished; each forwarding adds a new layer while older marks gently fade into the background."
+   ],
+   "quotes": [],
+   "system": "The manila customs declaration card maps horizontal X across the tariff grid to beat position across 1, 2 or 4 bars, and vertical Y to scale degrees in the chosen key and scale (shifted by the current city's harmonic offset). Each stamp impression stores its stamp voice (slots 1 to 6), ink colour (Violet adds warm reverb send; Vermilion adds rhythmic delay send), ink wetness (scaling gain, lowpass filter cutoff and note length), tilt angle (stereo pan) and age. Each press reduces the stamp's ink wetness by the drying rate until you re-ink on either ink pad. When PLAY runs, a 16th-note clock advances the wavy postmark cancellation bar across the card with optional swing and wave speed, firing every stamp whose X position falls in the current step and pulsing slot 7 at the start of each sweep. Clicking CANCEL triggers a one-shot sweep even with PLAY stopped. FORWARD advances to the next city in the six-city circuit, stamps a circular postmark, ages existing impressions, adds collaborator stamps and transposes the harmony.",
+   "dubious": "Mail Art had no single manifesto text or central committee; it was a loose, international practice shared through correspondence, zines and open calls. Everything here is our own paraphrase and musical reading of those postal habits."
+  },
+  "design": {
+   "name": "Customs declaration waybill (international parcel-post DOUANE / CUSTOMS C 1 card): manila kraft card, customs green boxed tariff grid, perforated tear lines, rubber-stamp violet, vermilion franking and black wavy cancellation ink",
+   "short": "Customs declaration waybill",
+   "credit": "Inspired by mid-century international parcel-post customs declaration cards (DOUANE / CUSTOMS C 1) and rubber-stamped postal stationery",
+   "who": "Universal Postal Union stationery designers and mid-century postal printers",
+   "era": "1950s to 1980s international parcel post",
+   "hallmarks": [
+    "Manila kraft card (#ede2c6) framed by customs green (#1c5e3a) rules, a boxed tariff grid, perforated tear margins and a bold 'DOUANE / CUSTOMS' C 1 header.",
+    "High-contrast bureaucratic rubber-stamp colours: rubber-stamp violet (#512b7c), vermilion franking red (#c9362b) and dense black cancellation ink (#1c1b19).",
+    "Strong grotesque headings paired with monospaced typewriter tariff entries, circular city date-stamps and five-line wavy postal cancellation bars."
+   ],
+   "works": [
+    "Look up mid-century Universal Postal Union C 1 green and manila customs declaration labels",
+    "Search for 1960s and 1970s Mail Art postcards, artistamps and rubber-stamp archives",
+    "Look up international airmail waybills and parcel-post cancellation marks from the 1960s"
+   ]
+  },
+  "no": "156",
+  "slug": "postal-circuit",
+  "file": "tools/156-postal-circuit.html"
  }
 ]
