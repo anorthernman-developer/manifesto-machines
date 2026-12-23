@@ -1,6 +1,92 @@
 // Per-tool simulated gestures for surface.js. Each returns a promise; coordinates come from the tool's own geometry.
 const box = async (page) => page.evaluate(() => { const r = document.querySelector('#cv').getBoundingClientRect(); return { x: r.left, y: r.top, w: r.width, h: r.height }; });
 module.exports = {
+  '157': [
+    ['click and drag across the Edmondson railway ticket strips to punch rhythmic gate holes', async (page) => {
+      const b = await box(page);
+      const g = await page.evaluate(() => ({ x0: G.gridX + G.cellW * 1.5, y0: G.gridY + G.rowH * 0.5, x1: G.gridX + G.cellW * 6.5, y1: G.gridY + G.rowH * 2.5 }));
+      const before = await page.evaluate(() => punchesTotal);
+      await page.mouse.move(b.x + g.x0, b.y + g.y0); await page.mouse.down();
+      for (let k = 1; k <= 8; k++) { await page.mouse.move(b.x + g.x0 + (g.x1 - g.x0) * k / 8, b.y + g.y0 + (g.y1 - g.y0) * k / 8); await page.waitForTimeout(20); }
+      await page.mouse.up(); await page.waitForTimeout(450);
+      return page.evaluate((before) => ({ punched: punchesTotal - before, holes: holes.length, build: +build.toFixed(2) }), before);
+    }],
+    ['click the Station Barrier stamp to toggle concourse filter to wide drop, then press 2 to punch strip 2', async (page) => {
+      const b = await box(page);
+      const h0 = await page.evaluate(() => barrier);
+      const sb = await page.evaluate(() => ({ x: G.barrierBox.x + G.barrierBox.w / 2, y: G.barrierBox.y + G.barrierBox.h / 2 }));
+      await page.mouse.click(b.x + sb.x, b.y + sb.y); await page.waitForTimeout(350);
+      await page.keyboard.press('2'); await page.waitForTimeout(450);
+      return page.evaluate((h0) => ({ barrierBefore: h0, barrierAfter: barrier, punchesTotal, holes: holes.length }), h0);
+    }],
+  ],
+  '158': [
+    ['drag across the foggy Victorian glasshouse window to wipe clear streaks and spawn droplets', async (page) => {
+      const b = await box(page);
+      const g = await page.evaluate(() => ({ x0: G.px + G.pw * 0.2, y0: G.py + G.ph * 0.22, x1: G.px + G.pw * 0.72, y1: G.py + G.ph * 0.65 }));
+      await page.mouse.move(b.x + g.x0, b.y + g.y0); await page.mouse.down();
+      for (let k = 1; k <= 12; k++) { await page.mouse.move(b.x + g.x0 + (g.x1 - g.x0) * k / 12, b.y + g.y0 + (g.y1 - g.y0) * k / 12); await page.waitForTimeout(20); }
+      await page.mouse.up(); await page.waitForTimeout(550);
+      return page.evaluate(() => ({ wipes, chimes, drops: drops.length, clearPct: Math.round(clearRatio * 100) }));
+    }],
+    ['click an oblique prompt card on the mahogany sill and press Space to run PLAY', async (page) => {
+      const b = await box(page);
+      const c = await page.evaluate(() => ({ x: G.cards[2].x + G.cards[2].w / 2, y: G.cards[2].y + G.cards[2].h / 2 }));
+      await page.mouse.click(b.x + c.x, b.y + c.y); await page.waitForTimeout(350);
+      await page.keyboard.press('Space'); await page.waitForTimeout(650);
+      return page.evaluate(() => ({ chimes, merges, drops: drops.length, playing: MM.playing, mic: mic.on }));
+    }],
+  ],
+  '159': [
+    ['pull wool sally 1 downward to ring the treble bell, then drag rope 2 sideways across rope 3 to swap bells', async (page) => {
+      const b = await box(page);
+      const g = await page.evaluate(() => ({ x0: G.ropeX(0), y0: G.sallyY, x1: G.ropeX(1), x2: G.ropeX(2) }));
+      await page.mouse.move(b.x + g.x0, b.y + g.y0); await page.mouse.down();
+      for (let k = 1; k <= 6; k++) { await page.mouse.move(b.x + g.x0, b.y + g.y0 + k * 14); await page.waitForTimeout(18); }
+      await page.mouse.up(); await page.waitForTimeout(300);
+      await page.mouse.move(b.x + g.x1, b.y + g.y0); await page.mouse.down();
+      for (let k = 1; k <= 8; k++) { await page.mouse.move(b.x + g.x1 + (g.x2 - g.x1) * k / 8, b.y + g.y0); await page.waitForTimeout(18); }
+      await page.mouse.up(); await page.waitForTimeout(450);
+      return page.evaluate(() => ({ pullsTotal, swapsTotal, order: order.map((x) => x + 1), rows: history.length }));
+    }],
+    ['press keys 3 and 5 to pull ropes from keyboard and press B to call a Bob', async (page) => {
+      await page.keyboard.press('3'); await page.waitForTimeout(220);
+      await page.keyboard.press('5'); await page.waitForTimeout(220);
+      await page.keyboard.press('b'); await page.waitForTimeout(350);
+      return page.evaluate(() => ({ pullsTotal, swapsTotal, order: order.map((x) => x + 1) }));
+    }],
+  ],
+  '160': [
+    ['drag the outer brass ring of the glass prism to rotate the rainbow across the seven photocells', async (page) => {
+      const b = await box(page);
+      const g = await page.evaluate(() => ({ cx: G.px, cy: G.py, r: prism.r * 1.05 }));
+      await page.mouse.move(b.x + g.cx + g.r, b.y + g.cy); await page.mouse.down();
+      for (let k = 1; k <= 12; k++) { const a = k * 0.14; await page.mouse.move(b.x + g.cx + Math.cos(a) * g.r, b.y + g.cy + Math.sin(a) * g.r); await page.waitForTimeout(20); }
+      await page.mouse.up(); await page.waitForTimeout(450);
+      return page.evaluate(() => ({ rotations, triggers, lit: litBands.filter((x) => x.active).length }));
+    }],
+    ['press Right arrow twice to sweep the prism angle and press 4 to audition Emerald band', async (page) => {
+      await page.keyboard.press('ArrowRight'); await page.waitForTimeout(160);
+      await page.keyboard.press('ArrowRight'); await page.waitForTimeout(160);
+      await page.keyboard.press('4'); await page.waitForTimeout(350);
+      return page.evaluate(() => ({ rotations, triggers, lit: litBands.filter((x) => x.active).length }));
+    }],
+  ],
+  '161': [
+    ['drag a Steel Plate from the floor tray onto the balance plinth and nudge a stacked block', async (page) => {
+      const b = await box(page);
+      const g = await page.evaluate(() => ({ tx: G.trayItems[1].x + G.trayItems[1].w / 2, ty: G.trayItems[1].y + G.trayItems[1].h / 2, px: G.w * 0.5 + 14, py: stackTopY() - 16 }));
+      await page.mouse.move(b.x + g.tx, b.y + g.ty); await page.mouse.down();
+      for (let k = 1; k <= 10; k++) { await page.mouse.move(b.x + g.tx + (g.px - g.tx) * k / 10, b.y + g.ty + (g.py - g.ty) * k / 10); await page.waitForTimeout(20); }
+      await page.mouse.up(); await page.waitForTimeout(450);
+      return page.evaluate(() => ({ placedTotal, stackLen: stack.length, stress: +stress.toFixed(2), collapses }));
+    }],
+    ['press keys 1 and 4 to stack River Stone and Glass Pane from keyboard', async (page) => {
+      await page.keyboard.press('1'); await page.waitForTimeout(250);
+      await page.keyboard.press('4'); await page.waitForTimeout(400);
+      return page.evaluate(() => ({ placedTotal, stackLen: stack.length, collapses }));
+    }],
+  ],
   '152': [
     ['drag finger hole 7 clockwise around the rotary dial toward the stop and release so it springs back', async (page) => {
       const b = await box(page);
