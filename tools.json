@@ -8181,5 +8181,275 @@
   "no": "161",
   "slug": "tension-stack",
   "file": "tools/161-tension-stack.html"
+ },
+ {
+  "title": "Shutter Reel",
+  "deep": true,
+  "category": "found-sound production",
+  "date": "2026-12-25",
+  "interaction": "Sliding an illuminated magnifying loupe across a 35mm film strip and cranking a metal film-advance lever: drag the optical loupe over twelve numbered film frames to audition and chop voice memos and handheld field recordings in real time, with loupe position scrubbing slice offset and movement speed driving rhythmic micro-stutters. Double-click a frame (or press M) to clip a red frame-select notch so it locks into the UK garage or house groove, then pull the right-hand film-advance lever (or press Enter) to wind the roll forward through a riser into a euphoric wide-stereo drop.",
+  "interaction_family": "Sliding a magnifying loupe across a 35mm film strip and cranking a film-advance lever",
+  "kicker": "FOUND-SOUND PRODUCTION · VOICE-MEMO FRAMES & FILM-ADVANCE DROPS: SLIDE THE LOUPE, WIND THE ROLL",
+  "bpm": 128,
+  "idea": "Handheld phone voice memos, rainy street walks and half-heard conversations work like exposures on a 35mm contact sheet: intimate, imperfect and full of human grain. Found-sound dance producers scrub through those everyday reels, marking tiny emotional syllables and lifting them out of a narrow lo-fi frame into euphoric wide-stereo UK garage and house drops. Shutter Reel puts twelve audio frames onto a 35mm film strip so you inspect, mark and wind your own recordings like a rangefinder camera.",
+  "controls": "8 slots (two voice-memo reels, street/rain field recording, euphoric chord pad, kick, rim/snare, shuffled hi-hat and 35mm shutter/wind transient); slice length, micro-stutter sensitivity, viewfinder filter warmth, pitch spread; drop length in bars, riser intensity, auto-mark density; groove (UK garage, house, breakbeat, none), tempo, key and scale; levels; full-screen 35mm viewfinder VJ view.",
+  "how": "A sprocket-holed 35mm film strip of twelve numbered exposures sits across the matte silver rangefinder deck. Drag the illuminated black-and-amber magnifying loupe across the strip to audition and scrub the audio frame beneath the crosshairs; sliding faster fires crisp rhythmic micro-stutters. Double-click any frame (or press M) to clip a crimson frame-select notch along its top edge so it plays automatically in time with the groove. Pull the anodised film-advance lever on the right (or press Enter) to wind the roll forward, sweep a tension riser and snap from the warm viewfinder filter into a full wide-stereo euphoric drop. Press R to roll a fresh exposure layout. Settings (G) hold loupe, drop and groove controls; the deck (D) holds your sounds with S and E trim handles; F is the full-screen view.",
+  "play": "A photographer's loupe turns a long roll of everyday snapshots into a handful of chosen frames. Sliding that same optical lens across audio clips makes chopping voice memos feel tactile and visual, while cranking the metal film-advance lever gives the transition into a club drop real mechanical weight.",
+  "fonts": "family=Barlow+Condensed:wght@500;700&family=IBM+Plex+Mono:wght@400;600",
+  "manifesto": {
+   "name": "Found-sound production: journal-style voice-memo sampling, contact-sheet slicing and euphoric club drops",
+   "short": "Voice-memo frames & the film-advance drop",
+   "author": "Inspired by UK garage, house and found-audio producers who build diaristic club tracks from phone voice memos and handheld field recordings",
+   "year": "1990s onwards",
+   "where": "London and international dance music",
+   "ideas": [
+    "In our words: treating voice memos and street recordings as exposures on a film roll invites you to hunt for accidental moments of warmth, breath and laughter rather than polished studio takes.",
+    "In our words: scrubbing a small magnifying window across a waveform turns speech inflection into playable melodic chops.",
+    "In our words: marking a handful of favourite frames lets a few seconds of raw audio anchor an entire UK garage or house groove.",
+    "In our words: contrasting a narrow, intimate viewfinder filter against a sudden wide-stereo chord and sub-bass drop creates emotional lift without needing complex arrangement menus.",
+    "In our words: mechanical camera transients such as shutter clicks and film-advance ratchets sit naturally beside shuffled hats and rimshots."
+   ],
+   "quotes": [],
+   "system": "Twelve 35mm frames map to alternating voice-memo, street-reel and chord-pad sample slots with progressive slice start offsets and scale-quantised pitch degrees. Dragging the optical loupe calls MMX.fire with slice position derived from the loupe's sub-frame offset and triggers micro-stutters when pointer velocity exceeds the sensitivity threshold. Marked frames fire on a 16th-note grid synchronised with the chosen drum groove. Audio flows through parallel viewfinder-bandpass (warm lo-fi) and wide-stereo buses; pulling the film-advance lever winds the roll, sweeps the riser and opens the wide bus for the configured drop length."
+  },
+  "design": {
+   "name": "35mm rangefinder camera instruction manual: matte silver-grey and satin black anodised chrome panels, crimson shutter-speed dial numerals, warm viewfinder amber reticles, hairline technical callout rules and DIN-style geometric sans paired with monospace specifications (1960s precision camera manuals)",
+   "short": "35mm rangefinder camera manual",
+   "hallmarks": [
+    "Matte silver-grey anodised alloy panels framed by satin black leatherette and chrome bevels",
+    "Crimson shutter-speed dial indices and amber optical viewfinder crosshairs",
+    "Hairline technical callout lines, frame-counter windows and sprocket-hole contact strips",
+    "Condensed geometric sans headings paired with crisp monospace specification tables"
+   ],
+   "works": [
+    "Leica M3 and M4 illustrated instruction booklets (Ernst Leitz Wetzlar, 1954 to 1967)",
+    "Nikon F and SP technical user manuals (Nippon Kogaku, 1959 to 1965)",
+    "Olympus Pen F half-frame rangefinder manual and exploded optical diagrams (1963)"
+   ]
+  },
+  "try": [
+   "Record a 10-second phone voice memo describing your day and drop it into slots 1 and 2 via the deck (D), trim the best phrase with the S and E handles, then slide the loupe slowly across frames 01A to 08A to find a vocal hook.",
+   "Drop a rainy street or cafe recording into slot 3, mark three or four frames with M while PLAY runs, keep the viewfinder filter warm, and pull the film-advance lever (or press Enter) on bar 4 for a wide euphoric drop.",
+   "Switch the groove to none and crank Micro-stutter up to play the film strip like a live granular optical scanner over your own ambient pads in slot 4."
+  ],
+  "no": "162",
+  "slug": "shutter-reel",
+  "file": "tools/162-shutter-reel.html"
+ },
+ {
+  "title": "Tipping Basins",
+  "deep": true,
+  "category": "generative systems",
+  "date": "2026-12-25",
+  "interaction": "Aiming overhead ceramic water spouts and weighting hanging tipping basins to route a cascading stream: drag any of the three overhead Delftware spouts horizontally to aim steady trickles of water into six tiered tipping basins. Drag each basin's brass counterweight bead along its lever arm to alter how long it fills before tipping (creating shifting prime-ratio polyrhythms), click any basin to tip it immediately and spill water into the lower tier, or draw one of the oblique tending cards along the tiled sill to nudge the garden.",
+  "interaction_family": "Aiming overhead water spouts and weighting hanging tipping basins to route a cascading stream",
+  "kicker": "GENERATIVE SYSTEMS · UNSYNCHRONISED WATER-BASIN PHASE LOOPS & STUDIO-AS-GARDEN TENDING",
+  "bpm": 88,
+  "idea": "A garden deer-scarer (shishi-odoshi) keeps time without a clock: water trickles steadily into a hollow pivot until gravity wins, the vessel tips with a resonant knock, and the cycle begins again. When several vessels fill at unequal rates and spill into a lower tier, simple fluid flow generates ever-shifting polyrhythms that never repeat in quite the same order. Tipping Basins pairs that cascading hydraulic phase system with oblique tending cards so you cultivate music like a water garden.",
+  "controls": "6 slots (three upper-tier ceramic/bamboo voices, two lower-tier resonant bell/harp voices and a water-splash transient); water flow rate, cascade spill amount, resonant decay, auto-tend drift; tempo, key, scale and octave spread; levels; full-screen Delftware tile VJ view.",
+  "how": "Three cobalt-glazed spouts hang along the top of the tiled wall, pouring shimmering streams into two tiers of six pivoted tipping basins. Drag any spout left or right to redirect its stream onto a different upper basin (or between two basins). Drag the brass counterweight bead along any basin's lever arm to make it tip sooner or hold more water before tipping, shifting its phase ratio against its neighbours. Click any basin directly to tip it by hand, sounding its resonant voice and cascading droplets into the lower tier. Click one of the four oblique tending cards along the sill (or press C) to gently rearrange the garden. Settings (G) hold flow, spill and scale; the deck (D) holds your sounds with S and E trim handles; F is the full-screen view.",
+  "play": "Setting unequal counterweight lengths replaces a rigid step grid with living hydraulic ratios. Aiming water streams by hand turns generative ambient composition into calm, physical garden tending.",
+  "fonts": "family=Cinzel:wght@600;700&family=EB+Garamond:ital,wght@0,400;0,600;1,400",
+  "manifesto": {
+   "name": "Generative systems: unsynchronised phase loops, hydraulic automata and studio-as-garden tending",
+   "short": "Water-basin phase loops & garden tending",
+   "author": "Inspired by Japanese shishi-odoshi water automata and 1970s generative ambient systems that treat a studio like a self-evolving garden",
+   "year": "1970s onwards",
+   "where": "Ambient and generative music",
+   "ideas": [
+    "In our words: when independent cycles run at unequal lengths, their alignments drift slowly apart and recombine into patterns no grid sequencer would suggest.",
+    "In our words: cascading energy from an upper tier of vessels into a lower tier lets one physical event seed secondary echoes downstream.",
+    "In our words: tending a musical system means adjusting rates, weights and routing rather than dictating every individual note.",
+    "In our words: brief oblique prompt cards interrupt habit by suggesting a single small physical change to the garden.",
+    "In our words: silence and slow water-fill pauses give each resonant strike space to bloom."
+   ],
+   "quotes": [],
+   "system": "Three continuous water spouts emit animated droplet streams whose horizontal aim determines the fill rate of three upper-tier basins. Each basin integrates inflow against a threshold set by its draggable counterweight bead; reaching threshold triggers a spring-damped tip animation, calls MMX.fire with scale-quantised pitch, and transfers a configurable spill fraction into the lower-tier basins beneath it. Oblique tending cards apply gentle rule-based nudges to spout positions and weights."
+  },
+  "design": {
+   "name": "Delftware ceramic tilework: 17th-century Dutch tin-glazed earthenware tiles in cobalt blue on warm milk-white glaze, fine craquelure tile joints, corner tulip and rosette flourishes, cobalt wash gradients and classical Dutch serif lettering",
+   "short": "Delftware ceramic tilework",
+   "hallmarks": [
+    "Tin-glazed milk-white ceramic tile grid with hairline mortar joints and faint craquelure",
+    "Deep cobalt-blue and delft-wash illustrations with hand-painted corner tulip motifs",
+    "Brass pivot pins and counterweights contrasting against glazed earthenware",
+    "Classical Dutch serif headings and italic engraved plate captions"
+   ],
+   "works": [
+    "17th-century Delft tin-glazed blue-and-white wall tiles (Rijksmuseum collection, c. 1640 to 1690)",
+    "De Porceleyne Fles (Royal Delft) architectural tile panels (Delft, founded 1653)",
+    "Dutch Golden Age botanical ceramic water-garden tiles (Utrecht and Rotterdam, 1660s)"
+   ]
+  },
+  "try": [
+   "Load three short field-recorded percussive taps (ceramic mugs, spoons, wood blocks) into slots 1 to 3 and two long resonant singing-bowl or piano notes into slots 4 and 5, then stagger the counterweight beads so the lower tier blooms unpredictably.",
+   "Drag two overhead spouts onto the same upper basin to double its fill rate and create a rapid ostinato while leaving the other upper basins to drip slowly.",
+   "Click an oblique tending card every minute while recording to WAV so a gentle 3-minute ambient piece evolves without touching a timeline."
+  ],
+  "no": "163",
+  "slug": "tipping-basins",
+  "file": "tools/163-tipping-basins.html"
+ },
+ {
+  "title": "Bellows Answer",
+  "deep": true,
+  "category": "music theory",
+  "date": "2026-12-25",
+  "interaction": "Pumping and tilting a pleated concertina bellows (push out for Call, pull in for Response): drag horizontally across the central Victorian concertina bellows (or hold Left and Right arrow keys) to pull the pleats open and push them closed. Opening breathes a Call phrase from the leader voice, with air-pressure speed shaping brightness and dynamics; closing triggers the Response choir in echo, melodic inversion, harmonised answer or cadence completion. Tilt the bellows up or down while pumping to bend harmonic voicing and balance.",
+  "interaction_family": "Pumping and tilting a pleated concertina bellows (push out for Call, pull in for Response)",
+  "kicker": "MUSIC THEORY · CALL AND RESPONSE (ANTIPHONY): PULL OPEN TO CALL, PUSH CLOSED TO ANSWER",
+  "bpm": 104,
+  "idea": "Call and response (antiphony) is one of the oldest architectures in music: a single leader states a phrase and a responding group echoes, inverts, harmonises or completes it. On a free-reed concertina, the physical breath of the instrument naturally divides music into two opposing strokes, draw and press. Bellows Answer binds antiphony directly to that push-and-pull motion so you literally feel the musical dialogue in your hand.",
+  "controls": "6 slots (two leader reed voices, two responding choir voices, a pedal bass reed and a leather bellows-valve air transient); response mode (echo, inversion, harmony, cadence), phrase length (3 to 6 notes), air-pressure sensitivity, bellows brightness; tempo, key and scale; levels; full-screen Victorian concertina VJ view.",
+  "how": "A pleated burgundy-and-gilt Victorian concertina spans the engraved trade-catalogue page between two hexagonal mahogany end-plates. Drag outward (left or right away from centre) or hold the Right arrow key to draw the bellows open: each pleat you unfold sounds a note of the Leader Call phrase, with faster pumping opening the air filter for brighter, louder reeds. Reverse direction and push the bellows closed (or hold Left arrow) to hear the Choir Response answer your exact phrase according to the active brass register tab below: ECHO, INVERT, HARMONY or CADENCE. Move your pointer up or down while pumping to tilt the bellows, bending the choir's harmonic voicing. Press N for a new melodic contour or Space for automatic breathing. Settings (G) hold antiphony mode and tuning; the deck (D) holds your sounds with S and E trim handles; F is the full-screen view.",
+  "play": "Pulling out and pushing in gives Call and Response an unmistakable physical polarity. You never have to remember which bar is the leader and which is the answer because your hand's direction is the dialogue.",
+  "fonts": "family=Playfair+Display:ital,wght@0,600;0,700;1,400&family=Courier+Prime:wght@400;700",
+  "manifesto": {
+   "name": "Music theory: call and response (antiphony), melodic inversion and cadential completion",
+   "short": "Call and response (antiphony)",
+   "author": "Inspired by antiphonal vocal traditions, West African and gospel call-and-response dialogue, and Baroque concertato exchanges",
+   "year": "Ancient to present",
+   "where": "Global vocal and instrumental traditions",
+   "ideas": [
+    "In our words: antiphony turns a single melody into a social conversation between an individual statement and a collective reply.",
+    "In our words: repeating a phrase verbatim (echo) confirms an idea, whereas inverting its contour flips its emotional gravity while keeping its rhythmic fingerprint.",
+    "In our words: harmonising the answer in thirds or sixths widens the texture right when the listener expects closure.",
+    "In our words: a cadential answer resolves an open question on the fifth or second scale degree back home to the tonic.",
+    "In our words: tying dynamics and timbre to air pressure makes every phrase breathe like a living lung rather than a flat trigger."
+   ],
+   "quotes": [],
+   "system": "Horizontal pointer drag or arrow keys drive a continuous bellows extension value (0 to 1) with velocity-tracked air pressure modulating a master lowpass filter. Crossing discrete pleat thresholds while opening triggers sequential notes of a scale-quantised Call phrase on the leader slots and records the contour; crossing thresholds while closing transforms that recorded contour via the active antiphony algorithm (echo, melodic inversion around the axis degree, parallel diatonic harmony or tonic cadence) on the choir slots."
+  },
+  "design": {
+   "name": "Victorian reed-organ and concertina trade catalogue: warm cream rag paper, engraved mahogany and brass rules, burgundy leather bellows folds, gilt corner ornaments, Victorian display serif headings and tabular fingering diagrams (London, 1850s to 1890s)",
+   "short": "Victorian concertina trade catalogue",
+   "hallmarks": [
+    "Warm cream rag-paper plates bordered by double engraved mahogany and gilt hairline rules",
+    "Burgundy pleated leather bellows with brass corner clasps and hexagonal rosewood end-plates",
+    "Victorian display serif plate titles paired with monospace reed-stop specifications",
+    "Engraved brass register tabs and miniature fingering-chart callouts"
+   ],
+   "works": [
+    "Wheatstone & Co. English Concertina illustrated price lists and instruction books (London, 1850s to 1880s)",
+    "Lachenal & Co. Patent Concertina trade catalogues (London, late 19th century)",
+    "Mason & Hamlin and Estey Victorian parlour reed-organ illustrated catalogues (1870s)"
+   ]
+  },
+  "try": [
+   "Drop a spoken question or short vocal motif into slots 1 and 2 and a lush choral or synth-pad recording into slots 3 and 4 via the deck (D), then pull open slowly and push closed firmly in HARMONY mode.",
+   "Switch the brass tab to INVERT and pump briskly while tilting the bellows upward to hear your own sampled melody answered upside-down in a brighter register.",
+   "Press Space to let the bellows breathe automatically at a steady tempo while you experiment with the four antiphony tabs and record a dialogue to WAV."
+  ],
+  "no": "164",
+  "slug": "bellows-answer",
+  "file": "tools/164-bellows-answer.html"
+ },
+ {
+  "title": "Agar Veins",
+  "deep": true,
+  "category": "nature/philosophy",
+  "date": "2026-12-25",
+  "interaction": "Dropping oat-flake food pellets onto a dark-field agar petri dish and painting repellent salt barriers to steer a living slime-mould network: click anywhere inside the circular petri dish to drop food pellets linked to sample voices. Watch luminous amber protoplasmic veins grow between pellets and carry rhythmic nutrient pulses that trigger notes on arrival; hold Shift and drag (or toggle Salt Barrier mode with B) to paint crystalline salt walls that force the organism to reroute and prune blocked paths.",
+  "interaction_family": "Dropping food pellets onto an agar petri dish and painting salt barriers to steer a living slime-mould network",
+  "kicker": "NATURE / PHILOSOPHY · PHYSARUM FORAGING NETWORKS: FEED THE AGAR, STEER WITH SALT",
+  "bpm": 100,
+  "idea": "Physarum polycephalum is a single-celled slime mould with no brain or nervous system, yet it solves mazes and designs efficient transport networks. Its pulsing amber protoplasmic veins thicken along productive routes between oat flakes and withdraw from dead ends or repellent salt. Agar Veins turns that decentralised foraging network into a self-routing polyrhythmic instrument where every nutrient pulse arrival sounds a note.",
+  "controls": "6 slots (two organic pulse voices, a warm vein hum, a nutrient-arrival chime, a deep agar sub and a crystalline salt-grain transient); pulse speed, vein reinforcement, pruning decay, salt repulsion radius; tempo, key and scale; levels; full-screen dark-field microscopy VJ view.",
+  "how": "A circular dark-field agar petri dish sits under a millimetre graticule beside a cream paper specimen label. Click anywhere on the agar to drop an oat-flake food pellet (up to 16 pellets, each assigned a sample voice and scale pitch). Luminous amber veins sprout between nearby pellets and send rhythmic nutrient pulses travelling along the network; each time a pulse reaches a pellet, it glows and triggers that pellet's voice. Hold Shift and drag across the dish (or click the SALT BARRIER button / press B) to paint white crystalline salt walls: veins crossing salt weaken and prune away while unblocked routes thicken to compensate. Press C to clear salt barriers or N for a fresh culture. Settings (G) hold network biology and scale; the deck (D) holds your sounds with S and E trim handles; F is the full-screen view.",
+  "play": "Instead of programming a sequencer step by step, you feed an organism and place gentle obstacles in its way. The music emerges from the geometry of shortest paths, reinforcement and pruning.",
+  "fonts": "family=Courier+Prime:wght@400;700&family=Barlow+Condensed:wght@600;700",
+  "manifesto": {
+   "name": "Nature and philosophy: Physarum polycephalum foraging networks, decentralised pathfinding and adaptive pruning",
+   "short": "Physarum foraging networks",
+   "author": "Inspired by biological studies of Physarum polycephalum transport networks (Toshiyuki Nakagaki et al., 2000; Atsushi Tero et al., 2010)",
+   "year": "2000 onwards",
+   "where": "Biology, complex systems and generative music",
+   "ideas": [
+    "In our words: intelligence can emerge from local flow feedback without any central conductor or master grid.",
+    "In our words: routes that carry frequent nutrient pulses thicken and speed up, while idle branches shrink and vanish.",
+    "In our words: placing a single salt barrier forces the whole web to renegotiate its rhythm, turning obstacle into composition.",
+    "In our words: distance between food pellets directly sets travel time, so spatial layout becomes polyrhythmic timing.",
+    "In our words: living systems balance efficiency against redundancy, keeping spare loops ready when the environment shifts."
+   ],
+   "quotes": [],
+   "system": "Food pellets form graph vertices inside the circular petri dish. Pairs of pellets within foraging range form protoplasmic veins whose thickness updates via flow reinforcement minus pruning decay; any vein segment intersecting a painted salt barrier suffers rapid repellent decay. Nutrient pulses travel along active veins at speeds proportional to tempo and vein thickness, triggering MMX.fire with scale-quantised pitch upon arriving at a pellet and spawning outgoing pulses along reinforced neighbours."
+  },
+  "design": {
+   "name": "Mid-century microbiology lab plate and specimen label: dark-field petri dish charcoal and deep agar indigo, luminous plasmodium amber-yellow, cream paper specimen-slide labels with red-ruled borders, typewriter monospace taxonomy stamps and millimetre graticule (1950s to 1960s)",
+   "short": "Mid-century microbiology lab plate",
+   "hallmarks": [
+    "Dark-field agar dish in deep indigo-charcoal with fine millimetre optical graticule ticks",
+    "Luminous amber-gold plasmodium veins with pulsing protoplasmic flow beads",
+    "Cream paper specimen-slide labels framed by vermilion double borders and typewriter taxonomy stamps",
+    "Crystalline white salt-barrier deposits contrasting starkly against dark agar"
+   ],
+   "works": [
+    "Mid-century dark-field photomicrography laboratory atlases (1950s to 1960s)",
+    "Classic red-bordered glass microscope slide specimen labels (Flatters & Garnett, Manchester)",
+    "Physarum polycephalum maze-solving and Tokyo-rail network lab plates (Hokkaido University, 2000 to 2010)"
+   ]
+  },
+  "try": [
+   "Drop six short percussive or kalimba samples into slots 1 to 4 via the deck (D), place five oat flakes in a loose ring around the dish, and listen to the circular polyrhythm settle before slicing the ring in half with a Shift+drag salt barrier.",
+   "Cluster three pellets tightly on the left for fast rhythmic pulses and one distant pellet on the right for a slow counter-pulse, then drop a long ambient chord sample into slot 3.",
+   "Switch to VJ mode (F) while PLAY runs so the luminous amber plasmodium web fills the screen in dark-field microscopy view."
+  ],
+  "no": "165",
+  "slug": "agar-veins",
+  "file": "tools/165-agar-veins.html"
+ },
+ {
+  "title": "Unstretched Cloth",
+  "deep": true,
+  "category": "art manifesto",
+  "date": "2026-12-25",
+  "interaction": "Pinning, unpinning, pleating and tugging an unstretched raw-canvas cloth on a bare wooden stretcher frame: tug anywhere across the simulated 2D spring-mesh dyed canvas to send rippling tension waves through six pigment zones, firing their sample voices with local cloth tension modulating pitch and filter brightness. Drag any of the six brass pins along the bare pine frame to stretch or pleat the cloth, or double-click a pin (or press U) to unpin it so the canvas sags into deeper ambient folds.",
+  "interaction_family": "Pinning, unpinning, pleating and tugging an unstretched raw-canvas cloth on a bare wooden frame",
+  "kicker": "ART MANIFESTO · SUPPORTS/SURFACES (1969 TO 1972): BARE FRAME, DYED CLOTH, LIVE TENSION",
+  "bpm": 94,
+  "idea": "Between 1969 and 1972 in southern France and Paris, the Supports/Surfaces artists took painting apart into its raw physical elements: bare wooden stretcher bars, unstretched raw canvas, folded cloth and soaked mineral dye. Without a hidden illusionistic picture, material structure, gravity and tension became the artwork itself. Unstretched Cloth turns that dismantled painting into a playable spring-mesh instrument where pulling, pleating and unpinning dyed canvas directly shapes sound.",
+  "controls": "6 slots (ultramarine bowed tone, cadmium ochre pluck, madder crimson reed, raw umber frame thump, verdigris harmonic wash and brass-pin / canvas snap); cloth stiffness, gravity sag, damping, tension pitch-bend; tempo, key and scale; levels; full-screen French modernist journal VJ view.",
+  "how": "A raw pine wooden stretcher frame holds a live 2D spring-mesh canvas soaked in matte ultramarine, cadmium ochre, madder crimson, raw umber and verdigris dye bands. Tug or drag anywhere on the cloth to pull the weave and send tension waves rippling through the pigment zones: each zone sounds its sample voice, with tighter cloth yielding brighter, higher-pitched snaps and slack folds yielding deeper, warmer blooms. Drag any of the six brass pins around the frame edges to pleat or stretch the fabric. Double-click any brass pin (or press U) to unpin it so that corner hangs loose under gravity; double-click it again (or press P) to re-pin all corners taut. Settings (G) hold cloth physics and tuning; the deck (D) holds your sounds with S and E trim handles; F is the full-screen view.",
+  "play": "Unpinning a corner changes both the silhouette of the cloth and its acoustic tension in one physical gesture. Material structure and musical timbre become the exact same object.",
+  "fonts": "family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=Barlow+Condensed:wght@600;700",
+  "manifesto": {
+   "name": "Supports/Surfaces: dismantling painting into bare stretcher bars, unstretched dyed canvas, fold and material tension",
+   "short": "Supports/Surfaces (1969 to 1972)",
+   "author": "Inspired by the French Supports/Surfaces movement (1969 to 1972) and its journals such as Peinture, cahiers theoriques",
+   "year": "1969 to 1972",
+   "where": "Paris and southern France",
+   "ideas": [
+    "In our words: separating the wooden support from the dyed cloth surface exposes how every artwork is built from ordinary physical materials.",
+    "In our words: soaking pigment directly into unprimed canvas lets colour live inside the weave rather than sitting on top as illusion.",
+    "In our words: gravity, pleating and slackness are active compositional forces, not mistakes to be ironed flat.",
+    "In our words: repeating a simple dye motif across folded cloth creates rhythmic variation through material deformation.",
+    "In our words: exposing the bare frame invites the viewer to notice the tension holding the entire piece together."
+   ],
+   "quotes": [],
+   "system": "A 9-by-7 2D spring-mass cloth mesh simulates structural springs, damping and downward gravity, anchored by six draggable brass pins that can each be pinned or unpinned independently. Pointer tugging displaces nearby mesh vertices and computes local spring strain; crossing strain thresholds triggers the dyed zone's sample slot via MMX.fire with pitch and lowpass cutoff modulated by cloth tension."
+  },
+  "design": {
+   "name": "French modernist art-review journal: unbleached linen-cream paper, raw pine sienna, matte ultramarine, cadmium ochre and madder crimson pigment swatches, generous editorial margins, crisp French serif and condensed grotesque typography with hairline folio rules (Paris, 1960s to 1970s)",
+   "short": "French modernist art-review journal",
+   "hallmarks": [
+    "Unbleached linen-cream journal spread with generous margins and hairline folio rules",
+    "Matte mineral pigment zones in ultramarine, cadmium ochre, madder crimson and raw umber",
+    "Exposed pine-wood stretcher bars with visible mitre joints and brass tacks",
+    "Crisp French editorial serif captions paired with condensed grotesque issue headers"
+   ],
+   "works": [
+    "Peinture, cahiers theoriques (Supports/Surfaces journal, Paris, 1971 to 1985)",
+    "Musee d'Art Moderne de la Ville de Paris Supports/Surfaces exhibition catalogue (1970)",
+    "Cahiers d'Art and Macula French modernist art-review print typography (1960s to 1970s)"
+   ]
+  },
+  "try": [
+   "Load five contrasting acoustic textures (bowed cello, plucked guitar, vocal hum, frame drum, wind chime) into slots 1 to 5 via the deck (D), then unpin the bottom two brass pins so the cloth sags into slow, deep ambient swells.",
+   "Drag two neighbouring brass pins close together to create a tight vertical pleat, then strum rapidly across the pleated ridges for crisp percussive snaps.",
+   "Press Space to let a gentle rhythmic tension wave travel across the fabric while you pin and unpin corners live."
+  ],
+  "no": "166",
+  "slug": "unstretched-cloth",
+  "file": "tools/166-unstretched-cloth.html"
  }
 ]

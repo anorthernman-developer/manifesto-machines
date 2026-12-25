@@ -1,6 +1,99 @@
 // Per-tool simulated gestures for surface.js. Each returns a promise; coordinates come from the tool's own geometry.
 const box = async (page) => page.evaluate(() => { const r = document.querySelector('#cv').getBoundingClientRect(); return { x: r.left, y: r.top, w: r.width, h: r.height }; });
 module.exports = {
+  '162': [
+    ['drag the illuminated loupe across the 35mm film strip to audition and micro-stutter voice-memo frames', async (page) => {
+      const b = await box(page);
+      const g = await page.evaluate(() => ({ x0: G.stripX + G.frameW * 1.2, y: G.stripY + G.stripH * 0.5, x1: G.stripX + G.frameW * 8.5 }));
+      const before = await page.evaluate(() => auditions);
+      await page.mouse.move(b.x + g.x0, b.y + g.y); await page.mouse.down();
+      for (let k = 1; k <= 10; k++) { await page.mouse.move(b.x + g.x0 + (g.x1 - g.x0) * k / 10, b.y + g.y); await page.waitForTimeout(24); }
+      await page.mouse.up(); await page.waitForTimeout(400);
+      return page.evaluate((before) => ({ auditions: auditions - before, frame: loupe.frame }), before);
+    }],
+    ['press M to mark the frame, then pull the film-advance lever to open the wide-stereo drop', async (page) => {
+      const b = await box(page);
+      await page.keyboard.press('m'); await page.waitForTimeout(200);
+      const lb = await page.evaluate(() => ({ x: G.leverBox.x + G.leverBox.w * 0.5, y: G.leverBox.y + G.leverBox.h * 0.5 }));
+      await page.mouse.click(b.x + lb.x, b.y + lb.y); await page.waitForTimeout(550);
+      return page.evaluate(() => ({ dropState, cranks, markedCount: marked.filter(Boolean).length }));
+    }],
+  ],
+  '163': [
+    ['drag an overhead Delft spout and counterweight bead, then click an upper basin to tip and cascade water', async (page) => {
+      const b = await box(page);
+      const g = await page.evaluate(() => ({ sx: G.spoutPos[0].x, sy: G.spoutPos[0].y, bx: G.basinPos[0].x, by: G.basinPos[0].y, beadX: G.basinPos[0].beadX, beadY: G.basinPos[0].beadY }));
+      await page.mouse.move(b.x + g.sx, b.y + g.sy); await page.mouse.down();
+      await page.mouse.move(b.x + g.sx + 48, b.y + g.sy, { steps: 6 }); await page.mouse.up();
+      await page.mouse.move(b.x + g.beadX, b.y + g.beadY); await page.mouse.down();
+      await page.mouse.move(b.x + g.beadX - 18, b.y + g.beadY, { steps: 5 }); await page.mouse.up();
+      await page.mouse.click(b.x + g.bx, b.y + g.by); await page.waitForTimeout(450);
+      return page.evaluate(() => ({ tipsTotal, spout0x: +spouts[0].x.toFixed(2), weight0: +basins[0].weight.toFixed(2) }));
+    }],
+    ['click an oblique tending card on the Delft sill to nudge the water garden', async (page) => {
+      const b = await box(page);
+      const c = await page.evaluate(() => ({ x: G.cards[3].x + G.cards[3].w * 0.5, y: G.cards[3].y + G.cards[3].h * 0.5 }));
+      await page.mouse.click(b.x + c.x, b.y + c.y); await page.waitForTimeout(550);
+      return page.evaluate(() => ({ cardDraws, tipsTotal }));
+    }],
+  ],
+  '164': [
+    ['pull the pleated Victorian bellows outward for Call, then push inward for Choir Response', async (page) => {
+      const b = await box(page);
+      const g = await page.evaluate(() => ({ cx: G.cx, cy: G.cy }));
+      await page.mouse.move(b.x + g.cx - 40, b.y + g.cy); await page.mouse.down();
+      for (let k = 1; k <= 8; k++) { await page.mouse.move(b.x + g.cx - 40 + k * 24, b.y + g.cy - k * 3); await page.waitForTimeout(25); }
+      for (let k = 1; k <= 8; k++) { await page.mouse.move(b.x + g.cx + 152 - k * 24, b.y + g.cy - 24 + k * 5); await page.waitForTimeout(25); }
+      await page.mouse.up(); await page.waitForTimeout(450);
+      return page.evaluate(() => ({ callsPlayed, responsesPlayed, tilt: +bellows.tilt.toFixed(2) }));
+    }],
+    ['click the INVERT brass register tab and pump with Right/Left arrow keys', async (page) => {
+      const b = await box(page);
+      const tb = await page.evaluate(() => ({ x: G.tabs[1].x + G.tabs[1].w * 0.5, y: G.tabs[1].y + G.tabs[1].h * 0.5 }));
+      await page.mouse.click(b.x + tb.x, b.y + tb.y); await page.waitForTimeout(220);
+      await page.keyboard.press('ArrowRight'); await page.waitForTimeout(220);
+      await page.keyboard.press('ArrowLeft'); await page.waitForTimeout(350);
+      return page.evaluate(() => ({ mode: st.mode, callsPlayed, responsesPlayed }));
+    }],
+  ],
+  '165': [
+    ['click inside the dark-field agar dish to drop oat-flake pellets and trigger nutrient pulses', async (page) => {
+      const b = await box(page);
+      const g = await page.evaluate(() => ({ cx: G.cx, cy: G.cy, r: G.dishR }));
+      const before = await page.evaluate(() => pellets.length);
+      await page.mouse.click(b.x + g.cx - g.r * 0.35, b.y + g.cy - g.r * 0.12); await page.waitForTimeout(250);
+      await page.mouse.click(b.x + g.cx + g.r * 0.28, b.y + g.cy + g.r * 0.18); await page.waitForTimeout(550);
+      return page.evaluate((before) => ({ added: pellets.length - before, veins: veins.length, arrivals }), before);
+    }],
+    ['switch to Salt Barrier mode (B) and paint a repellent salt wall across the agar', async (page) => {
+      const b = await box(page);
+      const g = await page.evaluate(() => ({ cx: G.cx, cy: G.cy, r: G.dishR }));
+      await page.keyboard.press('b'); await page.waitForTimeout(120);
+      await page.mouse.move(b.x + g.cx - 30, b.y + g.cy - g.r * 0.4); await page.mouse.down();
+      for (let k = 1; k <= 8; k++) { await page.mouse.move(b.x + g.cx - 30 + k * 8, b.y + g.cy - g.r * 0.4 + k * 24); await page.waitForTimeout(28); }
+      await page.mouse.up(); await page.waitForTimeout(450);
+      return page.evaluate(() => ({ mode, barriers: barriers.length, arrivals }));
+    }],
+  ],
+  '166': [
+    ['tug across the dyed Supports/Surfaces canvas spring-mesh to ripple tension waves and sound pigment zones', async (page) => {
+      const b = await box(page);
+      const g = await page.evaluate(() => ({ x0: G.frame.x + G.frame.w * 0.25, y0: G.frame.y + G.frame.h * 0.45, x1: G.frame.x + G.frame.w * 0.72, y1: G.frame.y + G.frame.h * 0.62 }));
+      await page.mouse.move(b.x + g.x0, b.y + g.y0); await page.mouse.down();
+      for (let k = 1; k <= 8; k++) { await page.mouse.move(b.x + g.x0 + (g.x1 - g.x0) * k / 8, b.y + g.y0 + (g.y1 - g.y0) * k / 8); await page.waitForTimeout(28); }
+      await page.mouse.up(); await page.waitForTimeout(450);
+      return page.evaluate(() => ({ tugs, avgTension: +avgTension.toFixed(2) }));
+    }],
+    ['press U to unpin a brass corner pin so the canvas sags deeper, then drag another pin to pleat', async (page) => {
+      const b = await box(page);
+      await page.keyboard.press('u'); await page.waitForTimeout(300);
+      const p = await page.evaluate(() => ({ x: pins[2].x, y: pins[2].y }));
+      await page.mouse.move(b.x + p.x, b.y + p.y); await page.mouse.down();
+      await page.mouse.move(b.x + p.x - 45, b.y + p.y + 30, { steps: 6 }); await page.mouse.up();
+      await page.waitForTimeout(450);
+      return page.evaluate(() => ({ pinToggles, pinnedCount: pins.filter(x => x.active).length, tugs }));
+    }],
+  ],
   '157': [
     ['click and drag across the Edmondson railway ticket strips to punch rhythmic gate holes', async (page) => {
       const b = await box(page);
