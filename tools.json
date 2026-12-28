@@ -8451,5 +8451,275 @@
   "no": "166",
   "slug": "unstretched-cloth",
   "file": "tools/166-unstretched-cloth.html"
+ },
+ {
+  "title": "Tape Pull Versions",
+  "deep": true,
+  "category": "found-sound production",
+  "date": "2026-12-28",
+  "interaction": "Pulling magnetic tape out of cassette shells and stretching the loops: grab the tape hanging from any of four cassettes and pull it down. Every few centimetres of pull the tape passes a playback head and fires a chopped syllable of that cassette's voice memo, pitched by which cassette and how far it is pulled; pull speed sets the chop loudness. Let go and the tape springs back, throwing the last chop into a tape echo whose time follows how far the loop was stretched. Pull a loop past the red dub line and release to rewind: that cassette drops out of the groove (a dub version). Pull it past the line again to bring it back, and pull all four past the line together for the wide euphoric drop.",
+  "interaction_family": "Pulling magnetic tape out of cassette shells and stretching the loops",
+  "kicker": "FOUND-SOUND PRODUCTION · VOICE MEMOS ON CASSETTE, DUB VERSIONS AND TAPE-ECHO THROWS",
+  "bpm": 128,
+  "idea": "Dub mixing in the 1970s treated the mixing desk as an instrument: engineers made versions of a song by dropping parts out, bringing them back, and throwing single sounds into tape echo and spring reverb. Contemporary found-audio dance producers do something similar with phone voice memos and journal recordings, chopping emotional syllables over house and garage drums and holding parts back until a euphoric drop. Tape Pull Versions puts four voice-memo cassettes on a desk: you pull the tape out by hand to chop it, let it spring back to throw an echo, and pull past a line to drop a part out or bring the whole mix back.",
+  "controls": "6 slots (four voice-memo cassettes, kick and snare/clap); tempo, groove (UK garage or house), key and scale; tape spring stiffness, echo feedback, chop spacing, drop length; levels for chops, drums, bass and master; full-screen woodblock VJ view.",
+  "how": "Four cassettes sit in a row, each holding a voice memo or field recording, with a loop of brown tape hanging from each one. Grab a hanging loop and pull it down: every short stretch of pull plays the next chopped syllable, and pulling faster plays it louder. Let go and the tape springs back up, sending the last chop into a tape echo whose repeat time matches how far you stretched it. Pull a loop down past the red dub line and release: the tape rewinds into the shell and that cassette drops out of the groove, the way a dub version removes a part. Do it again to bring the part back. Pull all four loops past the line together and release for the wide drop, where every cassette returns with the drums and bass wide open. Keys 1 to 4 pull cassette 1 to 4, E throws an echo, V makes a version, Enter is the drop. Settings (G) hold tempo, groove, tuning and tape feel; the deck (D) holds your sounds with S and E trim handles; F is the full-screen view.",
+  "play": "The tape is the instrument: how far you pull chooses the syllable and the echo time, how fast you pull sets the accent, and letting go is the throw. Dropping a part out is the same gesture taken further, past the red line, so arrangement and phrasing live in one pull.",
+  "fonts": "family=Shippori+Mincho:wght@500;700&family=Zen+Kaku+Gothic+New:wght@500;700",
+  "manifesto": {
+   "name": "Found-sound production: dub versions and tape-echo throws applied to voice-memo chops over house and garage drums",
+   "short": "Dub versions and tape-echo throws (1970s dub mixing, 2020s found-audio dance)",
+   "author": "Inspired by Jamaican dub mixing of the 1970s and by contemporary found-audio house and garage producers who chop voice memos and field recordings",
+   "year": "1970s dub mixing; 2020s found-audio dance production",
+   "where": "Kingston, London and online",
+   "ideas": [
+    "In our words: a dub version treats the recorded song as raw material, removing and restoring parts so the rhythm section breathes.",
+    "In our words: a single sound thrown into tape echo returns as a trail of repeats that darken and soften, turning one syllable into a phrase.",
+    "In our words: absence builds tension; the moment the missing parts return is the release.",
+    "In our words: found-audio producers keep the grain of phone recordings, the room, the breath and the hesitation, and place short emotional fragments over syncopated garage and house drums.",
+    "In our words: a journal of small recordings becomes a set of hooks when each fragment is chopped, pitched and repeated in a groove."
+   ],
+   "quotes": [],
+   "system": "Four cassette loops hang above a playback head line. Pointer pulls stretch each loop; pull distance is quantised into chop steps, and each new step fires that cassette's slot through MMX.fire with a scale degree chosen by cassette and step. Release velocity and stretch set a tape-echo throw (a feedback delay with a lowpass in the loop). Pulling past the dub line and releasing toggles that cassette's mute in the step sequencer; releasing all four past the line opens the drop. The sequencer plays an original two-step garage or four-to-the-floor house pattern with a sub bass and scheduled cassette chops."
+  },
+  "design": {
+   "name": "Ukiyo-e woodblock print: flat areas of colour inside confident keyblock outlines, bokashi hand-wiped gradients, a vertical title cartouche, a small seal and warm paper tone (Edo period, 17th to 19th century)",
+   "short": "Ukiyo-e woodblock print",
+   "hallmarks": [
+    "Flat unmodulated colour areas bounded by dark keyblock outlines, here the cassette shells and desk",
+    "Bokashi gradients wiped by hand, here the sky behind the cassettes fading from indigo to warm paper",
+    "A vertical title cartouche with stacked characters, here a vertical title strip at the left",
+    "Warm paper ground with visible grain and a small red seal block"
+   ],
+   "works": [
+    "Landscape woodblock series of the 1830s with bokashi skies and cartouche titles",
+    "Actor portrait prints with flat colour robes and bold keyblock outlines (late 18th century)",
+    "Meisho picture albums and their vertical title slips (19th century)"
+   ]
+  },
+  "try": [
+   "Load four short voice memos or spoken phrases into slots 1 to 4 through the deck (D), trim each to one emotional phrase with the S and E handles, then pull each loop slowly to find the syllable that works as a hook.",
+   "Put a field recording of a street or a station into slot 2, pull its loop past the red dub line to drop it out during the build, then pull all four past the line for the drop so the street returns wide and bright.",
+   "Load a sung note into slot 3, stretch its loop far down and let go so the echo repeats are long, then pull it back up in small tugs to play a stuttering melody over the garage drums."
+  ],
+  "no": "167",
+  "slug": "tape-pull-versions",
+  "file": "tools/167-tape-pull-versions.html"
+ },
+ {
+  "title": "Bean Machine",
+  "deep": true,
+  "category": "generative systems",
+  "date": "2026-12-28",
+  "interaction": "Releasing balls into a bean machine (quincunx) and nudging its pins: click the hopper, or drag a ball out of it, to release a ball that falls under gravity and bounces left or right off each row of pins. Every pin strike sounds a soft tick from the ball's voice, and landing in one of nine bins plays that bin's tape loop fragment, pitched by the bin. Drag any pin sideways to move it, which biases where balls bounce, so the pile of balls in the bins, and the music, slowly changes shape. Balls that have landed stay in the bins as a growing histogram; click a bin to empty it. An oblique tending card on the right suggests a small change to make.",
+  "interaction_family": "Releasing balls into a bean machine and nudging its pins",
+  "kicker": "GENERATIVE SYSTEMS · THE BEAN MACHINE, CHANCE PATHS AND GARDENING BY NUDGING PINS",
+  "bpm": 72,
+  "idea": "A bean machine, or quincunx, is a board of staggered pins. Balls dropped from the top bounce left or right at each pin, and after many rows they pile up in bins as a bell-shaped curve, even though every single bounce is unpredictable. As a generative music system it works like a garden: you release a few balls, listen to where chance takes them, and tend the result by nudging pins rather than placing every note. Unequal tape loops in the bins keep cycling at different lengths, so the pattern drifts and rewards both listening and ignoring.",
+  "controls": "7 slots (three ball voices, two bin loop fragments, bell tone and pin tick); tempo, key and scale; gravity, bounce randomness, pin bias, auto-release rate, loop lengths; levels; oblique tending cards; full-screen WPA poster VJ view.",
+  "how": "A bean machine board with staggered pins and nine bins stands in the middle of a poster. Click the hopper at the top, or drag a ball out of it, to release a ball. It falls and bounces off the pins, ticking softly at each strike, and lands in a bin, where it plays that bin's loop fragment. Drag any pin left or right to nudge it: balls that meet a shifted pin are more likely to bounce to one side, so you shape the pile without choosing notes. Landed balls stack up in the bins as a histogram; click a bin to empty it and hear its loop. Each bin also runs a tape loop of its own length, so the texture keeps changing. Click the oblique tending card on the right for a suggestion, and click it again for another. Keys: B releases a ball, C draws a card, X empties all bins. Settings (G) hold gravity, chance, tempo and tuning; the deck (D) holds your sounds with S and E trim handles; F is the full-screen view.",
+  "play": "You never place a note directly. You release, watch the bounces, and nudge pins so the probabilities lean somewhere new. The histogram that grows in the bins is both the picture of chance and the memory of what has sounded.",
+  "fonts": "family=Alfa+Slab+One&family=Oswald:wght@400;600",
+  "manifesto": {
+   "name": "Generative systems: the bean machine (quincunx), chance paths through pins, binomial piles, unequal tape loops and gardening by nudging",
+   "short": "The bean machine (quincunx) as a generative system",
+   "author": "Inspired by the bean machine demonstrated in the 1870s to show the binomial distribution, and by generative and ambient studio practice that treats a system as a garden to tend",
+   "year": "1870s onwards",
+   "where": "Lecture demonstrations and generative studios",
+   "ideas": [
+    "In our words: many small independent chances, each a bounce left or right, add up to a predictable bell-shaped pile.",
+    "In our words: no single ball's path can be foretold, yet the shape of many paths can.",
+    "In our words: moving one pin slightly changes the odds downstream, a small act of tending with large cumulative effects.",
+    "In our words: loops of unequal length drift past each other, so a generative piece never repeats exactly and can be listened to or ignored.",
+    "In our words: an oblique prompt card suggests a change of approach rather than a setting, keeping the gardener curious."
+   ],
+   "quotes": [],
+   "system": "Balls are simulated with gravity, velocity and collisions against staggered rows of pins. At each collision the bounce direction depends on which side of the pin the ball hits, plus a random term and the pin's own sideways offset. Pin strikes fire a short tick; landings fire the bin's slot, pitched by bin position in the chosen scale, and add to that bin's count, which sets how often its unequal-length loop repeats. Oblique cards apply small changes such as shifting a row of pins or changing loop lengths."
+  },
+  "design": {
+   "name": "WPA silkscreen travel poster: flat bold colour shapes, simplified monumental forms, strong diagonal composition, limited palette of cream, brick red, navy and ochre, and heavy slab-serif or gothic lettering (United States, late 1930s)",
+   "short": "WPA silkscreen travel poster",
+   "hallmarks": [
+    "Flat unmodulated colour areas with crisp edges and no gradients, here the board, bins and sky",
+    "Limited palette of cream, brick red, navy and ochre",
+    "Simplified monumental shapes and strong diagonals, here the triangular field of pins",
+    "Heavy slab-serif title lettering with wide gothic captions"
+   ],
+   "works": [
+    "National park silkscreen travel posters produced by the WPA Federal Art Project (late 1930s)",
+    "WPA poster division exhibition and public health posters (1936 to 1941)",
+    "Silkscreen posters of American civic buildings and dams from the same poster divisions"
+   ]
+  },
+  "try": [
+   "Load three short vocal or instrument fragments into slots 1 to 3 through the deck (D), trim each with the S and E handles, then release a handful of balls and listen to how the bins share them out.",
+   "Put a field recording into slot 4 and a sustained chord into slot 5, nudge the pins in the top rows to one side, and let the unequal loops drift while you do something else.",
+   "Draw an oblique card, follow its suggestion, then record a few minutes with REC and use the quiet passages as ambient beds."
+  ],
+  "no": "168",
+  "slug": "bean-machine",
+  "file": "tools/168-bean-machine.html"
+ },
+ {
+  "title": "Gong Circles",
+  "deep": true,
+  "category": "music theory",
+  "date": "2026-12-28",
+  "interaction": "Turning nested gong circles past a fixed striker: grab any of four concentric rings and drag around its circumference to rotate it. Each ring carries markers; when a marker passes the striker at the top, that ring sounds its gong or metallophone voice. The outer ring has one large gong marker that closes the whole cycle, the next has markers every half cycle, the next every quarter, and the inner ring carries the quicker beats, so the nested cycles of colotomy become something you turn by hand. Flick a ring and it keeps turning with momentum; press Space to let all four rings turn by themselves at their own speeds.",
+  "interaction_family": "Turning nested gong circles past a fixed striker",
+  "kicker": "MUSIC THEORY · COLOTOMIC STRUCTURE: NESTED CYCLES MARKED BY GONGS",
+  "bpm": 84,
+  "idea": "In Javanese and Balinese gamelan, a long cycle is divided and subdivided by different gongs and kettle gongs. The largest gong marks the end of the whole cycle, smaller gongs mark its halves and quarters, and quicker instruments mark the beats in between. This hierarchy of nested cycles is called colotomy, from a word meaning cutting into parts. Gong Circles lays the cycles out as four nested rings that you turn past a fixed striker, so you can hear how a large form is built from markers at different levels.",
+  "controls": "6 slots (large gong, kenong-type kettle, kempul-type hanging gong, ketuk-type small kettle, metallophone melody and soft beater); tempo, cycle length, key and scale (including pelog-like and slendro-like sets); ring speeds, friction, melody density; levels; full-screen girih VJ view.",
+  "how": "Four concentric rings sit inside a girih star pattern, each with coloured markers. Grab a ring and drag around it to turn it: whenever one of its markers passes the red striker at the top, that ring sounds. The outer ring sounds the large gong once per turn and closes the cycle; the next rings mark the halves and quarters; the inner ring plays the quicker beats and a metallophone melody. Flick a ring to set it spinning, and it slows down with friction. Press Space and the rings turn on their own at nested speeds, one full turn of the outer ring for every two, four and eight turns of the inner ones. Keys 1 to 4 strike rings 1 to 4, and the arrow keys turn the selected ring. Settings (G) hold tempo, cycle, tuning and ring speeds; the deck (D) holds your sounds with S and E trim handles; F is the full-screen view.",
+  "play": "Turning a ring is turning time: the angle you move is the part of the cycle you play. Because each ring divides the cycle differently, lining markers up under the striker makes the strong points where several gongs sound together.",
+  "fonts": "family=Amiri:wght@400;700&family=Reem+Kufi:wght@500;700",
+  "manifesto": {
+   "name": "Colotomic structure: nested cycles marked by gongs of different sizes in gamelan music",
+   "short": "Colotomic structure (gamelan)",
+   "author": "Inspired by the colotomic practice of Javanese and Balinese gamelan, in which gongs of different sizes mark the levels of a cycle",
+   "year": "Traditional, documented from the 19th century",
+   "where": "Java and Bali",
+   "ideas": [
+    "In our words: the largest gong sounds at the end of the cycle and gives the music its longest unit of time.",
+    "In our words: smaller gongs divide the cycle into halves, quarters and eighths, so listeners can feel where they are inside the form.",
+    "In our words: the melody is often slow and shared, while the markers articulate its phrases.",
+    "In our words: coincidence matters: when several markers fall together, the moment is heavier and more final.",
+    "In our words: cycles can be long, so form is felt as a return rather than as a short repeated bar."
+   ],
+   "quotes": [],
+   "system": "Four rings each hold an angle and a list of marker angles (1, 2, 4 and 8 markers). Dragging computes the pointer angle around the centre, finds which ring was grabbed, and rotates it by the change in angle. A marker sounds when its angle crosses the striker at the top, firing that ring's slot; the inner ring also plays scale degrees from a slow melodic pattern. On release the ring keeps its angular velocity and slows by friction. During PLAY the rings rotate at nested speeds set by tempo and cycle length."
+  },
+  "design": {
+   "name": "Girih geometric strapwork: interlocking star polygons, strap bands that cross and weave, tiled rosettes, and a palette of turquoise, cobalt, white and black line on warm plaster (Persia and the Islamic world, 11th to 16th century)",
+   "short": "Girih geometric strapwork",
+   "hallmarks": [
+    "Interlocking star polygons and rosettes built from a compass-and-straightedge grid",
+    "Strap bands that appear to weave over and under one another",
+    "Turquoise, cobalt and white tiles with fine black outlines on warm plaster",
+    "Repeating rotational symmetry, here echoed by the four nested rings"
+   ],
+   "works": [
+    "Girih tile panels in Persian mosques and shrines (14th and 15th century)",
+    "Geometric strapwork frontispieces in illuminated manuscripts (13th to 15th century)",
+    "Star-and-polygon tile mosaics of Central Asian portals (14th and 15th century)"
+   ]
+  },
+  "try": [
+   "Load a large low sound, such as a bowed gong or a bass note, into slot 1 and short metallic hits into slots 2 to 4 through the deck (D), trimming each with the S and E handles, then turn the outer ring slowly to hear the cycle close.",
+   "Put a spoken phrase into slot 5 so the inner ring's melody becomes chopped speech, then press Space and let the nested rings turn by themselves.",
+   "Flick two rings in opposite directions and record with REC while they slow down, catching the moments when their markers meet under the striker."
+  ],
+  "no": "169",
+  "slug": "gong-circles",
+  "file": "tools/169-gong-circles.html"
+ },
+ {
+  "title": "Sand Plate",
+  "deep": true,
+  "category": "nature/philosophy",
+  "date": "2026-12-28",
+  "interaction": "Bowing the edge of a sand-covered plate: grab the bow at the right edge of a square metal plate and drag it up and down along the edge, as a violin bow is drawn across a plate. Bowing speed sets loudness, and where you bow along the edge chooses the vibration mode. The plate rings with a sustained tone, and hundreds of sand grains bounce away from the moving parts and settle along the still nodal lines, drawing the mode's figure. When the figure settles, the nodal pattern is read as a chord. Sprinkle fresh sand by clicking the plate, and change mode by bowing at a different point on the edge.",
+  "interaction_family": "Bowing the edge of a sand-covered plate",
+  "kicker": "NATURE AND PHILOSOPHY · CHLADNI FIGURES: SAND GATHERING ON THE NODAL LINES OF A VIBRATING PLATE",
+  "bpm": 66,
+  "idea": "In the 1780s it was shown that a metal plate sprinkled with sand and bowed at its edge vibrates in patterns. The sand jumps away from the parts that move most and gathers along the lines that stay still, the nodal lines, making stars, crosses and lattices that change with pitch and with where the plate is bowed or touched. The figures made visible an old philosophical idea: invisible vibration has a hidden order, and form can emerge from motion. Sand Plate lets you bow a plate, hear its mode, and watch your own sounds settle into its figure.",
+  "controls": "6 slots (bow tone, three nodal voices, sand hiss and plate knock); tempo, key and scale; bow friction, sand amount, grain speed, mode count; levels; full-screen seismograph VJ view.",
+  "how": "A square dark plate dusted with pale sand sits on a seismograph-style chart. Grab the bow, the long thin stick at the right edge, and drag it up and down along the edge. The plate begins to sing, louder the faster you bow, and the sand grains hop away from the vibrating areas and settle on the still lines, slowly drawing a figure. Where you bow along the edge chooses the mode: bow near a corner for a simple cross, nearer the middle for stars and lattices. When the sand settles, the figure is read as a chord whose notes come from the nodal lines. Click anywhere on the plate to sprinkle fresh sand, and double-click to knock the plate and scatter it. Keys: hold B to bow without the mouse, M changes mode, S sprinkles sand. Settings (G) hold bow friction, sand, tempo and tuning; the deck (D) holds your sounds with S and E trim handles; F is the full-screen view.",
+  "play": "The bow is a continuous gesture: keep moving and the tone is sustained, stop and it fades. The sand is the score that the vibration writes, and reading where it settles turns a physical pattern into harmony.",
+  "fonts": "family=Courier+Prime:wght@400;700&family=Libre+Baskerville:wght@400;700",
+  "manifesto": {
+   "name": "Chladni figures: sand gathering on the nodal lines of a vibrating plate, and form emerging from vibration",
+   "short": "Chladni figures (1787)",
+   "author": "Inspired by the plate figures published in 1787 and by later studies of vibrating plates and nodal lines",
+   "year": "1787",
+   "where": "Europe",
+   "ideas": [
+    "In our words: a bowed plate vibrates in modes, each with areas that move strongly and lines that stay still.",
+    "In our words: sand bounces away from motion and collects on the still nodal lines, so the invisible mode becomes visible.",
+    "In our words: bowing or touching the plate at different places favours different modes and different figures.",
+    "In our words: higher modes divide the plate into more regions and draw more intricate figures.",
+    "In our words: the figures suggest that form can be a trace left by motion, an idea that links acoustics with natural pattern."
+   ],
+   "quotes": [],
+   "system": "Plate modes are modelled as combinations of cosines, cos(n pi x) cos(m pi y) minus cos(m pi x) cos(n pi y), whose zero lines are the nodal lines. Bow position along the edge selects the mode pair (n, m). Bow speed drives a sustained bowed voice from slot 1 through a resonant filter. Sand grains move down the gradient of vibration amplitude with random hops, settling near nodes. When the bow stops, the settled figure is read by sampling nodal regions and firing the nodal voice slots as a chord in the chosen scale."
+  },
+  "design": {
+   "name": "Seismograph drum chart: smoked or inked paper wrapped on a rotating drum, fine parallel trace lines, time marks along the edge, a red registration stamp and plain scientific serif captions (late 19th to mid 20th century)",
+   "short": "Seismograph drum chart",
+   "hallmarks": [
+    "Long parallel trace lines running across the sheet like a drum recording",
+    "Small time marks and ruled edges, here around the plate",
+    "A single red registration stamp and typed or serif captions",
+    "Dark ink on warm off-white paper, with the plate itself as a dark square"
+   ],
+   "works": [
+    "Smoked-paper seismograms from early observatory drum recorders (late 19th century)",
+    "Ink-trace seismograph records with minute marks (early 20th century)",
+    "Published plates of Chladni figures from acoustics treatises (1787 onwards)"
+   ]
+  },
+  "try": [
+   "Load a bowed string or voice into slot 1 through the deck (D), trim it with the S and E handles, then bow the edge slowly and listen to your sound sustain while the sand draws its figure.",
+   "Put three different short sounds into slots 2 to 4 so the chord read from the settled sand is made of your own recordings, then bow at different points on the edge to change the figure and the chord.",
+   "Sprinkle sand, bow quickly for a bright complex mode, stop, and record the chord with REC; repeat for several modes and use the recordings as a sequence."
+  ],
+  "no": "170",
+  "slug": "sand-plate",
+  "file": "tools/170-sand-plate.html"
+ },
+ {
+  "title": "Glass Lift",
+  "deep": true,
+  "category": "art manifesto",
+  "date": "2026-12-28",
+  "interaction": "Riding an external glass lift up and down a tower: grab the glass lift car on the outside of a stepped tower and drag it up or down. As the car passes each floor, that floor sounds its voice, pitched by height, and the speed of the ride sets how loud and bright it is. Let go and the car keeps moving with momentum, slowing as it glides, and passing more floors on the way. Ride to the top floor, the roof terrace, to open the sky: a wide chord and a rush of air. Drag the small cable counterweight on the other side to change how quickly the lift glides.",
+  "interaction_family": "Riding an external glass lift up and down a tower",
+  "kicker": "ART MANIFESTO · THE FUTURIST ARCHITECTURE MANIFESTO (1914): LIFTS, GLASS, IRON AND THE CITY OF SPEED",
+  "bpm": 112,
+  "idea": "The 1914 manifesto of Futurist architecture imagined a new city built for speed: stepped towers of glass, iron and concrete, lifts climbing up the outside of buildings like serpents of glass and iron, streets on several levels, and decoration thrown away in favour of calculation and bold simplicity. Glass Lift turns that vertical city into an instrument: a stepped tower with an external glass lift that you ride by hand, each floor a voice, and the roof a place where the whole city opens out.",
+  "controls": "7 slots (six floor voices and a roof chord / air rush); tempo, key and scale; lift glide, counterweight, floor count, pulse; levels; full-screen streamline VJ view.",
+  "how": "A stepped tower of glass and iron rises in the middle of a streamline poster, with a glass lift shaft running up its outside. Grab the lift car and drag it up or down. Each time the car passes a floor, that floor plays its sound, higher as you climb, and faster rides play louder and brighter. Let go and the car glides on with momentum, passing more floors as it slows. Reach the roof terrace at the top to open the sky with a wide chord and a rush of air. The counterweight on the other side of the tower can be dragged up or down to change how long the lift glides. Press Space to send a pulse of traffic along the elevated roads at the base. Keys: Up and Down ride the lift one floor, T sends it to the roof. Settings (G) hold glide, tempo and tuning; the deck (D) holds your sounds with S and E trim handles; F is the full-screen view.",
+  "play": "The lift is a vertical fader you ride rather than slide: position chooses the floor, speed shapes the sound, and momentum after release lets one gesture keep playing. The architecture is the score, read from bottom to top.",
+  "fonts": "family=Limelight&family=Josefin+Sans:wght@400;600;700",
+  "manifesto": {
+   "name": "Manifesto of Futurist Architecture (1914): the city of speed, stepped towers, external glass lifts and the end of decoration",
+   "short": "Manifesto of Futurist Architecture (1914)",
+   "author": "Inspired by the 1914 manifesto of Futurist architecture and its vision of a vertical city of glass, iron and lifts",
+   "year": "1914",
+   "where": "Milan",
+   "ideas": [
+    "In our words: architecture should be invented from the new materials and the new life of speed, not copied from the past.",
+    "In our words: lifts should no longer hide inside stairwells but climb the outside of buildings like serpents of glass and iron.",
+    "In our words: houses and streets should be built on several levels, with metal walkways and fast-moving pavements.",
+    "In our words: decoration is replaced by the beauty of bold lines, calculation and daring simplicity.",
+    "In our words: every generation should build its own city, so the architecture stays as temporary and changing as the life inside it."
+   ],
+   "quotes": [],
+   "system": "The lift car has a vertical position and velocity along the tower. Dragging sets its position directly; on release it keeps the drag velocity and slows with friction set by the counterweight. Floors are horizontal bands; crossing a band boundary fires that floor's slot through MMX.fire, with pitch rising by scale degree with height and gain and filter brightness rising with speed. Reaching the roof fires the roof slot as a wide chord. During PLAY a traffic pulse runs along the base roads and the lift can be left to glide."
+  },
+  "design": {
+   "name": "Streamline moderne: long horizontal speed lines, rounded corners, smooth bands, chrome-like greys with cream, teal and red accents, and sleek geometric sans-serif lettering (1930s)",
+   "short": "Streamline moderne",
+   "hallmarks": [
+    "Long horizontal speed lines and smooth rounded bands suggesting motion",
+    "Rounded corners and curved ends on panels and windows",
+    "Chrome-like greys with cream, teal and red accents",
+    "Sleek geometric lettering with wide spacing, here the title and floor numbers"
+   ],
+   "works": [
+    "Streamline moderne ocean liner and railway posters of the 1930s",
+    "Rounded corner buildings and diners with horizontal banding (1930s)",
+    "Art moderne product catalogues and appliance adverts with speed lines (1930s)"
+   ]
+  },
+  "try": [
+   "Load six short sounds that rise in character, such as footsteps, doors, voices and traffic, into slots 1 to 6 through the deck (D), trimming each with the S and E handles, then ride the lift slowly from the street to the roof.",
+   "Put a field recording of a city into slot 7 so the roof opens onto your own sky, then flick the lift upward and let it glide.",
+   "Drag the counterweight low for a long glide, ride up and down in rhythm with the traffic pulse from Space, and record with REC."
+  ],
+  "no": "171",
+  "slug": "glass-lift",
+  "file": "tools/171-glass-lift.html"
  }
 ]
