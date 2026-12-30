@@ -1,5 +1,19 @@
 # Devlog
 
+## 30 December 2026 · 172 to 176, five more instruments with their own ways to play: zippered journal, crossbreed nursery, suspension clasp, swerving atoms, correspondence veils
+
+**Feedback:** no comments on GitHub feedback issues #1 to #25 and no new chat messages about these tools found since 28 December. Tool 172 responds to Craig's stated liking for mid-century type specimens and printed ephemera. Every tool keeps the draggable START and END trim handles.
+
+| # | Tool | Category | Source idea | Design homage | New way to play |
+|---|---|---|---|---|---|
+| 172 | Zippered Journal | found-sound production | Intercut audio diaries: alternating voice memos and field recordings over dance drums | Mid-century type specimen covers | Zipping and unzipping curved seams: pull each of three zipper tabs upward to interlock a voice-memo layer with a field-recording layer, tooth by tooth. Leaning left or right while zipping favours one of the two layers. Pull down to unzip and thin the arrangement. Close all three zippers to release the euphoric drop. |
+| 173 | Crossbreed Nursery | generative systems | Artificial evolution as a generative composition method | Nordic mid-century textile print | Lassoing drifting sound organisms: draw a closed ring around two or more organisms to breed a hybrid. The child inherits notes, sounds and loop lengths from its parents. A clockwise ring preserves their traits; an anticlockwise ring mutates them. Ring a single organism to shelter it from retirement. |
+| 174 | Suspension Clasp | music theory | Suspension and resolution in tonal harmony | Dressmaking pattern tissue | Clipping voice ribbons into spring clasps: lift a voice pendant upward into its clasp to prepare and hold the note. The harmony then changes underneath and the held note becomes a suspension. Pull the pendant downward out of the clasp to release it; it falls by one scale step to a consonant resolution. |
+| 175 | Swerving Atoms | nature/philosophy | Epicurean atomism and the swerve | Papel picado festival banners | Swiping falling atoms off course: sweep across descending atoms to knock them sideways in the direction of your stroke. Deflected atoms collide and bind into clusters, and each cluster sounds as a chord or arpeggio. At the bottom, clusters dissolve and their atoms return from above. |
+| 176 | Correspondence Veils | art manifesto | The Symbolist Manifesto of 1886 | Mughal miniature painting | Laying, overlapping and stretching translucent veils: drag three gauzy veils by their central medallions across six symbolic emblems. Each veil changes the sound of the emblems beneath it, and overlapping veils combine their changes. Pull a veil’s diamond-shaped corner to spread or gather the fabric. |
+
+**Tested in headless Chrome:** all five passed the basic, deep, surface and trim-handle tests, with no console errors. Checks covered local file opening, audio output from simulated pointer gestures, sample and folder loading, START and END handles, preset saving, loading, export and import, WAV recording and full-screen VJ mode. None of today's tools uses sensors.
+
 ## 28 December 2026 · 167 to 171, five more instruments with their own ways to play: tape pull versions, bean machine, gong circles, sand plate, glass lift
 
 **Feedback:** no comments on any GitHub feedback issue (#1 to #24) since the 25 December batch, so no issue replies were needed. Direction continues from the 27 October notes (joy, five a day, deeper, your own sounds), the 1 November note on 77 (keep the START and END trim handles) and the 30 November rule that every tool invents its own way to play. The README feedback list, which had stopped at 18 December, now also records the 23 and 25 December cycles.

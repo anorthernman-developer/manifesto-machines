@@ -1,6 +1,62 @@
 // Per-tool simulated gestures for surface.js. Each returns a promise; coordinates come from the tool's own geometry.
 const box = async (page) => page.evaluate(() => { const r = document.querySelector('#cv').getBoundingClientRect(); return { x: r.left, y: r.top, w: r.width, h: r.height }; });
 module.exports = {
+  '172': [
+    ['pull a zipper upward to interlock voice and field recording', async page => {
+      const P=await page.evaluate(()=>{const r=document.querySelector('#cv').getBoundingClientRect();return {x:r.left+view.x,y:r.top+view.y,s:view.s,px:zx(0,zy(zips[0].p)),py:zy(zips[0].p)+20};});
+      const X=x=>P.x+x*P.s,Y=y=>P.y+y*P.s;
+      await page.mouse.move(X(P.px),Y(P.py));await page.mouse.down();
+      await page.mouse.move(X(P.px+40),Y(P.py-250),{steps:15});await page.mouse.up();
+      return page.evaluate(()=>({closure:zips.map(z=>+z.p.toFixed(2))}));
+    }],
+    ['push a zipper down to open the seam', async page => {
+      const P=await page.evaluate(()=>{const r=document.querySelector('#cv').getBoundingClientRect();return {x:r.left+view.x,y:r.top+view.y,s:view.s,px:zx(0,zy(zips[0].p)),py:zy(zips[0].p)+20};});
+      await page.mouse.move(P.x+P.px*P.s,P.y+P.py*P.s);await page.mouse.down();
+      await page.mouse.move(P.x+P.px*P.s,P.y+(P.py+150)*P.s,{steps:10});await page.mouse.up();
+      return page.evaluate(()=>({closure:+zips[0].p.toFixed(2)}));
+    }]
+  ],
+  '173': [
+    ['lasso two organisms to breed a hybrid', async page => {
+      const P=await page.evaluate(()=>{const r=document.querySelector('#cv').getBoundingClientRect();return {x:r.left+view.x,y:r.top+view.y,s:view.s,a:{x:pop[0].x,y:pop[0].y},b:{x:pop[1].x,y:pop[1].y}};});
+      const cx=(P.a.x+P.b.x)/2,cy=(P.a.y+P.b.y)/2,rx=Math.abs(P.b.x-P.a.x)/2+85,ry=120;
+      const pt=k=>[P.x+(cx+Math.cos(k/32*Math.PI*2)*rx)*P.s,P.y+(cy+Math.sin(k/32*Math.PI*2)*ry)*P.s];
+      await page.mouse.move(...pt(0));await page.mouse.down();
+      for(let k=1;k<=32;k++)await page.mouse.move(...pt(k));
+      await page.mouse.up();
+      return page.evaluate(()=>({population:pop.length,generations:pop.map(o=>o.gen)}));
+    }]
+  ],
+  '174': [
+    ['lift a voice into its clasp and pull it down to resolve', async page => {
+      const P=await page.evaluate(()=>{const r=document.querySelector('#cv').getBoundingClientRect();return {x:r.left+view.x,y:r.top+view.y,s:view.s,px:VX[0],py:voices[0].y};});
+      const X=P.x+P.px*P.s,Y=y=>P.y+y*P.s;
+      await page.mouse.move(X,Y(P.py));await page.mouse.down();await page.mouse.move(X,Y(245),{steps:12});await page.mouse.up();
+      await page.waitForTimeout(1700);
+      const held=await page.evaluate(()=>({state:voices[0].state,label:voices[0].label,chord:chordName()}));
+      const y=await page.evaluate(()=>voices[0].y);
+      await page.mouse.move(X,Y(y));await page.mouse.down();await page.mouse.move(X,Y(450),{steps:10});await page.mouse.up();
+      return {held,after:await page.evaluate(()=>voices[0].label)};
+    }]
+  ],
+  '175': [
+    ['sweep across falling atoms to deflect them', async page => {
+      const P=await page.evaluate(()=>{const r=document.querySelector('#cv').getBoundingClientRect();return {x:r.left+view.x,y:r.top+view.y,s:view.s,a:{x:atoms[0].x,y:atoms[0].y},b:{x:atoms[2].x,y:atoms[2].y}};});
+      await page.mouse.move(P.x+(P.a.x-45)*P.s,P.y+P.a.y*P.s);await page.mouse.down();
+      await page.mouse.move(P.x+(P.b.x+40)*P.s,P.y+P.b.y*P.s,{steps:18});await page.mouse.up();
+      return page.evaluate(()=>({collisions,clusters:atoms.map(a=>a.members.length)}));
+    }]
+  ],
+  '176': [
+    ['move a veil over an emblem and stretch it', async page => {
+      const P=await page.evaluate(()=>{const r=document.querySelector('#cv').getBoundingClientRect();return {x:r.left+view.x,y:r.top+view.y,s:view.s,v:{...veils[0]},e:{...EMB[0]}};});
+      const go=(x,y,steps)=>page.mouse.move(P.x+x*P.s,P.y+y*P.s,{steps:steps||1});
+      await go(P.v.x,P.v.y);await page.mouse.down();await go(P.e.x+65,P.e.y,15);await page.mouse.up();
+      const C=await page.evaluate(()=>corner(veils[0]));
+      await go(C.x,C.y);await page.mouse.down();await go(C.x+100,C.y+50,10);await page.mouse.up();
+      return page.evaluate(()=>({masks:EMB.map(mask),radius:Math.round(veils[0].rx)}));
+    }]
+  ],
   '168': [
     ['click the hopper to release balls that bounce down into the bins', async (page) => {
       const b = await box(page);

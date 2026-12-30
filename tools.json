@@ -8721,5 +8721,274 @@
   "no": "171",
   "slug": "glass-lift",
   "file": "tools/171-glass-lift.html"
+ },
+ {
+  "title": "Zippered Journal",
+  "category": "found-sound production",
+  "interaction_family": "Zipping and unzipping curved seams that interlock voice and field recordings",
+  "interaction": "Zipping and unzipping curved seams: pull each of three zipper tabs upward to interlock a voice-memo layer with a field-recording layer, tooth by tooth. Leaning left or right while zipping favours one of the two layers. Pull down to unzip and thin the arrangement. Close all three zippers to release the euphoric drop.",
+  "idea": "Three oversized zippers stitch an emotional voice memo to the sounds of a place, building from separate fragments through garage or house drums to a euphoric drop.",
+  "how": "Grab one of the large zipper tabs and pull it upward along its curved seam. Every pair of teeth that closes plays a fragment. While dragging, lean to the left to favour the voice or to the right to favour the field recording; stay in the middle to alternate. Pull downward to open the seam and remove fragments from the loop. Close all three seams for a four-bar drop. Press Space to play the resulting arrangement. Keys 1 to 3 choose a zipper and Up and Down move it; B changes between garage and house. A closes all three zippers.",
+  "play": "The closed portion of each zipper is the active part of a loop. The direction and sideways position of your hand decide which fragments enter it. All three seams together control the build: the more teeth are closed, the brighter and busier the drums become.",
+  "controls": "Six sample slots; three zippers with per-tooth layer choices; garage or house drums; tempo, key, scale, density, note length, swing, drum level; reverb, delay and full-screen VJ.",
+  "manifesto": {
+   "name": "Intercut audio diaries: alternating voice memos and field recordings over dance drums",
+   "short": "Intercut audio diary production",
+   "author": "Inspired by Intercut audio diary production",
+   "year": "2000s onwards",
+   "where": "Portable recording and electronic dance music",
+   "ideas": [
+    "In our words: A producer gathers short personal recordings and the environmental sounds around them, keeping fragments from different moments together.",
+    "In our words: Alternating a voice fragment with a place recording lets each interrupt and colour the other; joining them makes a single rhythmic phrase.",
+    "In our words: The arrangement builds by adding fragments, opening the tone and tightening the drums, then releases into a fuller chordal section."
+   ],
+   "quotes": [],
+   "system": "Each zipper joins two sample slots. Closed teeth retain a left, right or alternating choice and become events in the transport loop. Closure also controls drum intensity and brightness; fully closing all three zippers triggers chords, bass and a full drum pattern."
+  },
+  "design": {
+   "name": "Mid-century type specimen covers",
+   "short": "Mid-century type specimen covers",
+   "era": "1950s to 1960s",
+   "hallmarks": [
+    "Oversized display lettering treated as the main image",
+    "Cream paper, black ink and one strong spot colour",
+    "Strict ruled columns with small monospace specification labels",
+    "Repeated scales of type set beside boxed measurement lines"
+   ],
+   "works": [
+    "Post-war American type foundry specimen booklets of the 1950s",
+    "Mid-century packaging and printed carton specimen sheets",
+    "1950s printer sample books showing display faces at several sizes"
+   ]
+  },
+  "try": [
+   "Load a spoken phone memo into slot 1 and a recording of rain or a train into slot 3. Trim each to a short fragment with S and E, zip the left seam upward, then press Space.",
+   "Put two different days of vocal recordings into slots 1 and 2 and street sounds into slots 3 and 4. Lean left and right as you zip to alternate between memory and place.",
+   "Load a bass note into slot 5 and a sustained chord into slot 6, choose house drums in Settings, close all three zippers and record the drop with REC."
+  ],
+  "deep": true,
+  "date": "2026-12-30",
+  "bpm": 128,
+  "fonts": "family=Abril+Fatface&family=Courier+Prime:wght@400;700",
+  "kicker": "FOUND-SOUND PRODUCTION · INTERCUT AUDIO DIARY PRODUCTION",
+  "no": "172",
+  "slug": "zippered-journal",
+  "file": "tools/172-zippered-journal.html"
+ },
+ {
+  "title": "Crossbreed Nursery",
+  "category": "generative systems",
+  "interaction_family": "Lassoing drifting sound organisms to breed hybrid loops",
+  "interaction": "Lassoing drifting sound organisms: draw a closed ring around two or more organisms to breed a hybrid. The child inherits notes, sounds and loop lengths from its parents. A clockwise ring preserves their traits; an anticlockwise ring mutates them. Ring a single organism to shelter it from retirement.",
+  "idea": "A nursery of ambient loops evolves through guided crossbreeding, producing generations that can be listened to closely or left as background sound.",
+  "how": "Draw a ring around two neighbouring organisms and release. A new organism appears, combining their musical traits. Draw clockwise for faithful inheritance or anticlockwise for stronger mutation. Ring just one organism to shelter it or remove its shelter; sheltered organisms are outlined in gold. Tap an organism to hear it. When the nursery is full, the oldest unsheltered organism retires. Press Space to let every organism repeat its own unequal loop. P draws a tending card; 1 to 8 sound organisms.",
+  "play": "Your ring is a breeding decision rather than a drawing that stays on the screen. Inheritance, mutation and protection determine which loops survive, so you tend a population instead of writing every note.",
+  "controls": "Six sample slots; lasso breeding, sheltering, mutation, population retirement; unequal loop periods, tempo, key, scale, density, length, drift, wild growth; tending cards and effects.",
+  "manifesto": {
+   "name": "Artificial evolution as a generative composition method",
+   "short": "Artificial evolution in generative music",
+   "author": "Inspired by Artificial evolution in generative music",
+   "year": "1980s to 1990s",
+   "where": "Computer music and interactive generative art",
+   "ideas": [
+    "In our words: A population stores musical material as simple inherited traits.",
+    "In our words: Combining two parents and introducing small mutations produces new material that remains related to the old.",
+    "In our words: The listener acts as a gardener, choosing what to preserve while the system supplies variation.",
+    "In our words: Ambient results should reward close attention and still work when heard in the background."
+   ],
+   "quotes": [],
+   "system": "Six sample slots provide timbres for a population of up to eight organisms. Each genome contains two timbres, a blend, four melodic degrees, a loop period, brightness and stereo position. Crossover takes traits from different parents. Unequal periods drift in and out of alignment, and optional wild growth breeds without intervention."
+  },
+  "design": {
+   "name": "Nordic mid-century textile print",
+   "short": "Nordic mid-century textile print",
+   "era": "1950s",
+   "hallmarks": [
+    "Large flat botanical motifs repeated with slight variation",
+    "Muted mustard, rust, teal and cream",
+    "Asymmetric organic shapes with generous spacing",
+    "Soft rounded forms and relaxed, understated typography"
+   ],
+   "works": [
+    "Nordic printed cotton and linen designs of the 1950s",
+    "Mid-century Scandinavian furnishing fabric catalogues",
+    "Nordic exhibition textiles of the 1950s combining oversized leaves and flowers"
+   ]
+  },
+  "try": [
+   "Load a folder of soft field recordings through FOLDER. Ring two organisms whose new sounds you like and listen to the hybrid over several loops.",
+   "Trim a long sustained recording with S and E into slot 6, shelter an organism that uses that slot, and breed anticlockwise around it to create variations.",
+   "Enable wild growth in Settings, draw a tending card with P, lower the density and leave the nursery playing while you work; record a favourite passage with REC."
+  ],
+  "deep": true,
+  "date": "2026-12-30",
+  "bpm": 76,
+  "fonts": "family=Fraunces:wght@400;700&family=Nunito+Sans:wght@400;600;700",
+  "kicker": "GENERATIVE SYSTEMS · ARTIFICIAL EVOLUTION IN GENERATIVE MUSIC",
+  "no": "173",
+  "slug": "crossbreed-nursery",
+  "file": "tools/173-crossbreed-nursery.html"
+ },
+ {
+  "title": "Suspension Clasp",
+  "category": "music theory",
+  "interaction_family": "Clipping voice ribbons into spring clasps and pulling them free to resolve",
+  "interaction": "Clipping voice ribbons into spring clasps: lift a voice pendant upward into its clasp to prepare and hold the note. The harmony then changes underneath and the held note becomes a suspension. Pull the pendant downward out of the clasp to release it; it falls by one scale step to a consonant resolution.",
+  "idea": "Four ribbons turn preparation, suspension and resolution into a hand movement: hold a note, let the harmony change beneath it, then pull it free.",
+  "how": "Drag any voice pendant up into the spring clasp above it. The note you lift is the preparation. The clasp holds it, and after a short pause the harmony changes underneath. Clasp more voices during that pause to hold several at once. Pull a clasped pendant downward to resolve it by a descending step. Slide the lower harmony sheet sideways to change harmony yourself. Keys 1 to 4 clasp or release voices, H changes harmony immediately and U releases every clasp.",
+  "play": "Each ribbon remembers the pitch at which it was clipped. The lower sheet shows the changing harmony, and each clasp labels the interval between the held note and the bass. Releasing a ribbon moves that voice down one step, so tension and release can be seen and heard together.",
+  "controls": "Six sample slots; four independent held voices; harmonic choice, bass inversion, delay before harmony change, automatic resolution; tempo, key, seven-note scale, density, length and effects.",
+  "manifesto": {
+   "name": "Suspension and resolution in tonal harmony",
+   "short": "Harmonic suspension and resolution",
+   "author": "Inspired by Harmonic suspension and resolution",
+   "year": "15th century onwards",
+   "where": "Renaissance and Baroque European harmony",
+   "ideas": [
+    "In our words: A suspension begins with a preparation: the note is heard as a consonance in the current harmony.",
+    "In our words: When the other voices move to a new harmony, the held note remains and becomes dissonant.",
+    "In our words: The held note then usually descends by one step to a consonance. Common forms are 4–3, 7–6 and 9–8, counted upward from the bass.",
+    "In our words: Several suspensions can sound together, and delaying the release increases the sense of anticipation."
+   ],
+   "quotes": [],
+   "system": "The instrument chooses a new diatonic chord in which each held note is outside the chord and the scale step below it is inside. It also chooses a bass inversion that favours familiar suspension intervals. If a sixth is held and descends to a fifth, the label shows that gentler 6–5 movement. Free voices move to nearby notes of the new chord."
+  },
+  "design": {
+   "name": "Dressmaking pattern tissue",
+   "short": "Dressmaking pattern tissue",
+   "era": "19th century to mid-20th century",
+   "hallmarks": [
+    "Thin pale coloured paper with fine printed lines",
+    "Dashed cutting edges, notches and double-ended grain arrows",
+    "Pattern-piece outlines carrying size and cutting instructions",
+    "Elegant serif headings paired with small practical measurement type"
+   ],
+   "works": [
+    "Home dressmaking tissue patterns of the 1940s and 1950s",
+    "Printed sewing-pattern instruction sheets and envelope diagrams",
+    "Drafted tailoring templates with grainlines, notches and seam allowances"
+   ]
+  },
+  "try": [
+   "Load four contrasting sustained sounds into slots 1 to 4. Trim each with S and E to remove unwanted attacks, then clasp one voice at a time and listen to its release.",
+   "Load a deep bass into slot 5 and a chord or room texture into slot 6. Clasp two voices before the harmony changes and release them at different moments.",
+   "Set automatic resolution to four beats, press Space and record a sequence of suspensions. Try minor and dorian keys to hear how the same movements change colour."
+  ],
+  "deep": true,
+  "date": "2026-12-30",
+  "bpm": 84,
+  "fonts": "family=Bodoni+Moda:wght@400;700&family=Courier+Prime:wght@400;700",
+  "kicker": "MUSIC THEORY · HARMONIC SUSPENSION AND RESOLUTION",
+  "no": "174",
+  "slug": "suspension-clasp",
+  "file": "tools/174-suspension-clasp.html"
+ },
+ {
+  "title": "Swerving Atoms",
+  "category": "nature/philosophy",
+  "interaction_family": "Swiping falling atoms off course to cause collisions and composite chords",
+  "interaction": "Swiping falling atoms off course: sweep across descending atoms to knock them sideways in the direction of your stroke. Deflected atoms collide and bind into clusters, and each cluster sounds as a chord or arpeggio. At the bottom, clusters dissolve and their atoms return from above.",
+  "idea": "An ancient philosophy of atoms, empty space and unpredictable swerves becomes a field of falling notes that combine into temporary chords and then dissolve.",
+  "how": "Sweep the pointer across the falling atoms while holding it down. The direction of your sweep changes their course and bends each deflected atom towards a nearby atom lying that way. when they meet, they join and play together. A direct tap also gives an atom a small swerve. Press Space for a repeating pulse and a steady stream; atoms also drift silently while stopped so you can begin immediately. Keys 1 to 6 deflect an atom, and A sends a broad swerve across the field.",
+  "play": "The atoms normally fall in parallel without meeting. Your stroke introduces the deviation that makes encounters possible. Cluster size determines how many notes sound together, while dissolving at the lower edge returns every composite to separate atoms.",
+  "controls": "Six sample slots; atom count, fall speed, spontaneous swerve, cluster limit, collision and dissolution sounds; tempo, key, scale, density, length and effects.",
+  "manifesto": {
+   "name": "Epicurean atomism and the swerve",
+   "short": "Epicurean atomism",
+   "author": "Inspired by Epicurean atomism",
+   "year": "4th to 3rd century BCE",
+   "where": "Ancient Greece and Rome",
+   "ideas": [
+    "In our words: The physical world consists of indivisible atoms moving through empty space.",
+    "In our words: A minute, unpredictable swerve allows atoms to meet rather than continue forever along parallel paths.",
+    "In our words: Collisions create composite things, which exist for a time and eventually dissolve back into atoms.",
+    "In our words: The swerve was also used to explain how events and human choices need not be entirely predetermined."
+   ],
+   "quotes": [],
+   "system": "Atoms are individual notes travelling downward. Pointer strokes impart lateral velocity. Nearby atoms merge up to a chosen cluster limit, retaining the notes and timbres of their members. Clusters fall more slowly, play combined notes and dissolve at the lower boundary. Spontaneous swerves can be added in Settings."
+  },
+  "design": {
+   "name": "Papel picado festival banners",
+   "short": "Papel picado festival banners",
+   "era": "19th century to present",
+   "hallmarks": [
+    "Rows of brightly coloured paper banners with scalloped edges",
+    "Symmetrical cut-out flowers, birds and star shapes shown through perforations",
+    "Strong contrasting colours such as magenta, orange, turquoise and yellow",
+    "Rounded festive lettering and repeated decorative borders"
+   ],
+   "works": [
+    "Mexican papel picado banners made for festivals and family celebrations",
+    "Traditional chisel-cut tissue paper banners from Puebla and Mexico City",
+    "Contemporary papel picado installations using layered sheets of coloured tissue"
+   ]
+  },
+  "try": [
+   "Load six short percussive recordings with FOLDER and trim them with S and E. Sweep slowly through several atoms to turn separate hits into chords.",
+   "Put sustained vowel recordings into slots 1 to 4 and a low drone into slot 5. Increase note length and cluster limit, then record the clusters as they form.",
+   "Raise spontaneous swerve, lower the fall speed and press Space. Leave most atoms untouched, intervening only when you want a new chord, and watch the full-screen view with F."
+  ],
+  "deep": true,
+  "date": "2026-12-30",
+  "bpm": 96,
+  "fonts": "family=Fredoka:wght@600;700&family=Nunito+Sans:wght@400;600;700",
+  "kicker": "NATURE/PHILOSOPHY · EPICUREAN ATOMISM",
+  "no": "175",
+  "slug": "swerving-atoms",
+  "file": "tools/175-swerving-atoms.html"
+ },
+ {
+  "title": "Correspondence Veils",
+  "category": "art manifesto",
+  "interaction_family": "Laying, overlapping and stretching translucent veils over musical emblems",
+  "interaction": "Laying, overlapping and stretching translucent veils: drag three gauzy veils by their central medallions across six symbolic emblems. Each veil changes the sound of the emblems beneath it, and overlapping veils combine their changes. Pull a veil’s diamond-shaped corner to spread or gather the fabric.",
+  "idea": "Six emblems suggest different musical ideas, while layers of translucent veils reveal indirect meanings through darkness, resonance and memory.",
+  "how": "Grab the round medallion at the centre of a veil and move the veil across the emblems. An emblem sounds whenever the edge of a veil passes over it. The blue veil deepens and darkens, the green veil adds a high shimmer, and the gold veil creates repeating echoes. Overlap veils to combine these effects. Drag a diamond corner to stretch a veil. Tap any emblem, even through fabric, to hear its current form. Press Space for a slow reading of all six emblems. Keys 1 to 6 sound emblems; Q, W and E select a veil, which the arrow keys then move.",
+  "play": "The emblems keep their underlying notes, but their meaning changes with the layers placed over them. When two or more emblems share exactly the same combination of veils, they form a correspondence and answer one another softly.",
+  "controls": "Six sample slots; three movable and stretchable veils; correspondence strength, emblem order, tempo, key, seven-note scale, density, length and effects.",
+  "manifesto": {
+   "name": "The Symbolist Manifesto of 1886",
+   "short": "Symbolist Manifesto",
+   "author": "Inspired by Symbolist Manifesto",
+   "year": "1886",
+   "where": "France",
+   "ideas": [
+    "In our words: Art can evoke an inner idea instead of describing visible appearances directly.",
+    "In our words: Symbols suggest meaning indirectly, leaving room for imagination.",
+    "In our words: Poetry approaches music through suggestion, resonance and mood.",
+    "In our words: Different senses and images can correspond to one another without being explained literally."
+   ],
+   "quotes": [],
+   "system": "Six emblems play distinct samples and melodic figures. Three movable veils apply transformations based on coverage, and their effects accumulate where they overlap. Emblems sharing the same veil combination respond to each other, representing correspondence between separate images."
+  },
+  "design": {
+   "name": "Mughal miniature painting",
+   "short": "Mughal miniature painting",
+   "era": "16th to 18th centuries",
+   "hallmarks": [
+    "Flat, carefully arranged scenes surrounded by several decorative borders",
+    "Rich crimson, lapis blue, green and gold",
+    "Arched architectural frames and stylised flowering plants",
+    "Fine symmetry, delicate outlines and ornamental floral margins"
+   ],
+   "works": [
+    "Mughal court manuscript paintings of the 16th and 17th centuries",
+    "Illustrated Mughal albums with decorated floral borders",
+    "Mughal miniature scenes of palace gardens and arched pavilions"
+   ]
+  },
+  "try": [
+   "Load six recordings that suggest places or memories, one for each emblem. Trim each with S and E, then move a veil slowly over them.",
+   "Put a vocal phrase into slot 1 and a reversed or sustained sound into slot 4. Overlap the green and gold veils on both emblems to make them answer one another.",
+   "Spread all three veils across the centre, press Space and change the reading order in Settings. Record the result with REC and open the full-screen view with F."
+  ],
+  "deep": true,
+  "date": "2026-12-30",
+  "bpm": 88,
+  "fonts": "family=Cormorant+Garamond:wght@500;700&family=Karla:wght@400;600;700",
+  "kicker": "ART MANIFESTO · SYMBOLIST MANIFESTO",
+  "no": "176",
+  "slug": "correspondence-veils",
+  "file": "tools/176-correspondence-veils.html"
  }
 ]
