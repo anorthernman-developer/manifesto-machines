@@ -1,5 +1,21 @@
 # Devlog
 
+## 1 January 2027 · 177 to 181, five more instruments with their own ways to play: snowball memories, floating soap loops, sequence slinky, plank by plank, common wall
+
+**Feedback:** 1 Jan 2027: no new feedback. Every tool keeps the draggable START and END trim handles. Catalogue entries remain compatible with the digitalplay hub's Music section.
+
+| # | Tool | Category | Source idea | Design homage | New way to play |
+|---|---|---|---|---|---|
+| 177 | Snowball Memories | found-sound production | Cumulative layering of voice memos and field recordings in dance production | Silver Age comic-book printing | Rolling and growing a snowball: push the snowball through scattered voice memos and field recordings, which stick to it and join the loop. The ball grows heavier as it gathers sounds. Roll a large ball into the summit burst to release a euphoric drop. |
+| 178 | Floating Soap Loops | generative systems | Ambient studio feedback ecology: unequal loops and prompt-led interventions | Suminagashi floating-ink marbling | Blowing, detaching and joining soap bubbles: drag away from the wand or from empty space to stretch a film, then release to detach a bubble. The length of the pull sets the bubble size and loop length. Move bubbles between bright upper air and soft lower air, push two together to join their loops, or return one to the wand to release it. |
+| 179 | Sequence Slinky | music theory | Melodic sequence: diatonic repetition, transposition and inversion | Norwegian rosemaling | Stretching a coiled spring and plucking waves through its coils: grab any coil and pull it vertically to reshape a four-note motif, then release to send a vibrating wave through the spring. Pull the decorated end handle sideways to stretch the spring, or up and down to change how the motif is transposed. |
+| 180 | Plank by Plank | nature/philosophy | The Ship of Theseus: identity through gradual replacement | Amish quilt patterns | Pulling planks out of a ship: drag a plank downwards to remove it from the upper ship. A new plank with a different sound takes its place, and the removed plank joins a second ship below. Drag a plank from the lower ship upwards to exchange it with the corresponding plank above. |
+| 181 | Common Wall | art manifesto | Manifesto of the Union of Technical Workers, Painters and Sculptors | Czech cubist graphics | Dipping a paint roller and rolling it across a mural: move the roller over the wall to paint each faceted section with a sound. The roller gradually runs dry. Dip it into one of the trays along the bottom to refill or change colour, or use bare plaster to remove paint. Horizontal and vertical strokes give long and short notes. |
+
+**Tested in headless Chrome:** all five passed the basic, deep, surface, folder and trim-handle tests, with no console errors. Checks covered local file opening, audio output from simulated pointer gestures, sample and folder loading, START and END handles, preset saving, loading, export and import, WAV recording and full-screen VJ mode. None of today's tools uses sensors.
+
+**Fixes before publishing:** corrected hit detection on the mural in Common Wall, prevented Snowball Memories from repeatedly triggering the drop while remaining at the summit, made the Sequence Slinky factory presets change the sequence, and corrected overlapping labels and an overflowing toolbar.
+
 ## 30 December 2026 · 172 to 176, five more instruments with their own ways to play: zippered journal, crossbreed nursery, suspension clasp, swerving atoms, correspondence veils
 
 **Feedback:** no comments on GitHub feedback issues #1 to #25 and no new chat messages about these tools found since 28 December. Tool 172 responds to Craig's stated liking for mid-century type specimens and printed ephemera. Every tool keeps the draggable START and END trim handles.

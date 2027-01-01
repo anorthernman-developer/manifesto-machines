@@ -8990,5 +8990,270 @@
   "no": "176",
   "slug": "correspondence-veils",
   "file": "tools/176-correspondence-veils.html"
+ },
+ {
+  "title": "Snowball Memories",
+  "category": "found-sound production",
+  "interaction_family": "Rolling and growing a snowball to accumulate sound fragments",
+  "interaction": "Rolling and growing a snowball: push the snowball through scattered voice memos and field recordings, which stick to it and join the loop. The ball grows heavier as it gathers sounds. Roll a large ball into the summit burst to release a euphoric drop.",
+  "idea": "Everyday recordings gather into a rolling snowball, growing from a few intimate fragments into a full dance-floor release.",
+  "how": "Grab the snowball and drag it across the snow. Speech bubbles hold voice sounds and torn paper slips hold field recordings. Each fragment you touch plays immediately and joins the loop. With six or more fragments, roll into the burst on the right for four bars of euphoria. Pressing elsewhere on the snow and dragging sends the snowball towards your pointer. X sheds the latest fragment; after twelve, new fragments replace the oldest. Arrow keys also roll the ball.",
+  "play": "Your route decides which sounds accumulate and in what order. Gathered fragments set the arrangement, the growing size controls the build, and reaching the summit releases the drop.",
+  "controls": "Six sample slots; rolling snowball storing up to twelve fragments; garage or house drums; swing, brightness, momentum and drum level; tempo, key, scale, note length, density, reverb, delay and full-screen VJ.",
+  "manifesto": {
+   "name": "Cumulative layering of voice memos and field recordings in dance production",
+   "short": "Cumulative found-sound layering",
+   "author": "Inspired by Cumulative found-sound layering",
+   "year": "2000s onwards",
+   "where": "Portable recording and electronic dance music",
+   "ideas": [
+    "In our words: A producer can build a track by accumulating small recordings, keeping personal voices recognisable beside the sounds of everyday places.",
+    "In our words: Adding layers gradually, brightening the tone and tightening the drums creates anticipation before a dance-music drop.",
+    "In our words: In the drop, wider chords and a stronger bass line give the collected fragments a new harmonic setting."
+   ],
+   "quotes": [],
+   "system": "The snowball stores each collected fragment as an event in a one-bar loop. Its size opens the filter and adds drum fills. At the summit, slots 5 and 6 add bass and chords over garage or house drums, while some collected fragments repeat as short stutters."
+  },
+  "design": {
+   "name": "Silver Age comic-book printing",
+   "short": "Silver Age comic-book printing",
+   "era": "1950s to 1960s",
+   "hallmarks": [
+    "Thick black panel borders divide the page into a masthead and one large scene",
+    "Primary red, yellow and blue inks with visible halftone dots",
+    "Angular caption boxes, speech bubbles and jagged action bursts",
+    "Tall, slanted hand-lettered display type"
+   ],
+   "works": [
+    "American adventure and science-fiction comic books of the late 1950s",
+    "Pop art paintings and prints of enlarged comic panels from the early 1960s",
+    "Comic-book lettering and sound-effect layouts from the 1960s"
+   ]
+  },
+  "try": [
+   "Load a short phone recording of your own voice into slot 1 and rain into slot 3. Use D to trim both with the S and E handles, then roll through the speech bubbles and paper slips.",
+   "Put recordings from two different days into slots 1 and 2, and a train or street into slot 4. Roll in a winding path to mix them, press Space and listen to the loop.",
+   "Load your own bass note and sustained chord into slots 5 and 6. Choose house drums in Settings, gather at least six fragments and record the summit drop with REC."
+  ],
+  "deep": true,
+  "date": "2027-01-01",
+  "bpm": 130,
+  "fonts": "family=Bangers&family=Patrick+Hand",
+  "kicker": "FOUND-SOUND PRODUCTION · CUMULATIVE FOUND-SOUND LAYERING",
+  "no": "177",
+  "slug": "snowball-memories",
+  "file": "tools/177-snowball-memories.html"
+ },
+ {
+  "title": "Floating Soap Loops",
+  "category": "generative systems",
+  "interaction_family": "Blowing, detaching and joining soap bubbles into floating loops",
+  "interaction": "Blowing, detaching and joining soap bubbles: drag away from the wand or from empty space to stretch a film, then release to detach a bubble. The length of the pull sets the bubble size and loop length. Move bubbles between bright upper air and soft lower air, push two together to join their loops, or return one to the wand to release it.",
+  "idea": "Floating bubbles carry unequal ambient loops that drift, exchange notes and slowly respond to studio prompts.",
+  "how": "Drag from the wand on the left, or from any empty part of the air, and let go. A short pull makes a small, fast loop; a long pull makes a large, slow one. The number inside each bubble is its cycle length in sixteenth notes. Drag an existing bubble upward for a brighter sound or downward for a softer one. Push it into another bubble to connect them. Carry a bubble back to the left-hand wand to release it. Press Space to run all the loops.",
+  "play": "Each bubble is an independent clock. Its size sets the period, its height sets the brightness and register, and connections let loops pass notes to one another. You create conditions and occasionally intervene, leaving the changing combination to play by itself.",
+  "controls": "Six sample slots; up to ten drifting bubble loops with five to fifteen sixteenth-note cycles; shared links; drift, sharing, listening balance and automatic prompts; tempo, key, scale, note length, density, reverb, delay and full-screen VJ.",
+  "manifesto": {
+   "name": "Ambient studio feedback ecology: unequal loops and prompt-led interventions",
+   "short": "Prompt-led ambient feedback ecology",
+   "author": "Inspired by Prompt-led ambient feedback ecology",
+   "year": "1970s onwards",
+   "where": "Ambient music and studio-based generative composition",
+   "ideas": [
+    "In our words: An ambient studio can be treated as an instrument in its own right: loops, room and recording processes generate material together.",
+    "In our words: Loops of different lengths continually change their alignment, so a small set of sounds produces a long evolving pattern.",
+    "In our words: Ambient music can reward close attention or remain in the background. A gardener tends conditions instead of fixing every event in advance."
+   ],
+   "quotes": [],
+   "system": "Every bubble loops one sample at its own cycle. Joined bubbles occasionally pass a delayed note to each other. Original prompt cards change after a chosen number of bars and can alter the sound of one bubble, while an underlying drone and pad connect the whole texture."
+  },
+  "design": {
+   "name": "Suminagashi floating-ink marbling",
+   "short": "Suminagashi floating-ink marbling",
+   "era": "12th century onwards",
+   "hallmarks": [
+    "Ink patterns formed by drifting concentric rings and flowing parallel lines",
+    "Restrained black and blue-grey ink on warm paper",
+    "Asymmetrical composition with generous empty space",
+    "Fine rippling contours that remain irregular rather than mechanically repeated"
+   ],
+   "works": [
+    "Japanese suminagashi decorated papers and poetry sheets from the Heian period",
+    "Edo-period marbled book covers and stationery",
+    "Contemporary examples of traditional ink-on-water marbling"
+   ]
+  },
+  "try": [
+   "Load a hummed note into slot 1 and the sound of water into slot 3. Trim gentle sections using S and E in the sample deck, then blow several bubbles of different sizes.",
+   "Load a reversed recording into slot 2 and connect its bubble to another one. Move both into the lower air and choose Music to ignore in Presets.",
+   "Record three minutes of the changing loops. While recording, join two bubbles, release another through the wand and switch to foreground listening."
+  ],
+  "deep": true,
+  "date": "2027-01-01",
+  "bpm": 76,
+  "fonts": "family=Shippori+Mincho&family=Zen+Kaku+Gothic+New",
+  "kicker": "GENERATIVE SYSTEMS · PROMPT-LED AMBIENT FEEDBACK ECOLOGY",
+  "no": "178",
+  "slug": "floating-soap-loops",
+  "file": "tools/178-floating-soap-loops.html"
+ },
+ {
+  "title": "Sequence Slinky",
+  "category": "music theory",
+  "interaction_family": "Stretching a coiled spring and plucking waves through its coils",
+  "interaction": "Stretching a coiled spring and plucking waves through its coils: grab any coil and pull it vertically to reshape a four-note motif, then release to send a vibrating wave through the spring. Pull the decorated end handle sideways to stretch the spring, or up and down to change how the motif is transposed.",
+  "idea": "A flexible spring links four repetitions of one motif, making melodic sequences visible and audible as a single moving object.",
+  "how": "Grab one of the sixteen coils and move it up or down. The same point in all four repetitions changes with it. Release the coil to send a wave along the spring; when the transport is stopped, each coil sounds as the wave reaches it. Drag the decorated handle on the right horizontally to stretch or compress the spring and vertically to choose another sequence pattern. Press Space to play the complete sequence.",
+  "play": "The spring couples repeated parts of the music together. Editing one position reshapes every repetition, while the end handle changes the relationship between those repetitions. Stretching the spring also lengthens the notes and widens the stereo image without changing the saved pitches.",
+  "controls": "Six sample slots; sixteen-coil spring; four-note motif; five sequence patterns; spring extension, playback rate and harmonic support; tempo, key, scale, note length, density, reverb, delay and full-screen VJ.",
+  "manifesto": {
+   "name": "Melodic sequence: diatonic repetition, transposition and inversion",
+   "short": "Melodic sequence",
+   "author": "Inspired by Melodic sequence",
+   "year": "1600s onwards",
+   "where": "Western composed and improvised music",
+   "ideas": [
+    "In our words: A melodic sequence repeats a short pattern of notes at successively higher or lower pitches.",
+    "In our words: A diatonic sequence keeps each note within the chosen scale, so the exact sizes of intervals can change slightly as the pattern moves.",
+    "In our words: The repeated pattern can also be inverted, reversing the direction of its intervals, while a bass line supports each new harmonic position."
+   ],
+   "quotes": [],
+   "system": "Four groups of four coils share one motif. Each group is shifted by the selected sequence pattern. The first four sample slots distinguish the four statements; slots 5 and 6 provide bass and harmony. Changing any coil changes its corresponding notes in every group."
+  },
+  "design": {
+   "name": "Norwegian rosemaling",
+   "short": "Norwegian rosemaling",
+   "era": "18th century to early 20th century",
+   "hallmarks": [
+    "Flowing C-shaped and S-shaped scrolls framing the central image",
+    "Stylised flowers and asymmetrical leaves painted in flat colours",
+    "Deep green-blue ground contrasted with cream, ochre and red",
+    "Decorative borders and a centrally arranged ornamental composition"
+   ],
+   "works": [
+    "Decorated wooden cupboards and chests from Telemark",
+    "Rosemaling on furniture and interiors from Hallingdal",
+    "Nineteenth-century Norwegian painted bridal chests and bowls"
+   ]
+  },
+  "try": [
+   "Load four related sounds, such as four plucked notes or four versions of a sung vowel, into slots 1 to 4. Pull the second coil and listen to all four groups change.",
+   "Choose falling steps or inverted response by dragging the end handle. Load a low note into slot 5 and listen to how the bass follows the sequence.",
+   "Stop the transport, load short reversed sounds and release several coils to send waves through them. Record the result with REC."
+  ],
+  "deep": true,
+  "date": "2027-01-01",
+  "bpm": 108,
+  "fonts": "family=IM+Fell+English&family=Alegreya",
+  "kicker": "MUSIC THEORY · MELODIC SEQUENCE",
+  "no": "179",
+  "slug": "sequence-slinky",
+  "file": "tools/179-sequence-slinky.html"
+ },
+ {
+  "title": "Plank by Plank",
+  "category": "nature/philosophy",
+  "interaction_family": "Pulling planks out of a ship and rebuilding a second ship from them",
+  "interaction": "Pulling planks out of a ship: drag a plank downwards to remove it from the upper ship. A new plank with a different sound takes its place, and the removed plank joins a second ship below. Drag a plank from the lower ship upwards to exchange it with the corresponding plank above.",
+  "idea": "Two ships exchange musical planks, raising the question of how much a melody can change before it becomes a different piece.",
+  "how": "Grab a plank in the upper ship and pull it down until the label says to release. Let go, and a replacement appears while the old plank moves into the lower ship. To undo an exchange, pull the corresponding lower plank upwards. Press Space to hear both ships: the upper ship carries the main melody, and the lower ship answers more quietly an octave below.",
+  "play": "Removing and replacing parts changes the musical material while preserving the order and rhythm. The second ship preserves discarded parts, allowing two versions of the same musical identity to be heard together.",
+  "controls": "Six sample slots; eight removable ship planks and a second ship of removed planks; replacement pitch interval, material change and second-ship level; tempo, key, scale, note length, density, reverb, delay and full-screen VJ.",
+  "manifesto": {
+   "name": "The Ship of Theseus: identity through gradual replacement",
+   "short": "Ship of Theseus",
+   "author": "Inspired by Ship of Theseus",
+   "year": "1st to 2nd century",
+   "where": "Ancient Greek philosophy and later debates about identity",
+   "ideas": [
+    "In our words: As the planks of a preserved ship decay, they are replaced one by one. Eventually none of the original wood remains.",
+    "In our words: A later version of the puzzle imagines rebuilding a second ship from the discarded planks and asks which ship is the original.",
+    "In our words: The puzzle contrasts identity through continuous existence with identity through the material parts themselves."
+   ],
+   "quotes": [],
+   "system": "Eight planks form an eight-note melody. Each replacement changes a plank’s sample and usually its pitch, while its position in the rhythm stays fixed. Removed planks accumulate in the lower ship, whose quieter melody answers between the main notes."
+  },
+  "design": {
+   "name": "Amish quilt patterns",
+   "short": "Amish quilt patterns",
+   "era": "Late 19th century onwards",
+   "hallmarks": [
+    "Large, clearly bounded geometric blocks",
+    "Solid fields of saturated colour against a deep ground",
+    "Diamond, triangle and square patchwork with visible stitching",
+    "A symmetrical central composition surrounded by a repeated border"
+   ],
+   "works": [
+    "Amish centre-diamond quilts from Lancaster County",
+    "Amish Sunshine and Shadow variation quilts",
+    "Bars and diamond quilts made in Ohio and Pennsylvania in the early twentieth century"
+   ]
+  },
+  "try": [
+   "Load four recordings that belong together, such as objects from your home, into slots 1 to 4. Replace planks one at a time and decide when the melody stops feeling familiar.",
+   "Put a contrasting sound in slot 6 and set replacement sound to skip one sample. Trim each sample with S and E, then compare the upper and lower ships.",
+   "Move several old planks back into the upper ship by pulling them upwards. Record both ships together, then lower the second ship level and record the upper ship alone."
+  ],
+  "deep": true,
+  "date": "2027-01-01",
+  "bpm": 92,
+  "fonts": "family=Alfa+Slab+One&family=Karla",
+  "kicker": "NATURE/PHILOSOPHY · SHIP OF THESEUS",
+  "no": "180",
+  "slug": "plank-by-plank",
+  "file": "tools/180-plank-by-plank.html"
+ },
+ {
+  "title": "Common Wall",
+  "category": "art manifesto",
+  "interaction_family": "Dipping a paint roller into trays and rolling layers across a mural",
+  "interaction": "Dipping a paint roller and rolling it across a mural: move the roller over the wall to paint each faceted section with a sound. The roller gradually runs dry. Dip it into one of the trays along the bottom to refill or change colour, or use bare plaster to remove paint. Horizontal and vertical strokes give long and short notes.",
+  "idea": "A monumental wall is painted in overlapping layers, and every painted section contributes a voice to a shared musical work.",
+  "how": "Press on the wall and drag across its sections to apply paint. Each section sounds as the roller covers it. Roll horizontally for longer notes and vertically for shorter notes. When the roller runs dry, continue your drag down into a paint tray, or start a new drag in a tray, then return to the wall. A second colour leaves the earlier colour underneath as a quieter echo. The bare plaster tray removes paint. Press Space to hear the wall read from left to right.",
+  "play": "The roller turns the wall into a collective arrangement. Choosing where to refill interrupts and redirects your gesture, while overlapping coats preserve traces of earlier work. Higher sections play higher notes than lower sections.",
+  "controls": "Six sample slots; fifteen-part mural with layered paint; four sound colours and bare plaster; paint consumption, layered echoes, scan direction and drums; tempo, key, scale, note length, density, reverb, delay and full-screen VJ.",
+  "manifesto": {
+   "name": "Manifesto of the Union of Technical Workers, Painters and Sculptors",
+   "short": "Mexican muralist manifesto",
+   "author": "Inspired by Mexican muralist manifesto",
+   "year": "1923",
+   "where": "Mexico",
+   "ideas": [
+    "In our words: The manifesto called for art to serve the public and to appear in monumental works accessible to ordinary people.",
+    "In our words: It rejected the luxury of art made only for private privilege and favoured collective work.",
+    "In our words: Murals could make walls, streets and public buildings into places shared by workers and communities."
+   ],
+   "quotes": [],
+   "system": "The wall has fifteen sections, read from left to right in a repeating twenty-step cycle. Four paint colours correspond to the first four sample slots. Underlying paint adds delayed echoes, and slots 5 and 6 provide a shared bass and response that tie the separate sections together."
+  },
+  "design": {
+   "name": "Czech cubist graphics",
+   "short": "Czech cubist graphics",
+   "era": "1910s",
+   "hallmarks": [
+    "Angular facets and sharply cut geometric planes",
+    "Oblique, heavy display lettering",
+    "Earthy ochre, brick red and teal against warm plaster",
+    "Asymmetrical divisions and tightly fitted repeated triangles"
+   ],
+   "works": [
+    "Czech cubist posters and book covers from Prague in the 1910s",
+    "Designs associated with the Group of Fine Artists in Prague",
+    "Czech cubist furniture, ceramics and exhibition graphics from 1911 to 1914"
+   ]
+  },
+  "try": [
+   "Load four contrasting recordings of people, tools or public places into slots 1 to 4. Dip into each tray and roll broad bands across the wall.",
+   "Roll one colour over another and leave the underlying paint audible. Press A to exchange the upper and underlying layers.",
+   "Load a bass sound into slot 5 and a chorus or group clap into slot 6. Use bare plaster to open gaps in the wall, then record a full cycle."
+  ],
+  "deep": true,
+  "date": "2027-01-01",
+  "bpm": 112,
+  "fonts": "family=Archivo+Black&family=Barlow+Condensed",
+  "kicker": "ART MANIFESTO · MEXICAN MURALIST MANIFESTO",
+  "no": "181",
+  "slug": "common-wall",
+  "file": "tools/181-common-wall.html"
  }
 ]

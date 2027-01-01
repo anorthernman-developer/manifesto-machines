@@ -679,3 +679,57 @@ module.exports = {
       return page.evaluate(() => ({ figures: figs.length, notes: figs[0] ? figs[0].ns.length : 0, len: figs[0] ? figs[0].len : 0 })); }],
   ],
 };
+
+// 1 January 2027: 177 to 181
+async function path177(page, expr) {
+  const P = await page.evaluate((expr) => { const r=document.querySelector('#cv').getBoundingClientRect(); return {x:r.left+view.x,y:r.top+view.y,s:view.s,pts:eval(expr)}; }, expr);
+  const go=(q,steps=1)=>page.mouse.move(P.x+q[0]*P.s,P.y+q[1]*P.s,{steps});
+  await go(P.pts[0]); await page.mouse.down();
+  for(const q of P.pts.slice(1)) await go(q,12);
+  await page.mouse.up();
+}
+function checked(state, valid, message) { if(!valid) throw new Error(message+': '+JSON.stringify(state)); return state; }
+Object.assign(module.exports, {
+ '177': [
+  ['roll the snowball through fragments to the summit', async page => {
+   await path177(page, '[[ball.x,ball.y],...frags.slice(6,11).map(f=>[f.x,f.y]),[1060,390]]');
+   const s=await page.evaluate(()=>({collected:collected.length,drop}));
+   return checked(s,s.collected>=6&&s.drop>0,'Snowball did not reach the drop');
+  }]
+ ],
+ '178': [
+  ['blow a bubble from the wand and join two bubbles', async page => {
+   await path177(page,'[[100,390],[300,220],[470,190]]');
+   const before=await page.evaluate(()=>({bubbles:bubbles.length,links:links.length}));
+   await path177(page,'[[bubbles[1].x,bubbles[1].y],[bubbles[0].x+35,bubbles[0].y+20]]');
+   const s=await page.evaluate(()=>({bubbles:bubbles.length,links:links.length}));
+   return checked(s,before.bubbles===5&&s.links>before.links,'Bubbles did not form and join');
+  }]
+ ],
+ '179': [
+  ['pluck and pull a spring coil, then change the sequence', async page => {
+   await path177(page,'[[pos(1).x,pos(1).y],[pos(1).x,pos(1).y-66]]');
+   await path177(page,'[[right()+57,390],[right()+87,390],[right()+87,455]]');
+   const s=await page.evaluate(()=>({motif,sequence:st.sequence,stretch}));
+   return checked(s,s.motif[1]!==2&&s.sequence==='down'&&s.stretch>0,'Spring did not change');
+  }]
+ ],
+ '180': [
+  ['remove a plank and exchange it back', async page => {
+   await path177(page,'[[centre(geo(0)).x,centre(geo(0)).y],[centre(geo(0)).x,centre(geo(0)).y+110]]');
+   const a=await page.evaluate(()=>({gen:planks[0].gen,other:!!others[0]}));
+   await path177(page,'[[centre(geo(1)).x,centre(geo(1)).y],[centre(geo(1)).x,centre(geo(1)).y+110]]');
+   await path177(page,'[[centre(geo(0,true)).x,centre(geo(0,true)).y],[centre(geo(0,true)).x,centre(geo(0,true)).y-110]]');
+   const s=await page.evaluate(()=>({first:planks[0].origin,second:planks[1].gen,other:others.map(Boolean)}));
+   return checked(s,a.gen===1&&a.other&&s.first===0&&s.second===1,'Ship planks did not exchange');
+  }]
+ ],
+ '181': [
+  ['dip the roller and paint across the mural', async page => {
+   const before=await page.evaluate(()=>JSON.stringify(cells));
+   await path177(page,'[[TRAYS[3].x+90,615],[TRAYS[3].x+90,500],...[5,6,7,8].map(i=>[centre(i).x,centre(i).y])]');
+   const s=await page.evaluate(()=>({inks:cells.map(c=>c.ink),load:roller.load,ink:roller.ink}));
+   return checked(s,s.ink===3&&s.inks[6]===3&&JSON.stringify(s.inks)!==before,'Roller did not paint');
+  }]
+ ]
+});
